@@ -1,0 +1,40 @@
+PREFIX nqn: <urn:geo-cono:neuquen:>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX geof: <http://www.opengis.net/def/function/geosparql/>
+PREFIX uom: <http://www.opengis.net/def/uom/OGC/1.0/>
+
+SELECT DISTINCT ?curso ?nombre ?distancia_m ?intersecta ?estado
+WHERE {
+    VALUES ?registro { nqn:hidrografia nqn:control }
+    VALUES ?umbral_m { 5000 }
+    GRAPH ?registro {
+        ?curso a ?clase ;
+            rdfs:label ?nombre .
+    }
+    GRAPH nqn:esquema {
+        ?clase rdfs:subClassOf* nqn:CursoDeAgua .
+    }
+    OPTIONAL {
+        GRAPH nqn:geometrias {
+            nqn:neuquenUrbano geo:hasGeometry/geo:asWKT ?superficie .
+        }
+    }
+    OPTIONAL {
+        GRAPH nqn:geometrias {
+            ?curso geo:hasGeometry ?geometria .
+            OPTIONAL { ?geometria geo:asWKT ?linea . }
+        }
+    }
+    BIND(geof:distance(?superficie, ?linea, uom:metre) AS ?distancia_m)
+    BIND(geof:sfIntersects(?superficie, ?linea) AS ?intersecta)
+    BIND(
+        IF(!BOUND(?superficie), "referencia_indeterminada",
+            IF(!BOUND(?geometria), "sin_geometria",
+                IF(!BOUND(?linea), "sin_wkt",
+                    IF(!BOUND(?distancia_m), "calculo_indeterminado",
+                        IF(?distancia_m <= ?umbral_m, "incluido", "excluido")))))
+        AS ?estado
+    )
+}
+ORDER BY ?curso

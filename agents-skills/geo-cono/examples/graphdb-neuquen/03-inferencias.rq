@@ -1,0 +1,20 @@
+PREFIX nqn: <urn:geo-cono:neuquen:>
+
+SELECT ?tipoAfirmado ?cursoDerivado ?relacionDerivada
+       ?inversaSinRegla ?relacionEntreTributarios ?geometriaAusenteInventada
+WHERE {
+    BIND(EXISTS { GRAPH nqn:hidrografia { nqn:limay a nqn:Rio } } AS ?tipoAfirmado)
+    BIND(EXISTS { nqn:limay a nqn:CursoDeAgua } AS ?cursoDerivado)
+    BIND(EXISTS {
+        nqn:limay nqn:vinculoHidrograficoDirecto nqn:negro
+    } AS ?relacionDerivada)
+    BIND(EXISTS {
+        nqn:negro nqn:contribuyeAFormar nqn:limay
+    } AS ?inversaSinRegla)
+    BIND(EXISTS {
+        nqn:limay nqn:vinculoHidrograficoDirecto nqn:neuquenRio
+    } AS ?relacionEntreTributarios)
+    BIND(EXISTS {
+        nqn:cauceSinGeometria <http://www.opengis.net/ont/geosparql#hasGeometry> ?geom
+    } AS ?geometriaAusenteInventada)
+}

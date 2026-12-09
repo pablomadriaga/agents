@@ -1,0 +1,21 @@
+PREFIX nqn: <urn:geo-cono:neuquen:>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+
+SELECT DISTINCT ?curso ?nombre ?clase ?geometria
+WHERE {
+    VALUES ?registro { nqn:hidrografia nqn:control }
+    GRAPH ?registro {
+        ?curso a ?clase ;
+            rdfs:label ?nombre .
+    }
+    GRAPH nqn:esquema {
+        ?clase rdfs:subClassOf* nqn:CursoDeAgua .
+    }
+    OPTIONAL {
+        GRAPH nqn:geometrias {
+            ?curso geo:hasGeometry ?geometria .
+        }
+    }
+}
+ORDER BY ?curso

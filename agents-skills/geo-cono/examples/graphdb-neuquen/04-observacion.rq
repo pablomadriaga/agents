@@ -1,0 +1,19 @@
+PREFIX nqn: <urn:geo-cono:neuquen:>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX time: <http://www.w3.org/2006/time#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+SELECT ?observacion ?curso ?propiedad ?fecha ?valor ?unidad ?referencia ?origen
+WHERE {
+    GRAPH nqn:observaciones {
+        ?observacion a sosa:Observation ;
+            sosa:hasFeatureOfInterest ?curso ;
+            sosa:observedProperty ?propiedad ;
+            sosa:phenomenonTime/time:inXSDDateTimeStamp ?fecha ;
+            sosa:hasResult ?resultado ;
+            prov:wasGeneratedBy ?origen .
+        ?resultado nqn:valor ?valor ;
+            nqn:unidad ?unidad ;
+            nqn:referenciaVertical ?referencia .
+    }
+}

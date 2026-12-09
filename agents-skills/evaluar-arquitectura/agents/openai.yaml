@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluar arquitectura"
+  short_description: "Diagnostico arquitectonico basado en evidencia"
+  default_prompt: "Usá $evaluar-arquitectura para elegir la arquitectura más adecuada para los escenarios prioritarios de este proyecto."

@@ -1,0 +1,100 @@
+@prefix nqn: <urn:geo-cono:neuquen:> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+nqn:esquema {
+    nqn:Rio a owl:Class ;
+        rdfs:subClassOf nqn:CursoDeAgua .
+    nqn:CursoDeAgua a owl:Class ;
+        rdfs:subClassOf geo:Feature ;
+        dct:references <https://docs.ogc.org/is/14-111r6/14-111r6.html> .
+    nqn:SuperficieUrbana a owl:Class ;
+        rdfs:subClassOf geo:Feature .
+
+    nqn:contribuyeAFormar a owl:ObjectProperty ;
+        rdfs:subPropertyOf nqn:vinculoHidrograficoDirecto .
+    nqn:vinculoHidrograficoDirecto a owl:ObjectProperty .
+}
+
+# La AIC respalda la relación entre los ríos. Sus geometrías de abajo son sintéticas.
+nqn:hidrografia {
+    nqn:limay a nqn:Rio ;
+        rdfs:label "Río Limay"@es ;
+        nqn:contribuyeAFormar nqn:negro .
+    nqn:neuquenRio a nqn:Rio ;
+        rdfs:label "Río Neuquén"@es ;
+        nqn:contribuyeAFormar nqn:negro .
+    nqn:negro a nqn:Rio ;
+        rdfs:label "Río Negro"@es .
+}
+
+nqn:referenciasExternas {
+    nqn:limay rdfs:seeAlso <https://sws.geonames.org/3846883/> .
+}
+
+nqn:geometrias {
+    nqn:neuquenUrbano a nqn:SuperficieUrbana ;
+        rdfs:label "Superficie urbana de demostración"@es ;
+        geo:hasGeometry nqn:geomUrbana .
+    nqn:geomUrbana a geo:Geometry ;
+        geo:asWKT "<http://www.opengis.net/def/crs/OGC/1.3/CRS84> POLYGON ((-68.07 -38.96, -68.06 -38.96, -68.06 -38.95, -68.07 -38.95, -68.07 -38.96))"^^geo:wktLiteral ;
+        prov:wasGeneratedBy nqn:generacionSintetica .
+
+    nqn:limay geo:hasGeometry nqn:geomLimay .
+    nqn:geomLimay a geo:Geometry ;
+        geo:asWKT "<http://www.opengis.net/def/crs/OGC/1.3/CRS84> LINESTRING (-68.09 -38.975, -68.055 -38.975)"^^geo:wktLiteral ;
+        prov:wasGeneratedBy nqn:generacionSintetica .
+
+    nqn:neuquenRio geo:hasGeometry nqn:geomNeuquenRio .
+    nqn:geomNeuquenRio a geo:Geometry ;
+        geo:asWKT "<http://www.opengis.net/def/crs/OGC/1.3/CRS84> LINESTRING (-68.08 -38.945, -68.05 -38.955)"^^geo:wktLiteral ;
+        prov:wasGeneratedBy nqn:generacionSintetica .
+
+    nqn:negro geo:hasGeometry nqn:geomNegro .
+    nqn:geomNegro a geo:Geometry ;
+        geo:asWKT "<http://www.opengis.net/def/crs/OGC/1.3/CRS84> LINESTRING (-67.97 -38.965, -67.965 -38.955)"^^geo:wktLiteral ;
+        prov:wasGeneratedBy nqn:generacionSintetica .
+}
+
+nqn:control {
+    nqn:cauceSinGeometria a nqn:CursoDeAgua ;
+        rdfs:label "Cauce sintético sin geometría"@es ;
+        prov:wasGeneratedBy nqn:generacionSintetica .
+}
+
+# Lectura sintética sin vínculo con una estación de monitoreo real.
+nqn:observaciones {
+    nqn:lecturaDidacticaLimay a sosa:Observation ;
+        sosa:hasFeatureOfInterest nqn:limay ;
+        sosa:observedProperty nqn:alturaAguaSobreCero ;
+        sosa:phenomenonTime nqn:instanteDidactico ;
+        sosa:hasResult nqn:resultadoDidactico ;
+        prov:wasGeneratedBy nqn:generacionSintetica .
+    nqn:alturaAguaSobreCero a sosa:ObservableProperty ;
+        rdfs:label "Altura de agua relativa a un cero de escala"@es .
+    nqn:instanteDidactico a time:Instant ;
+        time:inXSDDateTimeStamp "2026-01-13T12:00:00-03:00"^^xsd:dateTimeStamp .
+    nqn:resultadoDidactico a sosa:Result ;
+        nqn:valor 2.43 ;
+        nqn:unidad <http://vocab.nerc.ac.uk/collection/P06/current/ULAA/> ;
+        nqn:referenciaVertical nqn:ceroDidactico .
+    nqn:ceroDidactico rdfs:label "Cero de escala sintético de esta lectura"@es .
+}
+
+nqn:procedencia {
+    nqn:hidrografia a prov:Entity ;
+        prov:wasDerivedFrom <https://www.aic.gob.ar/Sitio/lacuenca> .
+    nqn:referenciasExternas a prov:Entity ;
+        prov:wasDerivedFrom <https://cdg-idera.github.io/geosemantica/ontologias.html> .
+    nqn:geometrias a prov:Entity ;
+        dct:description "Geometrías sintéticas y simplificadas para probar consultas, ajenas a la cartografía oficial."@es ;
+        prov:wasGeneratedBy nqn:generacionSintetica .
+    nqn:generacionSintetica a prov:Activity ;
+        rdfs:label "Construcción del ejemplo didáctico de geo-cono"@es .
+}

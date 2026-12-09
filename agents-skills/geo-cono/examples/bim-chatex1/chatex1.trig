@@ -1,0 +1,109 @@
+@prefix bim: <urn:geo-cono:bim:vocab:> .
+@prefix bot: <https://w3id.org/bot#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rev: <urn:geo-cono:bim:chatex1:arquitectura:r01:ifc:> .
+
+<urn:geo-cono:bim:chatex1:arquitectura:r01> {
+    <urn:geo-cono:bim:chatex1:arquitectura:r01> prov:wasDerivedFrom <urn:geo-cono:bim:chatex1:arquitectura:r01:archivo> .
+
+    rev:0000000000000000000003 a bot:Building ;
+        rdfs:label "chatex1" ;
+        bot:hasStorey rev:0000000000000000000004,
+            rev:0000000000000000000005 ;
+        bim:claseIfc "IfcBuilding" ;
+        bim:globalId "0000000000000000000003" .
+
+    rev:0000000000000000000007 a bot:Building ;
+        rdfs:label "Edificio vecino" ;
+        bot:hasStorey rev:0000000000000000000008 ;
+        bim:claseIfc "IfcBuilding" ;
+        bim:globalId "0000000000000000000007" .
+
+    rev:0000000000000000000009 a bot:Element ;
+        rdfs:label "V-201" ;
+        bim:claseIfc "IfcWindow" ;
+        bim:contencionPrincipal rev:000000000000000000000e ;
+        bim:globalId "0000000000000000000009" .
+
+    rev:000000000000000000000A a bot:Element ;
+        rdfs:label "V-202" ;
+        bim:claseIfc "IfcWindow" ;
+        bim:contencionPrincipal rev:000000000000000000000f ;
+        bim:globalId "000000000000000000000A" .
+
+    rev:000000000000000000000B a bot:Element ;
+        rdfs:label "V-301" ;
+        bim:claseIfc "IfcWindow" ;
+        bim:contencionPrincipal rev:000000000000000000000g ;
+        bim:globalId "000000000000000000000B" ;
+        bim:referenciaEspacial rev:000000000000000000000m .
+
+    rev:000000000000000000000C a bot:Element ;
+        rdfs:label "V-201" ;
+        bim:claseIfc "IfcWindow" ;
+        bim:contencionPrincipal rev:000000000000000000000h ;
+        bim:globalId "000000000000000000000C" .
+
+    rev:000000000000000000000D a bot:Element ;
+        rdfs:label "V-sin-ubicacion" ;
+        bim:claseIfc "IfcWindow" ;
+        bim:globalId "000000000000000000000D" .
+
+    rev:000000000000000000000E a bot:Element ;
+        rdfs:label "P-201" ;
+        bim:claseIfc "IfcDoor" ;
+        bim:contencionPrincipal rev:000000000000000000000e ;
+        bim:globalId "000000000000000000000E" .
+
+    rev:000000000000000000000F rdfs:label "Tipo de V-201" ;
+        bim:claseIfc "IfcWindowType" ;
+        bim:globalId "000000000000000000000F" .
+
+    <urn:geo-cono:bim:chatex1:arquitectura:r01:archivo> a prov:Entity ;
+        rdfs:label "chatex1.ifc" ;
+        bim:esquemaIfc "IFC4X3_ADD2" ;
+        bim:sha256 "dfd4ea26a45ca76462b28af8b3fdc85ba908ab5956f595dd0f3b9cfcbeb474d9" .
+
+    rev:000000000000000000000f bim:claseIfc "IfcRelContainedInSpatialStructure" ;
+        bim:contenedor rev:0000000000000000000006 ;
+        bim:globalId "000000000000000000000f" .
+
+    rev:000000000000000000000g bim:claseIfc "IfcRelContainedInSpatialStructure" ;
+        bim:contenedor rev:0000000000000000000005 ;
+        bim:globalId "000000000000000000000g" .
+
+    rev:000000000000000000000h bim:claseIfc "IfcRelContainedInSpatialStructure" ;
+        bim:contenedor rev:0000000000000000000008 ;
+        bim:globalId "000000000000000000000h" .
+
+    rev:000000000000000000000m bim:claseIfc "IfcRelReferencedInSpatialStructure" ;
+        bim:contenedor rev:0000000000000000000004 ;
+        bim:globalId "000000000000000000000m" .
+
+    rev:0000000000000000000005 a bot:Storey ;
+        rdfs:label "Level 03" ;
+        bim:claseIfc "IfcBuildingStorey" ;
+        bim:globalId "0000000000000000000005" .
+
+    rev:0000000000000000000006 a bot:Space ;
+        rdfs:label "Oficina 2A" ;
+        bim:claseIfc "IfcSpace" ;
+        bim:globalId "0000000000000000000006" .
+
+    rev:0000000000000000000008 a bot:Storey ;
+        rdfs:label "Level 02" ;
+        bim:claseIfc "IfcBuildingStorey" ;
+        bim:globalId "0000000000000000000008" .
+
+    rev:000000000000000000000e bim:claseIfc "IfcRelContainedInSpatialStructure" ;
+        bim:contenedor rev:0000000000000000000004 ;
+        bim:globalId "000000000000000000000e" .
+
+    rev:0000000000000000000004 a bot:Storey ;
+        rdfs:label "Level 02" ;
+        bim:claseIfc "IfcBuildingStorey" ;
+        bim:contieneEspacio rev:0000000000000000000006 ;
+        bim:globalId "0000000000000000000004" .
+}
+

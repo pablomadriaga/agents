@@ -1,0 +1,24 @@
+PREFIX bim: <urn:geo-cono:bim:vocab:>
+PREFIX bot: <https://w3id.org/bot#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?ventana ?globalId ?nombre ?contenedor ?contencionId ?archivo ?sha256
+WHERE {
+    VALUES (?revision ?edificioId ?plantaId) {
+        (<urn:geo-cono:bim:chatex1:arquitectura:r01> "0000000000000000000003" "0000000000000000000004")
+    }
+    GRAPH ?revision {
+        ?revision prov:wasDerivedFrom ?fuente .
+        ?fuente rdfs:label ?archivo ; bim:sha256 ?sha256 .
+        ?edificio a bot:Building ; bim:globalId ?edificioId ; bot:hasStorey ?planta .
+        ?planta a bot:Storey ; bim:globalId ?plantaId ; bim:contieneEspacio* ?contenedor .
+        ?ventana bim:claseIfc "IfcWindow" ;
+            bim:globalId ?globalId ;
+            bim:contencionPrincipal ?relacion .
+        ?relacion bim:claseIfc "IfcRelContainedInSpatialStructure" ;
+            bim:contenedor ?contenedor ; bim:globalId ?contencionId .
+        OPTIONAL { ?ventana rdfs:label ?nombre }
+    }
+}
+ORDER BY ?globalId
