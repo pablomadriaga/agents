@@ -1,0 +1,13 @@
+# 1. Leé la captura por trozos con un esquema
+
+[pandas para observatorios](../../../../investigacion-observatorios/pandas-para-observatorios.md)
+
+
+1. **Conservá la captura.** Registrá identificador de captura, revisión o versión de origen, instante de observación, localizador, hash y bytes originales. Acordá con la fuente qué inventario o conteo permite verificar cobertura. Conservá el número de registro lógico o un localizador reproducible en el documento. En CSV con comillas y saltos internos, un registro puede ocupar varias líneas físicas. [Evidencia](../../../observacion/seleccion/areas/a5-evidencia.md), [formatos de texto en pandas](https://pandas.pydata.org/docs/user_guide/io.html).
+2. **Versioná el contrato del lector.** Incluí columnas requeridas y permitidas, alias aprobados, tipos, codificación, separador, comillas, decimal local, reglas para fecha y diccionario de faltantes por columna. Verificá el encabezado antes de proyectar columnas. Cargá identificadores como texto explícito para conservar ceros iniciales. Configurá los valores nulos aceptados con `na_values` y `keep_default_na` según el contrato. Probá una cadena como `NA` cuando sea un identificador admitido. [read_csv](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html), [guía de E/S](https://pandas.pydata.org/docs/user_guide/io.html).
+3. **Procesá cada bloque y persistí sus resultados.** `chunksize` permite iterar bloques. `low_memory` actúa sobre el parseo interno del motor C y la llamada sigue construyendo un solo DataFrame si se usa por sí sola. Verificá que el motor y la versión elegidos acepten el modo de lectura. Persistí salidas y rechazos antes de tomar el siguiente bloque y calculá controles de lote que incluyan todos los bloques. Una fila con cantidad excesiva de campos requiere una política explícita de error. Agregá una prueba con ancho incorrecto justo en un límite de bloque. Las notas de pandas 3.1.0 documentan una corrección del parser C para ese caso. [read_csv](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html), [notas de pandas 3.1.0](https://pandas.pydata.org/docs/whatsnew/v3.1.0.html).
+4. **Cerrá el lote.** Verificá cobertura, filas aceptadas y rechazadas, valores nulos por campo, llaves inválidas y cambios de esquema antes de publicar. Si un error de parseo impide conocer cuántos registros faltan, registrá cobertura desconocida y mantené vigente el corte aceptado. Prepará la actualización en un área temporal y promovela una sola vez después del control. [Perfil y recuperación de fuentes](../../../../investigacion-observatorios/monitoreo-incremental.md).
+
+---
+
+[Mapa](../../../../MAPA.md) · doc.460e0ffe2d0e93

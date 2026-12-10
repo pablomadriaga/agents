@@ -1,0 +1,20 @@
+# Decisiones de la edición anterior
+
+[Explorar la biblioteca ampliada](MAPA.md)
+
+- [Reconciliar cortes incompletos](biblioteca/observacion/adquisicion/cobertura/cobertura-criterio.md) · Faltan registros en una captura interrumpida / El portal cambió cobertura o dejó de entregar una parte
+- [Cerrar una API paginada con revisiones](biblioteca/observacion/adquisicion/lectores/apis/ventana-solapada-criterio.md) · Las páginas cambian mientras se descarga una lista / Una corrección llega tarde o comparte timestamp con otro registro
+- [Atribuir un cambio con observación incompleta](biblioteca/ciencia-de-datos/inferencia/causalidad/explicaciones-rivales-criterio.md) · Una serie cae pero también cambió cobertura o instrumento / Dos explicaciones son compatibles con los conteos
+- [Confirmar segmentos y rezagos en una reserva disjunta](biblioteca/ciencia-de-datos/inferencia/descubrimiento/prueba-de-signos-criterio.md) · Quiero descubrir segmentos o retrasos con señal y comprobarlos / Encontré un grupo que parece anticipar un resultado
+- [Procesar flujos que exceden la capacidad de transferencia](biblioteca/observacion/adquisicion/planificacion/reduccion-en-origen-criterio.md) · El caudal no se puede copiar al almacén / Quiero conservar ventanas y tratar eventos tardíos sin recontar
+- [Identidad, revisiones y deduplicación con historia](biblioteca/ingenieria-de-datos/historia/identidad/enlace/revision-y-deduplicacion-criterio.md) · Aparecen duplicados o cambia un valor manteniendo el ID / Necesito reconstruir lo que sabíamos en una fecha
+- [Componer pandas, R, Julia y Quarto con contratos](biblioteca/analisis/visual-y-redes/ecosistemas/publicacion-reproducible-criterio.md) · Necesito análisis tabular, inferencia, simulación y una publicación reproducible / Quiero combinar R y Julia sin romper fechas, unidades ni resultados
+- [Asignar cadencia y capacidad a fuentes variables](biblioteca/observacion/adquisicion/planificacion/eventos-efimeros-criterio.md) · Millones de fuentes de acceso irregular y eventos raros / Páginas reaparecen sin avisar o una publicación útil dura poco
+- [Detectar cambios en captura HTTP y contrato de acceso](biblioteca/observacion/adquisicion/lectores/web/representacion-y-auth-criterio.md) · La fuente pasó de pública a restringida o devolvió otro contenido / Un 304 o una pantalla de error puede confundir el lector
+- [Distinguir conectividad agregada de caminos temporales](biblioteca/analisis/visual-y-redes/redes/orden-de-eventos-criterio.md) · Un camino aparece en la red pero requiere eventos en orden / Analizo redes dirigidas ponderadas o comunidades con NetworkX
+- [Vincular mapa y serie por identidad verificable](biblioteca/analisis/visual-y-redes/representaciones/interaccion/mapa-y-serie-criterio.md) · Necesito exploración visual con filtros sincronizados / Quiero volver de un punto, barra o mapa a los registros
+- [Comparar lectores sobre el mismo original](biblioteca/evolucion/instrumentos/lectura/contraste/comparacion-misma-captura-criterio.md) · Dos lectores tienen el mismo conteo pero cambió quién entra / Necesito decidir si promover un reemplazo y cuáles salidas afectan
+- [Promover y vigilar una mejora por estratos](biblioteca/evolucion/decision/despliegue/canarios-por-estrato-criterio.md) · Quiero adoptar un lector o método con retorno reversible / Una mejora promedio puede dañar fuentes raras
+- [Versionar afirmaciones y reabrir conocimiento](biblioteca/evolucion/instrumentos/senal/version-y-vigencia-criterio.md) · Apareció una referencia nueva o un hallazgo dejó de sostenerse / Quiero actualizar una práctica sin perder historia ni cambiar el estándar al evaluar
+- [Revisar una versión de red y la robustez del hallazgo](biblioteca/analisis/visual-y-redes/representaciones/redes/robustez-de-grafos-criterio.md) · Cambió una arista o peso y se movió la centralidad / Una comunidad desaparece con otro método o visualización
+- [Delimitar impacto y reprocesar solo resultados afectados](biblioteca/evolucion/decision/linaje/recalculo-selectivo-criterio.md) · Cambió el método y necesito revisar el historial / Cómo delimito consumidores o particiones dependientes

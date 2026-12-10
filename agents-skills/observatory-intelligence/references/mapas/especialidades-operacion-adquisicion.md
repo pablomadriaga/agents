@@ -1,0 +1,78 @@
+# Especialidades operacion adquisicion
+
+[Todas las ramas](../MAPA.md)
+
+- [Cómo lo hacen los proyectos documentados](../biblioteca/observacion/adquisicion/acceso/adquisicion-legal-datos-publicos/como-lo-hacen-los-proyectos-documentados.md) · doc.3da1c55ca14a7f
+- [Contrato de acceso y reutilización](../biblioteca/observacion/adquisicion/acceso/adquisicion-legal-datos-publicos/contrato-de-acceso-y-reutilizacion.md) · doc.52e31ca1de9954
+- [Procedimiento para recolectar y preservar](../biblioteca/observacion/adquisicion/acceso/adquisicion-legal-datos-publicos/procedimiento-para-recolectar-y-preservar.md) · doc.484e8872195027
+- [Registro de búsquedas](../biblioteca/observacion/adquisicion/acceso/adquisicion-legal-datos-publicos/registro-de-busquedas.md) · doc.8f1d43f985cdf9
+- [Progreso verificable y límites del productor](../biblioteca/observacion/adquisicion/acceso/consumo-masivo-apis/progreso-verificable-y-limites-del-productor.md) · doc.280f686ce3f725
+- [Qué comprobar antes de ampliar volumen](../biblioteca/observacion/adquisicion/acceso/consumo-masivo-apis/que-comprobar-antes-de-ampliar-volumen.md) · doc.7407486ad49f6d
+- [Registro de búsquedas](../biblioteca/observacion/adquisicion/acceso/consumo-masivo-apis/registro-de-busquedas.md) · doc.d5340f1393ac51
+- [Selección por contrato](../biblioteca/observacion/adquisicion/acceso/consumo-masivo-apis/seleccion-por-contrato.md) · doc.a9ee96061ef6d9
+- [Aporte comprobable de las fuentes](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-archivo-y-estadistica/aporte-comprobable-de-las-fuentes.md) · doc.c4d2851da726fd
+- [Dos hallazgos transversales de investigación primaria](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-archivo-y-estadistica/dos-hallazgos-transversales-de-investigacion-pr.md) · doc.afad45fc49769b
+- [Registro de consultas](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-archivo-y-estadistica/registro-de-consultas.md) · doc.1d90b6f738894c
+- [Bitácora de búsquedas](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-asia/bitacora-de-busquedas.md) · doc.4593ff1d1210b5
+- [Del hallazgo metodológico a un control del observatorio](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-asia/del-hallazgo-metodologico-a-un-control-del-obse.md) · doc.22aee361678a79
+- [Ensayo de aceptación propuesto](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-asia/ensayo-de-aceptacion-propuesto.md) · doc.cf5e83a615b875
+- [Métodos comprobados y qué se puede trasladar](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-asia/metodos-comprobados-y-que-se-puede-trasladar.md) · doc.c63c3f207eacb3
+- [Qué hacer según lo que falla](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-asia/que-hacer-segun-lo-que-falla.md) · doc.25a09b54bda4e3
+- [Bitácora de consultas](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-eurasia/bitacora-de-consultas.md) · doc.79c25fd23f33a4
+- [Evidencia por idioma](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-eurasia/evidencia-por-idioma.md) · doc.a467cb2ae50d62
+- [Protocolo transferible al observatorio](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-eurasia/protocolo-transferible-al-observatorio.md) · doc.1135d76b77c1ee
+- [1. Danés · da](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-europa/1-danes-da.md) · doc.b0c0721692f78f
+- [2. Noruego · nb y nn](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-europa/2-noruego-nb-y-nn.md) · doc.fe41506d178671
+- [3. Finés · fi](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-europa/3-fines-fi.md) · doc.e1a8c4df9f4576
+- [4. Polaco · pl](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-europa/4-polaco-pl.md) · doc.b61cdb57440221
+- [5. Checo · cs](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-europa/5-checo-cs.md) · doc.ded6db799fe3a8
+- [6. Eslovaco · sk](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-europa/6-eslovaco-sk.md) · doc.6cb1a6b5e5fa7e
+- [7. Húngaro · hu](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-europa/7-hungaro-hu.md) · doc.d22a31646e14b9
+- [8. Rumano · ro](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-europa/8-rumano-ro.md) · doc.4b523f141f07c1
+- [Bitácora de consultas](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-europa/bitacora-de-consultas.md) · doc.9733562c2ca5b3
+- [Qué se transfiere al observatorio](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/fuentes-adversas-europa/que-se-transfiere-al-observatorio.md) · doc.ce467ca44d37a1
+- [1. Identificá qué se repite](../biblioteca/ingenieria-de-datos/historia/identidad-deduplicacion-y-revision/1-identifica-que-se-repite.md) · doc.29c8cf03cb1e00
+- [2. Normalizá sin perder la evidencia](../biblioteca/ingenieria-de-datos/historia/identidad-deduplicacion-y-revision/2-normaliza-sin-perder-la-evidencia.md) · doc.4b01440ffea97c
+- [3. Generá candidatos y evaluá vínculos](../biblioteca/ingenieria-de-datos/historia/identidad-deduplicacion-y-revision/3-genera-candidatos-y-evalua-vinculos.md) · doc.96d615a6a877c6
+- [4. Medí los falsos merges y splits donde ocurren](../biblioteca/ingenieria-de-datos/historia/identidad-deduplicacion-y-revision/4-medi-los-falsos-merges-y-splits-donde-ocurren.md) · doc.9b8a024eb2874c
+- [5. Revisá fusiones y construí maestros reversibles](../biblioteca/ingenieria-de-datos/historia/identidad-deduplicacion-y-revision/5-revisa-fusiones-y-construi-maestros-reversibl.md) · doc.ed1d4005322b49
+- [6. Administrá los tiempos y los reintentos](../biblioteca/ingenieria-de-datos/historia/identidad-deduplicacion-y-revision/6-administra-los-tiempos-y-los-reintentos.md) · doc.7acb4c33a7807b
+- [7. Elegí software por tarea y con un contrato estable](../biblioteca/ingenieria-de-datos/historia/identidad-deduplicacion-y-revision/7-elegi-software-por-tarea-y-con-un-contrato-es.md) · doc.e68f7bb1f5ba98
+- [Consultas ejecutadas](../biblioteca/ingenieria-de-datos/historia/identidad-deduplicacion-y-revision/consultas-ejecutadas.md) · doc.8d4be14b98e778
+- [Bitácoras y fuentes por idioma](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/metodologias-adquisicion-fuentes-adversas/bitacoras-y-fuentes-por-idioma.md) · doc.f18cb11c21943c
+- [Contrato de una lectura útil para investigar](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/metodologias-adquisicion-fuentes-adversas/contrato-de-una-lectura-util-para-investigar.md) · doc.ea70eb1934309c
+- [Decisiones extraídas de la investigación](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/metodologias-adquisicion-fuentes-adversas/decisiones-extraidas-de-la-investigacion.md) · doc.d02f4ac466d415
+- [Lengua y escritura como variables de observación](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/metodologias-adquisicion-fuentes-adversas/lengua-y-escritura-como-variables-de-observacio.md) · doc.a1160886e15b1d
+- [Marco de observación y denominadores](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/metodologias-adquisicion-fuentes-adversas/marco-de-observacion-y-denominadores.md) · doc.8dc31319d14ee5
+- [Publicaciones efímeras y programación](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/metodologias-adquisicion-fuentes-adversas/publicaciones-efimeras-y-programacion.md) · doc.7d4239ddc4e2fa
+- [Qué se puede afirmar cuando faltan observaciones](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/metodologias-adquisicion-fuentes-adversas/que-se-puede-afirmar-cuando-faltan-observacione.md) · doc.f98b643aaf7aaa
+- [Qué versión se observó y qué cambió](../biblioteca/observacion/adquisicion/fuentes-dificiles/estudios/metodologias-adquisicion-fuentes-adversas/que-version-se-observo-y-que-cambio.md) · doc.ef6b903330aeaa
+- [Cadencia, recuperación y cambios de método](../biblioteca/ingenieria-de-datos/historia/monitoreo-incremental/cadencia-recuperacion-y-cambios-de-metodo.md) · doc.af856f8dc4aad1
+- [Carga incremental y sincronización](../biblioteca/ingenieria-de-datos/historia/monitoreo-incremental/carga-incremental-y-sincronizacion.md) · doc.384c3bd405e558
+- [Cómo elegir un lector y una señal](../biblioteca/ingenieria-de-datos/historia/monitoreo-incremental/como-elegir-un-lector-y-una-senal.md) · doc.6b5ef7a8fb7429
+- [Cómputo incremental, particiones e impacto](../biblioteca/ingenieria-de-datos/historia/monitoreo-incremental/computo-incremental-particiones-e-impacto.md) · doc.f3efe8b628d39e
+- [Reutilización y prueba comparativa](../biblioteca/ingenieria-de-datos/historia/monitoreo-incremental/reutilizacion-y-prueba-comparativa.md) · doc.b7a3258892cc51
+- [Señales y atribución](../biblioteca/ingenieria-de-datos/historia/monitoreo-incremental/senales-y-atribucion.md) · doc.89337c8f2f7ad4
+- [1. Descubrí representaciones y registrá el alcance](../biblioteca/observacion/adquisicion/acceso/scraping-fuentes-cambiantes/1-descubri-representaciones-y-registra-el-alcan.md) · doc.b968ae1e1964c6
+- [2. Fijá una identidad por uso](../biblioteca/observacion/adquisicion/acceso/scraping-fuentes-cambiantes/2-fija-una-identidad-por-uso.md) · doc.b597630e326694
+- [3. Adquirí por HTTP y escalá con evidencia](../biblioteca/observacion/adquisicion/acceso/scraping-fuentes-cambiantes/3-adquiri-por-http-y-escala-con-evidencia.md) · doc.66b08a9b2809b5
+- [4. Paginación con altas, retiros y reordenamientos](../biblioteca/observacion/adquisicion/acceso/scraping-fuentes-cambiantes/4-paginacion-con-altas-retiros-y-reordenamiento.md) · doc.2793b930f9008e
+- [5. PDF, imágenes y documentos mixtos](../biblioteca/observacion/adquisicion/acceso/scraping-fuentes-cambiantes/5-pdf-imagenes-y-documentos-mixtos.md) · doc.ebe44b4c8ab899
+- [6. Presupuesto por origen y recuperación](../biblioteca/observacion/adquisicion/acceso/scraping-fuentes-cambiantes/6-presupuesto-por-origen-y-recuperacion.md) · doc.54e8f5f1f9b493
+- [7. Preservá evidencia y distinguí diferencias](../biblioteca/observacion/adquisicion/acceso/scraping-fuentes-cambiantes/7-preserva-evidencia-y-distingui-diferencias.md) · doc.0473f60b2bfab9
+- [8. Seleccioná lectores con una prueba de aceptación](../biblioteca/observacion/adquisicion/acceso/scraping-fuentes-cambiantes/8-selecciona-lectores-con-una-prueba-de-aceptac.md) · doc.8bafc1ecc211e2
+- [Registro de las 30 consultas web](../biblioteca/observacion/adquisicion/acceso/scraping-fuentes-cambiantes/registro-de-las-30-consultas-web.md) · doc.f9b898d2376137
+- [1. Catalogar y perfilar fuentes](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/1-catalogar-y-perfilar-fuentes.md) · doc.ff7c4cfc8ef6f4
+- [10. Publicar y dejar explorar](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/10-publicar-y-dejar-explorar.md) · doc.15e37674882235
+- [2. Programar revisitas y recuperaciones](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/2-programar-revisitas-y-recuperaciones.md) · doc.6b4807de2937f8
+- [3. Elegir el lector y fijar su contrato](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/3-elegir-el-lector-y-fijar-su-contrato.md) · doc.f2c64d5dd3ab80
+- [4. Preservar evidencia recuperable](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/4-preservar-evidencia-recuperable.md) · doc.689964b368492d
+- [5. Ingerir, deduplicar y aplicar diferencias](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/5-ingerir-deduplicar-y-aplicar-diferencias.md) · doc.df2e4e465dbe44
+- [6. Procesar flujos en tránsito y mantener historia](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/6-procesar-flujos-en-transito-y-mantener-histor.md) · doc.51ffcc42cfe26a
+- [7. Medir faltantes y atribuir cambios](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/7-medir-faltantes-y-atribuir-cambios.md) · doc.af4d46ff4387d2
+- [8. Analizar las capas de realidad](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/8-analizar-las-capas-de-realidad.md) · doc.287c53c5cc9c9c
+- [9. Minar, contrastar y versionar hallazgos](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/9-minar-contrastar-y-versionar-hallazgos.md) · doc.eb450db180ca0e
+- [Condiciones operativas](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/condiciones-operativas.md) · doc.1b72bb151f2156
+- [Etapas y decisiones](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/etapas-y-decisiones.md) · doc.f6dbbe74e03484
+- [Metaobservación, evaluación y reprocesamiento](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/metaobservacion-evaluacion-y-reprocesamiento.md) · doc.79143d3b8ae0e2
+- [Top 40 actualizado](../biblioteca/observacion/operacion/workflow-fuentes-cambiantes/top-40-actualizado.md) · doc.bd5c88e2d08681

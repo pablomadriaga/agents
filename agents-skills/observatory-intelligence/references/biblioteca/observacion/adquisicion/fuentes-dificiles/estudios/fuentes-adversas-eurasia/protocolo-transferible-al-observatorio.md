@@ -1,0 +1,24 @@
+# Protocolo transferible al observatorio
+
+[Adquisición y preservación en condiciones difíciles](../../../../../../investigacion-observatorios/fuentes-adversas-eurasia.md)
+
+
+| Problema | Qué registrar | Cómo verificar antes de publicar |
+| --- | --- | --- |
+| Una publicación cambia o desaparece entre visitas | Inventario de publicaciones y colecciones esperadas, fuente y canal autorizados, fecha de publicación si está respaldada, hora de captura, URL original, revisiones y configuración del lector | Compará inventario, respuestas y capturas. Probá reproducción fuera de la página en vivo y enumerá recursos o rangos faltantes. Medí demora entre publicación observada y captura, y cobertura sobre un marco con denominador conocido. |
+| Un portal cambia de formato, profundidad o paginación | Versión de lector, contexto de la solicitud, selección de entradas, límites de profundidad, cursores y resultados parciales | Cotejá una muestra con la vista del productor y el recuento esperado. Contrastá el lector actual y el anterior sobre las mismas capturas. Marcá como desconocido el alcance que no pudiste enumerar. |
+| OCR de soportes degradados y escrituras diversas | Archivo original, soporte y posición, imagen derivada, segmentos y orden de lectura, idioma y escritura, modelo, texto crudo, normalización, revisión y referencias al facsímil | Usá referencia humana estratificada por lengua, tipografía, época, calidad y plantilla. Medí CER, WER, recuperación de consultas y exactitud para campos decisivos. Mostrá fallos por estrato y resultados sobre un conjunto reservado. |
+| Una serie tiene huecos o rompe continuidad | Inventario de unidades y períodos, valor original, estado de calidad, fuente secundaria, cambio de estación o instrumento, método y alcance de recuperación o ajuste | Compará cobertura por estación y período. Reservá cortes que imiten la longitud, la ubicación y la época de faltantes reales. Informá error fuera de muestra, incertidumbre, efecto sobre extremos y sesgo de excluir series con menos cobertura. |
+| Fragmentación de una colección durante una crisis | Responsable del depósito, horas observadas, autoridad y restricciones de uso, materiales esperados y recibidos, integridad, duplicados y pendientes | Verificá identidad y hashes en cada traspaso. Probá restauración de copias, preservá la secuencia de custodia y comprobá permisos de acceso por tipo de material. Exponé cobertura agregada cuando el detalle de adquisición sea sensible. |
+
+**Secuencia de decisiones.** Recuperá primero el original autorizado o una copia con procedencia. Si existe una fuente alterna, comprobá equivalencia de alcance antes de integrar sus valores. Si el hueco persiste, evaluá cuál estimando admite imputación. Los catálogos, expedientes o publicaciones ausentes se marcan como faltantes observacionales. Una estimación numérica validada entra en un campo derivado con su incertidumbre. Reconstruí las salidas a partir de manifestaciones, transcripción, máscaras de faltantes y versiones de reglas. Con el mismo corte de evidencia, compará contra una reconstrucción completa.
+
+**Sesgos distintos requieren controles distintos.** El sesgo editorial se prueba ampliando autorizadamente el marco de inventario y conciliando colecciones. El sesgo de una captura incompleta se prueba reproduciendo la página archivada y cotejando conteos y recursos. El sesgo de OCR se prueba con referencia humana y búsquedas de términos frecuentes y raros. El sesgo de una serie faltante puede depender del propio fenómeno, como fallas de instrumentos durante eventos extremos. Probá escenarios en que los tramos perdidos son sistemáticamente distintos de los observados y comunicá el rango de resultados compatibles.
+
+**Registro de estados.** Usá al menos `observado`, `cero observado`, `faltante`, `inaccesible`, `fuera de alcance`, `captura parcial`, `recuperado del original` y `estimado`. Acompañá los estados con intervalos y denominadores de cobertura. En una serie, preservá el estado inicial aunque el valor se recupere después. En un corte web, preservá la diferencia entre ausencia evidenciada dentro de un inventario completo y hueco de observación.
+
+**Alcance de la investigación.** Verifiqué texto en los ocho idiomas pedidos. En búlgaro la evidencia metodológica local consultada es institucional y el experimento de OCR está en inglés. En árabe pude leer el cuerpo del estudio archivístico y de la tesis climática, y un resumen del trabajo experimental de OCR. Las búsquedas de llenado de huecos en hebreo llegaron a una ficha institucional sobre una base homogeneizada, con detalle metodológico de imputación insuficiente en el cuerpo accesible. Estas fuentes sostienen decisiones de adquisición y evaluación. Queda medir rendimiento y cobertura con material autorizado del observatorio.
+
+---
+
+[Mapa](../../../../../../MAPA.md) · doc.1135d76b77c1ee

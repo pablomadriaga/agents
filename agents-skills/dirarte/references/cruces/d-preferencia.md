@@ -1,0 +1,21 @@
+# Recorridos desde Evaluar preferencia sin importar un umbral ajeno
+
+[Volver a la decisión](../biblioteca/produccion/direccion/validacion/preferencia.md)
+
+- [Traducir «premium», «misterioso» o «atractivo» en decisiones](../biblioteca/arte/direccion/concepto/intencion/lectura.md)
+- [Elegir, comparar y comprar sin inducir errores](../biblioteca/interfaz/experiencia/recorridos/eleccion.md)
+- [Se miran variantes del mismo problema](../biblioteca/arte/direccion/contrastes/decisiones/18-se-miran-variantes-del-mismo-problema.md)
+- [Búsqueda y criterio de relevancia](../biblioteca/interfaz/experiencia/percepcion/01/busqueda-y-criterio-de-relevancia.md)
+- [Cómo cambiaron las preguntas](../biblioteca/interfaz/experiencia/percepcion/01/como-cambiaron-las-preguntas.md)
+- [Cómo cambió la superficie que se está evaluando](../biblioteca/interfaz/experiencia/percepcion/01/como-cambio-la-superficie-que-se-esta-evaluando.md)
+- [Evidencia reciente priorizada](../biblioteca/interfaz/experiencia/percepcion/01/evidencia-reciente-priorizada.md)
+- [Qué permite afirmar cada medición](../biblioteca/interfaz/experiencia/percepcion/01/que-permite-afirmar-cada-medicion.md)
+- [Análisis y sensibilidad](../biblioteca/interfaz/experiencia/percepcion/04/analisis-y-sensibilidad.md)
+- [Diseño empírico propuesto](../biblioteca/interfaz/experiencia/percepcion/04/diseno-empirico-propuesto.md)
+- [Pregunta e hipótesis](../biblioteca/interfaz/experiencia/percepcion/04/pregunta-e-hipotesis.md)
+- [Qué le provoca a cada tipo de visitante](../biblioteca/interfaz/experiencia/percepcion/04/que-le-provoca-a-cada-tipo-de-visitante.md)
+- [Regla de diseño que se ensaya](../biblioteca/interfaz/experiencia/percepcion/04/regla-de-diseno-que-se-ensaya.md)
+- [Cuándo una etapa está realmente cerrada](../biblioteca/produccion/direccion/validacion/entrega/acabado.md)
+- [03 · Referencias y apuesta visual](../biblioteca/arte/direccion/metodo/etapas/01-a-08/03-referencias-y-apuesta-visual.md)
+- [08 · Revisión y entrega](../biblioteca/arte/direccion/metodo/etapas/01-a-08/08-revision-y-entrega.md)
+- [15 · Evaluación](../biblioteca/arte/direccion/metodo/etapas/09-a-16/15-evaluacion.md)

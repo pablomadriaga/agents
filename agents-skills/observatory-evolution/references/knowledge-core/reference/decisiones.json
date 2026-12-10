@@ -1,0 +1,131 @@
+{
+  "version": "0.5",
+  "familias": {
+    "operacion-multifuente": {
+      "decision": "Escoger lectores, cadencias, preservación y procesamiento para un universo de fuentes con contratos distintos.",
+      "limite": "Para atribuir una divergencia concreta o reconstruir un resultado al corte, abrir observación y tiempo. Para adoptar una revisión, abrir evidencia y metodología."
+    },
+    "observacion-y-tiempo": {
+      "decision": "Determinar qué cambió en lo observado, recuperar un corte histórico o localizar salidas afectadas.",
+      "limite": "Si la decisión principal es sustituir un método o sostener una afirmación, revisar evidencia y metodología."
+    },
+    "inferencia-y-descubrimiento": {
+      "decision": "Abrir preguntas nuevas, cuestionar una premisa o decidir si una pista o efecto resiste confirmación separada.",
+      "limite": "Para medir cuánto cambia una conclusión al variar un supuesto conocido, revisar modelos y observaciones."
+    },
+    "visuales-y-relaciones": {
+      "decision": "Verificar miembros de una selección, recorridos entre entidades o cambios debidos a la escala territorial.",
+      "limite": "Una salida visual solo entra aquí si la selección, la escala o el orden de los vínculos afecta la decisión."
+    },
+    "modelos-y-observaciones": {
+      "decision": "Encontrar qué supuesto cambia una acción o decidir en qué observación conviene gastar recursos.",
+      "limite": "Si la duda principal es una pérdida de cobertura de fuente, empezar por observación y tiempo."
+    },
+    "evidencia-y-metodologia": {
+      "decision": "Decidir si se puede publicar, corregir una afirmación o adoptar un método con el protocolo fijado.",
+      "limite": "Si se pide estimar un efecto original o reconstruir un resultado al corte, seguir su familia específica."
+    }
+  },
+  "fichas": {
+    "recorrido-ramificado": {
+      "decision": "Abrir, cruzar o reabrir ramas según la evidencia y qué podría cambiar en la investigación.",
+      "insumos": ["pregunta y presupuesto", "etapa y versiones de la evidencia", "supuestos y dependencias compartidas"],
+      "evidencia": ["pregunta que surgió y registro que la origina", "ramas cruzadas con unidades y corte", "objeción fuerte y predicción discriminante", "alcance de la reapertura"],
+      "continuar": [
+        {"si": "Hay una pista exploratoria que necesita confirmación separada", "ficha": "exploracion-adaptativa"},
+        {"si": "Una objeción puede invertir un hallazgo o una decisión", "ficha": "robustez-de-hallazgos"},
+        {"si": "La objeción afecta la capacidad vigente o una candidata", "ficha": "promocion-versionada"}
+      ]
+    },
+    "workflow-fuentes-cambiantes": {
+      "decision": "Asignar tecnología y método por etapa y fijar cómo se reanuda, verifica y revisa cada ruta.",
+      "insumos": ["pregunta y producto", "perfiles, acceso y cobertura por fuente", "presupuesto de adquisición, latencia y retención"],
+      "evidencia": ["política de lectores, cadencia y recuperación", "contratos de captura, identidad y progreso", "capas y productos rastreables a revisiones", "señales y alcance de reprocesamiento"],
+      "continuar": [
+        {"si": "Una diferencia visible puede venir de cobertura, publicación o instrumento", "ficha": "origen-del-cambio"},
+        {"si": "Una versión candidata requiere evaluación y decisión de adopción", "ficha": "promocion-versionada"},
+        {"si": "Un cambio confirmado puede afectar productos históricos", "ficha": "impacto-verificado"}
+      ]
+    },
+    "origen-del-cambio": {
+      "decision": "Distinguir un cambio del fenómeno de cobertura, lector o registro.",
+      "insumos": ["capturas comparables", "cobertura y criterio de inclusión por captura", "IDs por corte"],
+      "evidencia": ["miembros comunes y ausentes", "cambio observado y explicación que queda abierta"],
+      "continuar": [{"si": "La corrección altera lo que se sabía en un corte anterior", "ficha": "tiempo-y-recalculo"}]
+    },
+    "tiempo-y-recalculo": {
+      "decision": "Reconstruir el resultado tal como se conocía a una fecha y contrastarlo con una revisión.",
+      "insumos": ["fecha del hecho", "fecha de conocimiento o carga", "revisiones y transformación vigente"],
+      "evidencia": ["resultado a cada corte", "IDs o revisiones que explican la diferencia"],
+      "continuar": [{"si": "La corrección cambia datos que consumen varias salidas", "ficha": "impacto-verificado"}]
+    },
+    "impacto-verificado": {
+      "decision": "Delimitar qué productos y particiones hay que recalcular tras un cambio.",
+      "insumos": ["membresía anterior y nueva", "dependencias por campos y particiones", "versión publicada"],
+      "evidencia": ["diferencias exactas incluso con totales iguales", "lista de salidas afectadas y excluidas"],
+      "continuar": [{"si": "La diferencia deriva de una versión candidata del método", "ficha": "promocion-versionada"}]
+    },
+    "causalidad": {
+      "decision": "Determinar qué efecto de una intervención podría identificarse con el diseño existente.",
+      "insumos": ["unidad y desenlace", "regla de asignación y fechas", "grupo de comparación y mediciones previas"],
+      "evidencia": ["contraste ajustado o verificable", "supuesto de identificación y explicación rival viva"],
+      "continuar": [{"si": "Falta una medición para distinguir dos causas compatibles", "ficha": "valor-de-informacion"}]
+    },
+    "exploracion-adaptativa": {
+      "decision": "Separar una pista encontrada en la búsqueda de una hipótesis que replicó.",
+      "insumos": ["universo de candidatos probados", "regla previa de contraste", "reserva y registro de exposiciones"],
+      "evidencia": ["predicado fijado y fase que lo originó", "confirmación en reserva o estado exploratorio"],
+      "recurso": {"ruta": "scripts/descubrir.py", "uso": "Para contrastar segmentos y rezagos, ejecutar la exploración con un plan y sellar la lista antes de abrir la reserva."},
+      "continuar": [{"si": "El hallazgo confirmado se va a publicar con su alcance", "ficha": "afirmacion-y-objecion"}]
+    },
+    "escala-territorial": {
+      "decision": "Comprobar si una tasa o ranking depende de cómo se agrupan las zonas.",
+      "insumos": ["registros o tasas con numeradores y denominadores", "pertenencia y versión de zonas"],
+      "evidencia": ["tasas reconstruidas en ambas escalas", "cambios de orden y miembros afectados"],
+      "continuar": [{"si": "La comparación debe recuperarse de una selección del mapa", "ficha": "interaccion-reproducible"}]
+    },
+    "redes-temporales": {
+      "decision": "Determinar si existe un recorrido admisible por orden, identidad y tipo de vínculos.",
+      "insumos": ["eventos dirigidos con identidades y tiempos", "regla de continuidad y tiempo"],
+      "evidencia": ["secuencia testigo de IDs o primer salto imposible", "diferencia frente a la red agregada"],
+      "continuar": [{"si": "Se necesita volver de una arista seleccionada a sus eventos", "ficha": "interaccion-reproducible"}]
+    },
+    "interaccion-reproducible": {
+      "decision": "Confirmar qué registros representa una selección visual y si reproduce el indicador.",
+      "insumos": ["predicado y orden de filtros", "identidades y granularidad de cada vista", "captura o revisión"],
+      "evidencia": ["conjunto exacto de IDs y denominador", "reproducción del agregado o diferencia de selección"],
+      "continuar": [{"si": "La selección reveló una nueva pista para confirmar", "ficha": "exploracion-adaptativa"}]
+    },
+    "sensibilidad-escenarios": {
+      "decision": "Elegir una acción cuando cambian escenarios o supuestos y se conocen resultados comparables.",
+      "insumos": ["acciones, costos o pérdidas", "escenarios plausibles", "criterio de decisión"],
+      "evidencia": ["acción por escenario", "umbral de inversión o decisión robusta al criterio declarado"],
+      "continuar": [{"si": "Importa priorizar una medición que resuelva la decisión", "ficha": "valor-de-informacion"}]
+    },
+    "valor-de-informacion": {
+      "decision": "Priorizar qué medir para reducir decisiones equivocadas o cambiar la acción.",
+      "insumos": ["acciones y pérdidas", "señales que ofrece cada medición", "presupuesto y cobertura"],
+      "evidencia": ["valor incremental neto y acción condicionada", "incertidumbre que sigue viva"],
+      "continuar": [{"si": "La medición toca una falta de cobertura de una fuente", "ficha": "origen-del-cambio"}]
+    },
+    "robustez-de-hallazgos": {
+      "decision": "Encontrar qué variación, pérdida de soporte o umbral invertiría un hallazgo concreto.",
+      "insumos": ["hallazgo e indicador actuales", "variantes plausibles sobre evidencia comparable", "umbral de decisión"],
+      "evidencia": ["escenario de quiebre o margen", "miembros y condiciones que alteran la conclusión"],
+      "continuar": [{"si": "Hace falta elegir la medición que distingue causas", "ficha": "valor-de-informacion"}]
+    },
+    "afirmacion-y-objecion": {
+      "decision": "Delimitar qué se puede afirmar o corregir después de recibir una objeción.",
+      "insumos": ["afirmación e ID o versión", "soporte y evidencia contradictoria", "salidas consumidoras"],
+      "evidencia": ["afirmación revisada con alcance y respaldo", "objeción abierta o resuelta y usos afectados"],
+      "continuar": [{"si": "La corrección exige reconstruir una edición anterior", "ficha": "tiempo-y-recalculo"}]
+    },
+    "promocion-versionada": {
+      "decision": "Adoptar, pilotear o retener un método bajo el mismo criterio y casos críticos.",
+      "insumos": ["control y candidato versionados", "corpus común y política fijada", "regresiones y centinelas"],
+      "evidencia": ["diferencias con soporte comparable", "dictamen, centinelas y reversión"],
+      "recurso": {"ruta": "scripts/referencia.py", "uso": "El comando evaluar compara resultados categóricos anclados con centinelas."},
+      "continuar": [{"si": "La nueva versión altera membresías de productos publicados", "ficha": "impacto-verificado"}]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+# Especialidades ciencia metodos
+
+[Todas las ramas](../MAPA.md)
+
+- [D1 Una dos o varias skills](../biblioteca/observacion/seleccion/alternativas/d1-una-dos-o-varias-skills.md) · doc.b1a14eb8667060
+- [D2 Índice y búsqueda](../biblioteca/observacion/seleccion/alternativas/d2-indice-y-busqueda.md) · doc.c5e688459e84d9
+- [D3 Core y runtime](../biblioteca/observacion/seleccion/alternativas/d3-core-y-runtime.md) · doc.8f341991461370
+- [D4 Modelos de grafo y almacenamiento](../biblioteca/observacion/seleccion/alternativas/d4-modelos-de-grafo-y-almacenamiento.md) · doc.3bac5dc1cf46f8
+- [D5 Autoridad de evolución](../biblioteca/observacion/seleccion/alternativas/d5-autoridad-de-evolucion.md) · doc.53c511218f81b4
+- [D6 Unidad de conocimiento](../biblioteca/observacion/seleccion/alternativas/d6-unidad-de-conocimiento.md) · doc.c127ebf107708f
+- [Tensiones que pueden cambiar la arquitectura](../biblioteca/observacion/seleccion/alternativas/tensiones-que-pueden-cambiar-la-arquitectura.md) · doc.237e27aab395e6
+- [A1 Navegación](../biblioteca/observacion/seleccion/areas/a1-navegacion.md) · doc.012dd6a6a5e95c
+- [A2 Catálogo](../biblioteca/observacion/seleccion/areas/a2-catalogo.md) · doc.d9867d532c0238
+- [A3 Fuentes](../biblioteca/observacion/seleccion/areas/a3-fuentes.md) · doc.0247ae1b07a1f9
+- [A4 Cambios](../biblioteca/observacion/seleccion/areas/a4-cambios.md) · doc.8f0007d982df7c
+- [A5 Evidencia](../biblioteca/observacion/seleccion/areas/a5-evidencia.md) · doc.c3ee240e96743c
+- [A6 Descubrimiento](../biblioteca/observacion/seleccion/areas/a6-descubrimiento.md) · doc.f1142871b76efa
+- [A7 Evolución](../biblioteca/observacion/seleccion/areas/a7-evolucion.md) · doc.8517937cf51bf4
+- [A8 Grafos](../biblioteca/observacion/seleccion/areas/a8-grafos.md) · doc.746160e4f1ecf4
+- [Decisiones para el Knowledge Core](../biblioteca/ciencia-de-datos/mineria/formacion/curriculos-mineria-de-datos/decisiones-para-el-knowledge-core.md) · doc.93492c73f9e07a
+- [Lo que se puede recuperar de las carreras](../biblioteca/ciencia-de-datos/mineria/formacion/curriculos-mineria-de-datos/lo-que-se-puede-recuperar-de-las-carreras.md) · doc.d33d45a00ac4ec
+- [Qué enseñar a ejecutar por tipo de descubrimiento](../biblioteca/ciencia-de-datos/mineria/formacion/curriculos-mineria-de-datos/que-ensenar-a-ejecutar-por-tipo-de-descubrimien.md) · doc.94af8be557b25d
+- [Registro de búsquedas](../biblioteca/ciencia-de-datos/mineria/formacion/curriculos-mineria-de-datos/registro-de-busquedas.md) · doc.1c63ef5ede8e33
+- [Ecosistemas que vale la pena observar](../biblioteca/analisis/implementacion/ecosistemas-cientificos/ecosistemas-que-vale-la-pena-observar.md) · doc.a25d449860a0fa
+- [Experimentos propuestos](../biblioteca/analisis/implementacion/ecosistemas-cientificos/experimentos-propuestos.md) · doc.66cacc252e6857
+- [Integración y reproducibilidad](../biblioteca/analisis/implementacion/ecosistemas-cientificos/integracion-y-reproducibilidad.md) · doc.5c5cd26655a20b
+- [Posición](../biblioteca/analisis/implementacion/ecosistemas-cientificos/posicion.md) · doc.5dbc90a6906ec3
+- [Qué muestran las once imágenes](../biblioteca/analisis/implementacion/ecosistemas-cientificos/que-muestran-las-once-imagenes.md) · doc.e73036eec49877
+- [Galerías como fuentes vivas](../biblioteca/analisis/visual-y-redes/representaciones/inteligencia-visual/galerias-como-fuentes-vivas.md) · doc.1c6e4ac1398b4b
+- [Instrumentos según la pregunta](../biblioteca/analisis/visual-y-redes/representaciones/inteligencia-visual/instrumentos-segun-la-pregunta.md) · doc.b5be7d402b9783
+- [Lectura de las imágenes](../biblioteca/analisis/visual-y-redes/representaciones/inteligencia-visual/lectura-de-las-imagenes.md) · doc.8009251fa3d4b4
+- [Pruebas visuales propuestas](../biblioteca/analisis/visual-y-redes/representaciones/inteligencia-visual/pruebas-visuales-propuestas.md) · doc.f323d2b2caab78
+- [Qué cambia en el observatorio](../biblioteca/analisis/visual-y-redes/representaciones/inteligencia-visual/que-cambia-en-el-observatorio.md) · doc.9ec7909416dd94
+- [Vistas coordinadas](../biblioteca/analisis/visual-y-redes/representaciones/inteligencia-visual/vistas-coordinadas.md) · doc.0faa0d1326d5d3
+- [Catálogos de skills, agentes y scripts](../biblioteca/observacion/seleccion/inventario-tecnologias-y-metodologias/catalogos-de-skills-agentes-y-scripts.md) · doc.c63f0565bf31f1
+- [Idiomas de investigación](../biblioteca/observacion/seleccion/inventario-tecnologias-y-metodologias/idiomas-de-investigacion.md) · doc.2bccdf6c92a178
+- [Metodologías](../biblioteca/observacion/seleccion/inventario-tecnologias-y-metodologias/metodologias.md) · doc.37dc08c7e758ae
+- [Tecnologías](../biblioteca/observacion/seleccion/inventario-tecnologias-y-metodologias/tecnologias.md) · doc.109797c3e9f7a0
+- [Aceptación de una ruta de trabajo](../biblioteca/analisis/implementacion/julia-y-r-interoperabilidad/aceptacion-de-una-ruta-de-trabajo.md) · doc.225d5509d39340
+- [Dos repartos de trabajo científico](../biblioteca/analisis/implementacion/julia-y-r-interoperabilidad/dos-repartos-de-trabajo-cientifico.md) · doc.6d0c1764181447
+- [Elegí la frontera de ejecución](../biblioteca/analisis/implementacion/julia-y-r-interoperabilidad/elegi-la-frontera-de-ejecucion.md) · doc.7366ca88475f1d
+- [Pactá el formato y las reglas de intercambio](../biblioteca/analisis/implementacion/julia-y-r-interoperabilidad/pacta-el-formato-y-las-reglas-de-intercambio.md) · doc.b8929140899de4
+- [Publicá con Quarto a partir de artefactos aprobados](../biblioteca/analisis/implementacion/julia-y-r-interoperabilidad/publica-con-quarto-a-partir-de-artefactos-aprob.md) · doc.083f83ec115ebe
+- [Registro de 30 consultas](../biblioteca/analisis/implementacion/julia-y-r-interoperabilidad/registro-de-30-consultas.md) · doc.7c8df1df1cf10e
+- [Reproducí el entorno efectivo y los cambios de versión](../biblioteca/analisis/implementacion/julia-y-r-interoperabilidad/reproduci-el-entorno-efectivo-y-los-cambios-de.md) · doc.ffb8ff85685cb9
+- [Alternativas para un agente explorador](../biblioteca/ciencia-de-datos/descubrimiento/metodologias-de-descubrimiento/alternativas-para-un-agente-explorador.md) · doc.c1a91c1acfdbdb
+- [Cómo evaluar un hallazgo](../biblioteca/ciencia-de-datos/descubrimiento/metodologias-de-descubrimiento/como-evaluar-un-hallazgo.md) · doc.af3b2eacdb2ce0
+- [El problema de investigación](../biblioteca/ciencia-de-datos/descubrimiento/metodologias-de-descubrimiento/el-problema-de-investigacion.md) · doc.474782b0e169dc
+- [Estrategia de descubrimiento](../biblioteca/ciencia-de-datos/descubrimiento/metodologias-de-descubrimiento/estrategia-de-descubrimiento.md) · doc.12379db7e687fd
+- [Evolución del conocimiento científico](../biblioteca/ciencia-de-datos/descubrimiento/metodologias-de-descubrimiento/evolucion-del-conocimiento-cientifico.md) · doc.6f4f1e00c1dcd0
+- [Pruebas de descubrimiento propuestas](../biblioteca/ciencia-de-datos/descubrimiento/metodologias-de-descubrimiento/pruebas-de-descubrimiento-propuestas.md) · doc.7ed508f69064bb
+- [Ruta por problema](../biblioteca/ciencia-de-datos/descubrimiento/metodologias-de-descubrimiento/ruta-por-problema.md) · doc.654c1235d62114
+- [1. Leé la captura por trozos con un esquema](../biblioteca/analisis/implementacion/pandas-para-observatorios/1-lee-la-captura-por-trozos-con-un-esquema.md) · doc.460e0ffe2d0e93
+- [2. Cruzá con cardinalidad comprobada](../biblioteca/analisis/implementacion/pandas-para-observatorios/2-cruza-con-cardinalidad-comprobada.md) · doc.e6971bbdf1b132
+- [3. Reconciliá duplicados y guardá el linaje](../biblioteca/analisis/implementacion/pandas-para-observatorios/3-reconcilia-duplicados-y-guarda-el-linaje.md) · doc.35e8d30f837514
+- [4. Tratá fechas, tipos y faltantes como parte del método](../biblioteca/analisis/implementacion/pandas-para-observatorios/4-trata-fechas-tipos-y-faltantes-como-parte-del.md) · doc.54db037b0d2d87
+- [5. Materializá Parquet y medí el límite](../biblioteca/analisis/implementacion/pandas-para-observatorios/5-materializa-parquet-y-medi-el-limite.md) · doc.806e76a140cf6e
+- [Registro de 5 consultas](../biblioteca/analisis/implementacion/pandas-para-observatorios/registro-de-5-consultas.md) · doc.b5182194af121b
+- [Verificación antes de publicar](../biblioteca/analisis/implementacion/pandas-para-observatorios/verificacion-antes-de-publicar.md) · doc.6686297e491479

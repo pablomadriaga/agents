@@ -1,0 +1,252 @@
+{
+  "version": "0.4.0",
+  "terminos_especificos": ["bitemporal", "maup", "causalidad", "monte carlo", "defeater"],
+  "familias": {
+    "operacion-multifuente": {
+      "alcance": "Diseñar o revisar una cadena de observación que combina lectores, cadencias, modos de recuperación y procesamiento a gran escala.",
+      "fichas": ["workflow-fuentes-cambiantes"]
+    },
+    "observacion-y-tiempo": {
+      "alcance": "Entender qué cambió en los datos, qué se sabía al publicar un resultado y qué salidas revisar o volver a calcular.",
+      "fichas": ["origen-del-cambio", "tiempo-y-recalculo", "impacto-verificado"]
+    },
+    "inferencia-y-descubrimiento": {
+      "alcance": "Descubrir preguntas nuevas, contrastar patrones y objeciones o distinguir un efecto de la selección o la composición.",
+      "fichas": ["causalidad", "exploracion-adaptativa", "recorrido-ramificado"]
+    },
+    "visuales-y-relaciones": {
+      "alcance": "Interpretar cambios al reagrupar zonas, seguir un recorrido entre entidades en el tiempo, o conservar la misma selección entre vistas.",
+      "fichas": ["escala-territorial", "redes-temporales", "interaccion-reproducible"]
+    },
+    "modelos-y-observaciones": {
+      "alcance": "Comparar decisiones si cambian los supuestos de un modelo, o elegir la medición siguiente que pueda cambiar la decisión.",
+      "fichas": ["sensibilidad-escenarios", "valor-de-informacion", "robustez-de-hallazgos"]
+    },
+    "evidencia-y-metodologia": {
+      "alcance": "Responder a evidencia que discute un hallazgo publicado o decidir si una revisión del método mejora bajo un criterio de evaluación conocido.",
+      "fichas": ["afirmacion-y-objecion", "promocion-versionada"]
+    }
+  },
+  "conceptos": {
+    "investigacion-ramificada": ["árbol de investigación", "recorrido ramificado", "ramas de investigación", "rama de descubrimiento", "rama adversarial", "revisión adversarial", "preguntas inesperadas", "preguntas que todavía no sé que debería buscar", "unknown research questions"],
+    "observacion-multifuente": ["observatorio multifuente", "observatorio de tres millones de fuentes", "workflow para fuentes cambiantes", "monitoreo multifuente a gran escala", "massive multi-source observatory"],
+    "cobertura-fuente": ["cobertura", "registro incompleto", "fuente incompleta", "comercios desaparecen", "faltan registros", "records disappeared", "missing records", "coverage changed", "coverage"],
+    "origen-instrumental": ["cierres reales", "primera divergencia", "cambio de instrumento", "cambio de lector", "la realidad", "measurement error", "measurement changed", "fuente o realidad"],
+    "tiempo-de-vigencia": ["corrección retroactiva", "vigencia", "qué sabíamos", "fecha efectiva", "vigencia histórica", "as known at", "bitemporal", "restatement", "retroactive correction"],
+    "recalculo": ["recalcular", "reprocesamiento", "reprocesar", "replay", "reproducir el pasado", "cómputo incremental", "incremental view maintenance", "maintenance of views"],
+    "alcance-de-impacto": ["linaje", "dependientes", "recálculo selectivo", "reprocesamiento selectivo", "qué salidas", "selective backfill", "downstream reports", "affected outputs", "field changed"],
+    "mecanismo-causal": ["causó", "causalidad", "efecto del programa", "asignación", "efecto causal", "sesgo de selección", "grupo de control", "confounding", "causal effect", "selection bias", "counterfactual"],
+    "multiplicidad-adaptativa": ["datos reservados", "muchos filtros", "muchas pruebas", "búsqueda adaptativa", "datos de contraste", "patrones falsos", "p hacking", "held out data", "repeated testing", "exploración abierta"],
+    "cambio-de-escala": ["límites de barrios", "cambiar los límites", "tamaño de la zona", "tasas por zona", "unidades espaciales", "neighborhood boundaries", "spatial aggregation", "maup", "ecological fallacy", "falacia ecológica"],
+    "red-fechada": ["segundo vínculo", "orden de eventos", "aristas fechadas", "camino temporal", "grafo temporal", "red temporal", "redes temporales", "ruta existió", "temporal path", "time respecting path", "time ordered network"],
+    "enlace-de-vistas": ["selección del mapa", "mismas filas", "otra vista", "vistas coordinadas", "selección enlazada", "brushing and linking", "linked views", "selected entities", "aggregate to rows"],
+    "modelos-y-escenarios": ["simular", "simulación", "escenarios", "escenario", "cambiar supuestos", "sensibilidad", "supuestos del modelo", "monte carlo", "model uncertainty", "scenario", "sensitivity"],
+    "decidir-que-medir": ["qué medición", "distinguir dos explicaciones", "qué evidencia buscar", "presupuesto para una sola", "qué fuente adquirir", "valor de información", "value of information", "which observation", "discriminate explanations"],
+    "quiebre-de-hallazgo": ["punto de quiebre", "invertir la conclusión", "invertir el hallazgo", "robustez del hallazgo", "tipping point", "reverse the conclusion"],
+    "publicar-revisar": ["contradecir", "retirar un hallazgo", "corregir un hallazgo", "la evidencia contradice", "revisar una afirmación", "afirmación impugnada", "evidence conflicts", "retract a claim", "defeater"],
+    "retroceso-de-evaluacion": ["prueba centinela", "nuevo criterio", "criterio de aprobación", "regresión", "degradación", "candidato", "promoción", "sentinel", "changed the rubric", "promotion", "regression"]
+  },
+  "patrones": {
+    "investigacion-ramificada": [
+      [["investigación", "observatorio", "evidencia", "hipótesis"], ["cruzar ramas", "abrir otra línea", "preguntas nuevas", "pistas imprevistas", "cuestionar la raíz"]],
+      [["ramas", "perspectivas"], ["misma evidencia", "fuentes independientes", "supuesto compartido", "independencia", "premisa común"]]
+    ],
+    "observacion-multifuente": [
+      [["millones de fuentes", "miles de sitios", "millions of sources"], ["cambiantes", "intermitentes", "entrópicas", "cambios de acceso", "diferencias", "changing", "intermittent"]],
+      [["observatorio", "observatory"], ["scraping", "apis", "portales", "archivos", "feeds", "sites", "files"], ["fuentes cambiantes", "fuentes intermitentes", "cambian de formato", "sin aviso", "flujos en tránsito", "without notice", "changing sources"]]
+    ],
+    "cobertura-fuente": [
+      [["portal", "listado", "export", "publicación", "padrón", "registro", "feed", "exportation", "download", "file"], ["dejaron de figurar", "desaparecieron", "faltan", "ausentes", "perdió", "bajó", "menos", "missing", "removed", "disappeared", "gone"]],
+      [["lector", "parser", "scraper", "sensor", "formato", "schema"], ["cuenta", "caída", "subieron", "duplicó", "abrupta", "changed", "fewer", "increased"]]
+    ],
+    "tiempo-de-vigencia": [
+      [["publicado", "informe", "publicamos", "corte", "snapshot", "published", "report"], ["sabíamos", "entonces", "rectificaron", "retroactiva", "revisó", "en esa fecha", "known", "revised", "backdated"]]
+    ],
+    "alcance-de-impacto": [
+      [["informe", "tablero", "resultados", "dataset", "agregado", "consumidores", "reports", "outputs"], ["afecta", "repetir", "recalcular", "reanudar", "reprocesar", "rehacer", "affected", "recompute"]]
+    ],
+    "mecanismo-causal": [
+      [["programa", "portal", "servicio", "intervención", "política", "rollout", "program", "intervention"], ["acortó", "redujo", "atribuir", "cambió", "subieron", "provocó", "causó", "efecto", "caused", "led to", "impact"], ["despliegue", "adopción", "oficinas", "agregado", "ya mejoraban", "asignación", "grupo", "assigned", "first adopted"]]
+    ],
+    "multiplicidad-adaptativa": [
+      [["mismas filas", "mismos datos", "mismo conjunto", "ventanas", "filtros", "same data", "same sample"], ["después de mirar", "exploré", "reutilizar", "reutilicé", "miré", "after looking", "reused", "searched"], ["confirmar", "confirmatorio", "contrastar", "validar", "p valor", "confirm", "test"]]
+    ],
+    "cambio-de-escala": [
+      [["zonas", "barrios", "distritos", "regiones", "celdas", "districts", "grid", "tracts"], ["reagrupé", "redibujar", "límites", "reubicar", "se invierte", "orden cambia", "redraw", "boundary", "aggregation"]]
+    ],
+    "red-fechada": [
+      [["camino", "ruta", "recorrido", "propagación", "cadena", "path", "reaches", "reach"], ["lunes", "martes", "miércoles", "jueves", "viernes", "hora", "orden", "semana", "monday", "tuesday", "wednesday", "thursday", "week"], ["entregó", "contactó", "transmitió", "arista", "vínculo", "sent", "edge", "transfer"]]
+    ],
+    "enlace-de-vistas": [
+      [["vista", "gráfico", "tabla", "mapa", "panel", "view", "chart", "map"], ["selección", "resaltar", "resalte", "filtrar", "marca", "highlight", "selection"], ["misma población", "misma persona", "mismas filas", "asociar", "relacionar", "IDs", "same rows", "link"]]
+    ],
+    "modelos-y-escenarios": [
+      [["supuestos", "parámetro", "parámetros", "semilla", "modelo", "runs", "parameters"], ["si cambio", "sensibilidad", "trayectoria", "dispersión", "escenario", "if we vary", "sensitivity", "assumptions"]]
+    ],
+    "quiebre-de-hallazgo": [
+      [["cambiar la conclusión", "invertir", "revertir", "se sostiene", "resiste", "reverse", "overturn", "robust"], ["omisiones", "faltantes", "umbral", "perturbación", "magnitud", "omissions", "threshold", "perturbation", "missing"]],
+      [["caída", "descenso", "drop", "decline"], ["cuántos", "cuánto", "harían falta", "how many"], ["omisiones", "faltantes", "cobertura", "missing", "coverage"]]
+    ],
+    "decidir-que-medir": [
+      [["medición", "observación", "comprobación", "dato", "fuente", "check", "observation", "sample"], ["pagarías", "elegir", "presupuesto", "priorizar", "distinguir", "una sola", "qué medir", "budget", "distinguish", "next"]]
+    ],
+    "publicar-revisar": [
+      [["hallazgo", "resultado publicado", "afirmación", "claim", "finding"], ["evidencia nueva", "objeción", "retirar", "revisión", "falsar", "refute", "withdraw", "new evidence"]]
+    ],
+    "retroceso-de-evaluacion": [
+      [["lector", "parser", "candidato", "candidate", "reader"], ["bajas", "regresión", "fallos", "excluir", "quitar", "eliminar", "omitir", "failures", "discard", "drop"], ["casos", "pruebas", "evaluación", "corpus", "criterio", "tests", "benchmark", "rubric"]]
+    ]
+  },
+  "fichas": {
+    "recorrido-ramificado": {
+      "titulo": "Abrir ramas de descubrimiento y revisar adversarialmente las decisiones",
+      "referencia": "recorrido-de-investigacion.md#árbol-de-decisiones-y-evidencia",
+      "pregunta": "¿Cómo descubro preguntas inesperadas y cuestiono la raíz de lo que investigué?",
+      "conceptos": ["investigacion-ramificada"],
+      "requiere": [],
+      "complementa": ["exploracion-adaptativa", "robustez-de-hallazgos", "impacto-verificado", "promocion-versionada"],
+      "criterio": "Registrar qué cambia cada rama, qué evidencia comparte, qué pregunta nueva descubre y qué objeción podría hacer caer la conclusión.",
+      "detencion": "Cuando se agote el presupuesto o falte evidencia discriminante, preservar las ramas abiertas y la condición de reapertura."
+    },
+    "workflow-fuentes-cambiantes": {
+      "titulo": "Componer y revisar el workflow de un observatorio multifuente a escala",
+      "referencia": "workflow-fuentes-cambiantes.md#etapas-y-decisiones",
+      "pregunta": "¿Cómo mantengo millones de fuentes cambiantes y proceso solo las diferencias hasta publicar y revisar hallazgos?",
+      "conceptos": ["observacion-multifuente"],
+      "requiere": [],
+      "complementa": ["origen-del-cambio", "tiempo-y-recalculo", "impacto-verificado", "promocion-versionada"],
+      "criterio": "Elegir por perfil la combinación de lector, cadencia y recuperación. Fijar contratos de evidencia, deltas, capas, cobertura y evolución por etapa.",
+      "detencion": "Cuando falte continuidad de cursor, cobertura suficiente o un canal autorizado, declarar el último corte aceptado y la comprobación necesaria para reanudar."
+    },
+    "robustez-de-hallazgos": {
+      "titulo": "Medir qué cambiaría una conclusión y qué observación resolvería la duda",
+      "referencia": "robustez-de-hallazgos.md#contraste-sobre-la-misma-evidencia",
+      "pregunta": "¿Qué variación plausible invertiría este hallazgo y cómo puedo comprobarla?",
+      "conceptos": ["quiebre-de-hallazgo"],
+      "requiere": ["origen-del-cambio"],
+      "complementa": ["valor-de-informacion", "impacto-verificado"],
+      "criterio": "Fijar captura y medida, definir variantes admisibles, registrar el testigo o la cota del quiebre y buscar evidencia que separe mecanismos.",
+      "detencion": "Si falta una cota defendible, declarar el escenario de sensibilidad y la observación necesaria para acotar la decisión."
+    },
+    "origen-del-cambio": {
+      "titulo": "Localizar la divergencia y comprobar si se puede atribuir",
+      "referencia": "observacion-identificabilidad.md#identificar-qué-cambió",
+      "pregunta": "¿Cambió el fenómeno que observo, su cobertura o el sistema que lo registra?",
+      "conceptos": ["cobertura-fuente", "origen-instrumental"],
+      "requiere": [],
+      "complementa": ["valor-de-informacion", "causalidad"],
+      "criterio": "Contrastar mecanismo y cobertura. Probar capturas y lectores cruzados e identificar una fuente independiente si dos estados siguen siendo compatibles.",
+      "detencion": "Si dos mecanismos generan la misma evidencia, informar lo observado y qué lectura los distinguiría."
+    },
+    "tiempo-y-recalculo": {
+      "titulo": "Reconstruir qué ocurrió, qué se observó y qué se sabía",
+      "referencia": "observacion-identificabilidad.md#continuidad-tiempo-y-recálculo",
+      "pregunta": "¿Puedo reproducir el resultado histórico después de correcciones o capturas tardías?",
+      "conceptos": ["tiempo-de-vigencia", "recalculo"],
+      "requiere": ["origen-del-cambio"],
+      "complementa": ["afirmacion-y-objecion"],
+      "criterio": "Fijar el eje temporal, la revisión publicada y la cobertura. Comparar reconstrucción selectiva con el mismo punto de corte de una reconstrucción completa.",
+      "detencion": "Si no se conservó evidencia para el corte solicitado, delimitar qué se puede reconstruir y qué intervalo quedó abierto."
+    },
+    "impacto-verificado": {
+      "titulo": "Separar dependientes potenciales de resultados que cambian",
+      "referencia": "observacion-identificabilidad.md#casos-que-rompen-el-diagnóstico",
+      "pregunta": "¿Qué salida necesita volver a calcularse y con qué evidencia puedo demostrar el alcance?",
+      "conceptos": ["alcance-de-impacto", "recalculo"],
+      "requiere": ["tiempo-y-recalculo"],
+      "complementa": ["promocion-versionada"],
+      "criterio": "Recorrer dependencias versionadas y probar el efecto de claves, bajas, ventanas y joins en productos que podrían cambiar.",
+      "detencion": "Si falta linaje o se desconoce el alcance, marcar dependientes plausibles y ampliar la comprobación."
+    },
+    "causalidad": {
+      "titulo": "Identificar un efecto y distinguirlo de la asignación o la composición",
+      "referencia": "inferencia-y-descubrimiento.md#atribución-causal",
+      "pregunta": "¿Qué evidencia sostiene que la intervención cambió el resultado?",
+      "conceptos": ["mecanismo-causal"],
+      "requiere": ["origen-del-cambio"],
+      "complementa": ["exploracion-adaptativa", "valor-de-informacion"],
+      "criterio": "Definir contraste, población y resultado. Evaluar asignación, soporte y medición antes de elegir el estimador.",
+      "detencion": "Si el diseño no identifica el efecto, declarar asociación, cotas o sensibilidad y pedir evidencia que discrimine."
+    },
+    "exploracion-adaptativa": {
+      "titulo": "Descubrir preguntas y separar exploración de contraste",
+      "referencia": "inferencia-y-descubrimiento.md#descubrimiento-adaptativo",
+      "pregunta": "¿Cómo exploro muchas posibilidades sin promover patrones producto de la búsqueda?",
+      "conceptos": ["multiplicidad-adaptativa"],
+      "requiere": [],
+      "complementa": ["causalidad", "interaccion-reproducible", "afirmacion-y-objecion"],
+      "criterio": "Registrar la búsqueda y fijar el contraste con separación apropiada por tiempo, fuente o unidad.",
+      "detencion": "Si el conjunto de prueba ya guio la búsqueda, marcar el resultado como exploratorio y distinguirlo de una réplica."
+    },
+    "escala-territorial": {
+      "titulo": "Revisar escala, denominadores y límites en resultados territoriales",
+      "referencia": "visual-y-redes.md#escala-y-territorio",
+      "pregunta": "¿La concentración o el orden de las tasas se conserva al cambiar de unidad espacial?",
+      "conceptos": ["cambio-de-escala"],
+      "requiere": ["origen-del-cambio"],
+      "complementa": ["interaccion-reproducible", "causalidad"],
+      "criterio": "Comparar unidades y denominadores compatibles y mostrar las decisiones de agregación.",
+      "detencion": "Si el orden depende de la unidad o composición, declarar el alcance y evitar extrapolación individual."
+    },
+    "redes-temporales": {
+      "titulo": "Distinguir un camino observado de una conexión agregada",
+      "referencia": "visual-y-redes.md#redes-flujos-y-tiempo",
+      "pregunta": "¿Puede circular algo entre estas entidades respetando el orden y tipo de los vínculos?",
+      "conceptos": ["red-fechada"],
+      "requiere": [],
+      "complementa": ["interaccion-reproducible", "tiempo-y-recalculo"],
+      "criterio": "Separar vínculo, flujo y accesibilidad. Exigir una trayectoria compatible con fechas, dirección y latencia.",
+      "detencion": "Si las aristas carecen de orden o semántica, informar conectividad agregada o enumerar casos compatibles."
+    },
+    "interaccion-reproducible": {
+      "titulo": "Volver desde una selección visual a observaciones y denominadores",
+      "referencia": "visual-y-redes.md#interacción-como-evidencia",
+      "pregunta": "¿Seleccioné la misma población en mapa, tabla y gráficos?",
+      "conceptos": ["enlace-de-vistas"],
+      "requiere": [],
+      "complementa": ["escala-territorial", "redes-temporales", "exploracion-adaptativa"],
+      "criterio": "Congelar el universo de selección, identidad, unidades, denominador, filtros y revisión de los datos.",
+      "detencion": "Si una vista no puede rastrear sus marcas a las observaciones o unidades de origen, tratarla como pista."
+    },
+    "sensibilidad-escenarios": {
+      "titulo": "Separar la simulación de la decisión que se toma con ella",
+      "referencia": "modelos-y-decisiones.md#escenarios-y-decisiones",
+      "pregunta": "¿Qué conclusión sobrevive a distintos modelos y supuestos plausibles?",
+      "conceptos": ["modelos-y-escenarios"],
+      "requiere": [],
+      "complementa": ["valor-de-informacion", "afirmacion-y-objecion"],
+      "criterio": "Separar incertidumbre de parámetros, estructura y aleatoriedad. Comparar acciones por la pérdida declarada bajo escenarios plausibles.",
+      "detencion": "Si la recomendación cambia entre supuestos plausibles, informar el conflicto y cuál medir primero."
+    },
+    "valor-de-informacion": {
+      "titulo": "Elegir la próxima observación por lo que puede cambiar",
+      "referencia": "modelos-y-decisiones.md#valor-de-la-próxima-observación",
+      "pregunta": "Si solo puedo hacer una medición, ¿cuál puede cambiar la decisión?",
+      "conceptos": ["decidir-que-medir"],
+      "requiere": ["sensibilidad-escenarios"],
+      "complementa": ["origen-del-cambio", "causalidad"],
+      "criterio": "Comparar acciones posibles antes y después de la observación, con costo, error, impacto y reversibilidad.",
+      "detencion": "Si no hay probabilidades defendibles, comparar escenarios y pérdidas separadamente en vez de declarar un valor esperado preciso."
+    },
+    "afirmacion-y-objecion": {
+      "titulo": "Publicar un hallazgo que pueda impugnarse y reconstruirse",
+      "referencia": "gobierno-de-evidencia.md#afirmación-alcance-y-objeciones",
+      "pregunta": "¿Qué respalda la afirmación y qué evidencia podría cambiarla?",
+      "conceptos": ["publicar-revisar"],
+      "requiere": [],
+      "complementa": ["exploracion-adaptativa", "tiempo-y-recalculo"],
+      "criterio": "Enlazar la afirmación exacta con alcance, procedencia, objeto de contraste, límite y objeciones vigentes.",
+      "detencion": "Si el fundamento o alcance cambió, conservar la versión anterior como histórica y no generalizar fuera del caso."
+    },
+    "promocion-versionada": {
+      "titulo": "Evaluar un cambio sin mover inadvertidamente el criterio",
+      "referencia": "gobierno-de-evidencia.md#evolución-con-protocolo-fijado",
+      "pregunta": "¿La mejora se sostiene con la misma regla de evaluación y en los casos críticos?",
+      "conceptos": ["retroceso-de-evaluacion"],
+      "requiere": ["impacto-verificado", "afirmacion-y-objecion"],
+      "complementa": ["exploracion-adaptativa"],
+      "criterio": "Evaluar control y candidato con el mismo corpus, centinelas y política. Registrar revisiones y efectos posteriores.",
+      "detencion": "Una mejora que elimina un control, cambia la pregunta o falla un centinela queda retenida para revisión."
+    }
+  }
+}

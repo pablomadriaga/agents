@@ -1,0 +1,6 @@
+# Conservar los bytes de cada paquete, incluidas las huellas de los instrumentos sellados.
+agents-skills/observatory-intelligence/** -text
+agents-skills/observatory-evolution/** -text
+agents-skills/evaluar-arquitectura/** -text
+agents-skills/geo-cono/** -text
+agents-skills/dirarte/** -text

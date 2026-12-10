@@ -1,0 +1,22 @@
+# Instrumentos según la pregunta
+
+[Visual Intelligence](../../../../../investigacion-observatorios/inteligencia-visual.md)
+
+
+La distinción entre campo, metodología, algoritmo, implementación y capacidad visual está definida en la [ruta común de navegación](../../../../ciencia-de-datos/descubrimiento/metodologias-de-descubrimiento/ruta-por-problema.md). Aquí la **capacidad visual** describe qué puede ver o hacer la persona o el agente, como seguir la aparición de una arista o comparar distribuciones por período. El algoritmo que genera una proyección y el gráfico que la muestra quedan registrados por separado.
+
+| Pregunta | Requisitos y método candidato | Capacidad visual | Control de interpretación |
+|---|---|---|---|
+| ¿Qué variables u observaciones se parecen? | Matriz de variables comparables. Normalización explícita, distancia y agrupamiento jerárquico. | Heatmap agrupado y dendrograma. | Repetir con escalas, distancias y enlaces razonables. Ver si los bloques siguen visibles y descartar agrupación inducida por faltantes o unidades. |
+| ¿Qué perfiles se salen de lo común? | Varias variables por unidad con escalas declaradas y grupos de referencia. | Coordenadas paralelas con selección y tabla de casos. | Cambiar orden de ejes, controlar saturación y verificar los casos en los valores originales. |
+| ¿Cambió la distribución completa? | Observaciones por grupo o período. Densidades estimadas, cuantiles o distribución empírica. | Ridgelines o pequeños múltiples con medianas, colas y tamaños de muestra. | Verificar ancho de banda, escalas comparables y tamaño de muestra. Con grupos pequeños, mostrar datos y cuantiles si la densidad es inestable. |
+| ¿Qué vecindades aparecen en muchas dimensiones? | Variables con preprocesamiento registrado y una métrica pertinente. UMAP o t-SNE como proyecciones exploratorias. | Dispersión de 2D o 3D enlazada a las variables originales. | Comparar semillas, parámetros y una base como PCA. Las distancias globales, el tamaño de los grupos y los espacios entre ellos pueden reflejar la proyección. [UMAP](https://arxiv.org/abs/1802.03426) · [Interpretación de t-SNE](https://distill.pub/2016/misread-tsne/) |
+| ¿Cuándo cambió el comportamiento de la serie? | Orden temporal, resolución y cobertura conocidas. Inspeccionar estacionalidad y faltantes. PELT es candidato para segmentación penalizada con un costo declarado. | Serie, residuos o bandas, y marcas de puntos de cambio. | Variar costo y penalización. Revisar calendario, fuentes y cambios de lector. La marca indica dónde investigar la causa. [PELT](https://arxiv.org/abs/1101.1438) · [ruptures](https://centre-borelli.github.io/ruptures-docs/) |
+| ¿Dónde hay concentración o cobertura insuficiente? | Geometrías con CRS, período, denominadores y escala espacial explícitos. Para isócronas, red y tiempos de viaje. | Mapas de tasas o densidad, isócronas y vistas comparativas a distintas escalas. | Cambiar unidades de agregación, pesos o vecindad. Buscar artefactos de cobertura, geocodificación y tasas inestables. [GeoDa, autocorrelación espacial local](https://geodacenter.github.io/workbook/6a_local_auto/lab6a.html) |
+| ¿Cuándo nacen o desaparecen relaciones? | Nodos con identidad trazable y aristas fechadas, con dirección y significado. | Grafo por cortes coordinado con la serie de aristas o matriz temporal. | Fijar o documentar el layout. Verificar que una relación ausente no provenga de falta de observación, cambio de resolución de entidades o distinto intervalo. [Temporal Networks](https://arxiv.org/abs/1108.1780) |
+| ¿Qué futuro es posible bajo supuestos diferentes? | Escenarios explícitos, modelo, entradas, réplicas y análisis de sensibilidad. | Trayectorias individuales, bandas de cuantiles o pequeños múltiples. | Indicar si la banda representa variabilidad simulada, error de estimación o incertidumbre de un pronóstico. Distinguir escenarios elegidos de resultados con probabilidad estimada. [Visualización mediante resultados hipotéticos](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0142444) |
+| ¿Por qué cambió lo que creíamos saber? | Hallazgos versionados, fecha de validez y fecha de registro, cambios de método y procedencia. | Línea temporal de estados y comparación de evidencias asociadas a cada revisión. | Mantener separadas la fecha del fenómeno, la de captura y la de revisión. Mostrar evidencia discrepante o retirada y la razón de la nueva interpretación. E04 · E06 |
+
+---
+
+[Mapa](../../../../../MAPA.md) · doc.b5be7d402b9783

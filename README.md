@@ -1,7 +1,9 @@
 # Agents
 
-Repositorio para compartir lo que vamos desarrollando para agentes.
+Proyectos de Pablo Madriaga para agentes de inteligencia artificial.
 
-## Proyectos
+## [Agents Skills](agents-skills/)
 
-- [Agents Skills](agents-skills/) reúne cinco skills para observatorios de datos, análisis geoespacial, arquitectura de software y dirección de arte web. Incluye casos de prueba para revisar qué aporta cada una.
+Cinco bibliotecas instalables por separado para operar observatorios, evaluar sus instrumentos, investigar el territorio, revisar arquitectura de software y dirigir experiencias visuales.
+
+La edición 3.2.1 está abierta a revisión. Cada carpeta incluye instrucciones, referencias especializadas y herramientas locales. El [catálogo](agents-skills/) explica cómo elegir una biblioteca, explorar sus ramas y comprobar los resultados. También se pueden consultar las [pruebas y limitaciones](agents-skills/REVISION.md) y la [procedencia](agents-skills/FUENTES.md).

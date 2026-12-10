@@ -1,0 +1,12 @@
+# Auditoría de Observatory Intelligence y Observatory Evolution v0.4
+
+Antecedente de otra edición. Para trasladar una cifra comprobá ensayo, corte, alcance, unidad y versión. El expediente y los insumos de prueba quedan en el laboratorio. Si falta la evidencia exacta indicá el vacío. Evitá repetir una consulta agotada sin una pista nueva.
+
+1. Intelligence y Core · cobertura inicial. Un primer CSV con encabezado válido y cero filas produjo accepted y actualizar. Eso demuestra una aceptación técnica del archivo, tal como define el laboratorio su estado, sin comprobación de si el inventario esperado estaba completo. El HTML sintético sí tenía un total contra el que contrastar; ambos recorridos exigen señales distintas. Antes de conectar aquella salida CSV a una publicación, conviene exigir evidencia de cobertura de fuente o un vacío esperado explícito en la primera captura.
+2. Core compartido · navegación. El buscador léxico devolvió sin_ruta en las 12 preguntas de dominio y en las cuatro externas del corpus reservado. La v0.2 ya registraba este límite. En v0.4 tampoco devolvió candidatos para una pregunta nueva sobre qué haría cambiar un hallazgo. El registro histórico de orientación del agente indica requiere_reevaluacion porque cambió el hash del índice. El selector por familias es la ruta práctica y todavía necesita un ensayo confirmado para esta versión.
+3. Intelligence y Evolution · activación y traspaso. En seis pedidos automáticos claramente asignables, Codex intentó leer el archivo esperado en los seis y también el de la otra skill en tres. Intentó leer ambas en los dos pedidos mixtos y ninguna en los dos pedidos fuera de alcance. Esto acredita intentos de selección, con las lecturas bloqueadas. La autoridad de cada entrada debería quedar clara en los límites entre diagnóstico, cambio del instrumento y recálculo.
+4. Evolution · mantenimiento y publicación. La v0.4 detecta archivos locales cambiados por hash, señala revisiones programadas, reporta las fuentes remotas como remota_no_ejecutada y puede marcar una comparación como elegible_para_revision. Eso cubre mantenimiento asistido. El empaquetador reproduce los ZIP, aunque permite sustituir en la misma ruta un paquete de versión ya publicado. Para una evolución autónoma, conviene identificar cada candidata por versión y hash de todo el paquete y promoverla por separado tras una comparación trazable.
+
+---
+
+[Mapa](../MAPA.md) · doc.b0142eed7f93ee

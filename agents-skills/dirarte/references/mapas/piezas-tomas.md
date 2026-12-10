@@ -1,0 +1,50 @@
+# Piezas tomas
+
+[Todas las ramas](../MAPA.md)
+
+- [P00 · Start Here](../biblioteca/arte/direccion/contrastes/tomas/p00.md) · pieza.P00
+- [P01 · The Sky](../biblioteca/arte/direccion/contrastes/tomas/p01.md) · pieza.P01
+- [P02 · The Chronometer](../biblioteca/arte/direccion/contrastes/tomas/p02.md) · pieza.P02
+- [P03 · The Valve](../biblioteca/arte/direccion/contrastes/tomas/p03.md) · pieza.P03
+- [P04 · The Fragment](../biblioteca/arte/direccion/contrastes/tomas/p04.md) · pieza.P04
+- [P05 · The Chair](../biblioteca/arte/direccion/contrastes/tomas/p05.md) · pieza.P05
+- [P06 · Shark X-Ray](../biblioteca/arte/direccion/contrastes/tomas/p06.md) · pieza.P06
+- [P07 · Globe](../biblioteca/arte/direccion/contrastes/tomas/p07.md) · pieza.P07
+- [P08 · Case File](../biblioteca/arte/direccion/contrastes/tomas/p08.md) · pieza.P08
+- [P09 · Detective HUD](../biblioteca/arte/direccion/contrastes/tomas/p09.md) · pieza.P09
+- [P10 · Maze Searchers](../biblioteca/arte/direccion/contrastes/tomas/p10.md) · pieza.P10
+- [P11 · Statue Price Band](../biblioteca/arte/direccion/contrastes/tomas/p11.md) · pieza.P11
+- [P12 · Pulp Magazines](../biblioteca/arte/direccion/contrastes/tomas/p12.md) · pieza.P12
+- [P13 · Light Table](../biblioteca/arte/direccion/contrastes/tomas/p13.md) · pieza.P13
+- [P14 · Astronaut Game Over](../biblioteca/arte/direccion/contrastes/tomas/p14.md) · pieza.P14
+- [P15 · Astronaut Card](../biblioteca/arte/direccion/contrastes/tomas/p15.md) · pieza.P15
+- [P16 · Shattered Glass](../biblioteca/arte/direccion/contrastes/tomas/p16.md) · pieza.P16
+- [P17 · Fingerprint Widget](../biblioteca/arte/direccion/contrastes/tomas/p17.md) · pieza.P17
+- [P18 · Map Scan Widget](../biblioteca/arte/direccion/contrastes/tomas/p18.md) · pieza.P18
+- [P19 · Code Widget](../biblioteca/arte/direccion/contrastes/tomas/p19.md) · pieza.P19
+- [P20 · Widget Render](../biblioteca/arte/direccion/contrastes/tomas/p20.md) · pieza.P20
+- [P21 · Puppet Master](../biblioteca/arte/direccion/contrastes/tomas/p21.md) · pieza.P21
+- [P22 · Map Route Trace](../biblioteca/arte/direccion/contrastes/tomas/p22.md) · pieza.P22
+- [P23 · Bar Chart Rise](../biblioteca/arte/direccion/contrastes/tomas/p23.md) · pieza.P23
+- [P24 · Line Graph Draw](../biblioteca/arte/direccion/contrastes/tomas/p24.md) · pieza.P24
+- [P25 · Timeline Rail](../biblioteca/arte/direccion/contrastes/tomas/p25.md) · pieza.P25
+- [P26 · Crowd Statistic](../biblioteca/arte/direccion/contrastes/tomas/p26.md) · pieza.P26
+- [P27 · Versus Comparison](../biblioteca/arte/direccion/contrastes/tomas/p27.md) · pieza.P27
+- [P28 · Product Turntable](../biblioteca/arte/direccion/contrastes/tomas/p28.md) · pieza.P28
+- [P29 · Exploded View](../biblioteca/arte/direccion/contrastes/tomas/p29.md) · pieza.P29
+- [P30 · Logo Reveal](../biblioteca/arte/direccion/contrastes/tomas/p30.md) · pieza.P30
+- [P31 · Kinetic Quote](../biblioteca/arte/direccion/contrastes/tomas/p31.md) · pieza.P31
+- [P32 · Lower Third](../biblioteca/arte/direccion/contrastes/tomas/p32.md) · pieza.P32
+- [P33 · Phone Screen](../biblioteca/arte/direccion/contrastes/tomas/p33.md) · pieza.P33
+- [P34 · Photo Parallax](../biblioteca/arte/direccion/contrastes/tomas/p34.md) · pieza.P34
+- [P35 · Newspaper Headline](../biblioteca/arte/direccion/contrastes/tomas/p35.md) · pieza.P35
+- [P36 · Retro TV](../biblioteca/arte/direccion/contrastes/tomas/p36.md) · pieza.P36
+- [P37 · War Room Table](../biblioteca/arte/direccion/contrastes/tomas/p37.md) · pieza.P37
+- [P38 · Terrain Flyover](../biblioteca/arte/direccion/contrastes/tomas/p38.md) · pieza.P38
+- [P39 · City at Night](../biblioteca/arte/direccion/contrastes/tomas/p39.md) · pieza.P39
+- [P40 · Neural Network](../biblioteca/arte/direccion/contrastes/tomas/p40.md) · pieza.P40
+- [P41 · DNA Helix](../biblioteca/arte/direccion/contrastes/tomas/p41.md) · pieza.P41
+- [P42 · Domino Chain](../biblioteca/arte/direccion/contrastes/tomas/p42.md) · pieza.P42
+- [P43 · Money Stacks](../biblioteca/arte/direccion/contrastes/tomas/p43.md) · pieza.P43
+- [P44 · Miniature Room](../biblioteca/arte/direccion/contrastes/tomas/p44.md) · pieza.P44
+- [P45 · Loop Background](../biblioteca/arte/direccion/contrastes/tomas/p45.md) · pieza.P45

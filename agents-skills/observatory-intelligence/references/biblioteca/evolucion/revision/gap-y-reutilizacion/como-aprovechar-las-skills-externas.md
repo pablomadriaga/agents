@@ -1,0 +1,17 @@
+# Cómo aprovechar las skills externas
+
+[Del prototipo al ciclo completo de observación](../../../../investigacion-observatorios/gap-y-reutilizacion.md)
+
+
+| Proveedor y evidencia | Uso operativo | Lo que queda a cargo del observatorio |
+|---|---|---|
+| **Borghei.** Su sección analítica declara 8 skills, 35 herramientas Python y dos agentes. El registro de releases muestra ampliaciones analíticas en 2026. | `schema_diff.py` sobre dos esquemas JSON, `impact_analyzer.py` sobre un `manifest.json` de dbt, `drift_detector.py` sobre dos CSV comparables. Para tests A/B respetar unidad de asignación y supuestos. `dashboard_spec_generator.py` produce una especificación. | Convertir contratos y ejecuciones a entradas admitidas, fijar un commit, verificar salida y exit code con un caso adverso. El consumidor y su linaje requieren comprobación propia. [Guía y comandos](https://github.com/borghei/Claude-Skills/blob/main/data-analytics/CLAUDE.md) · [Releases](https://github.com/borghei/Claude-Skills/releases). |
+| **Nimrod Fisher 1.2.0**, README actualizado en septiembre de 2026. Declara 31 skills en seis familias. | Usar `programmatic-eda`, `time-series-analysis`, `metric-reconciliation`, `root-cause-investigation` y `visualization-builder` bajo demanda. Entregar grano, claves, población y contexto de negocio. Exigir un análisis calculado, un registro de decisiones o una especificación comprobable según la ficha. | Verificar qué parte ejecutó el agente y conservar su entorno, consulta, grupo, ventana y método. [Inventario y Quick Start](https://github.com/nimrodfisher/data-analytics-skills). |
+| **K‑Dense.** Su catálogo declara 177 skills y cobertura documental o conectores para más de 100 bases. La ficha estadística v2.0 fue revisada el 1 de octubre de 2026. | Entrar por EDA, análisis estadístico, visualización científica o una disciplina específica. Resolver el ejecutable adecuado y sus versiones a partir de esa ficha. Reutilizar métodos sustentados por la documentación, con criterios sobre muestreo, supuestos e incertidumbre. | Verificar acceso real a base, licencia, dependencia y versión. Diferenciar ficha consultada, código ejecutado y salida validada. La evaluación anterior del proyecto usó dos fichas como guías. [Catálogo](https://github.com/K-Dense-AI/scientific-agent-skills) · [Ficha estadística](https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/main/skills/statistical-analysis/SKILL.md). |
+| **dltHub AI Harness**, presentado en septiembre de 2026, y **dlt 1.33.0** del 2 de diciembre. | Reusar plantillas de REST y filesystem. En REST precisar paginación, clave, `updated_at`, solapamiento y merge. Colocar calidad y esquema en la transición entre carga y modelado. | Fijar la versión del conector y probar recuperación, alcance y revisión tardía. La versión 1.33 corrige la atomicidad de operaciones de seguimiento en varios destinos, un caso concreto de regresión que el Core debe vigilar. [Demostración de dltHub](https://www.youtube.com/watch?v=taTpci-Ljk8) · [Release 1.33.0](https://github.com/dlt-hub/dlt/releases/tag/1.33.0). |
+
+Estas colecciones cubren partes distintas del objetivo. En la muestra revisada, ninguna acredita por sí sola el recorrido completo con lectores multifuente, monitoreo, preservación, replay, minería, visualización y evolución. El alcance de un registro de herramientas se decide por pruebas y contratos, no por instalar una colección entera.
+
+---
+
+[Mapa](../../../../MAPA.md) · doc.0ad19e9608e06c

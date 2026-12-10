@@ -1,0 +1,58 @@
+# Inventarios por familia
+
+[Todas las ramas](../MAPA.md)
+
+- [Inventarios originales por familia](../antecedentes/INDICE.md) · doc.9dafbea0253c56
+- [Adquisición y scraping](../antecedentes/inventario-adquisicion/adquisicion-scraping-5ef7fa/metodos.md) · doc.e0780350b532c6
+- [Almacenamiento, consulta y distribución](../antecedentes/inventario-adquisicion/almacenamiento-consulta-distribucion-cda77b/metodos.md) · doc.5b8d9d5844fcf8
+- [APIs y conectores](../antecedentes/inventario-adquisicion/apis-conectores-598c0c/metodos.md) · doc.b460a06fcbf071
+- [Archivo web y preservación](../antecedentes/inventario-adquisicion/archivo-web-preservacion-3dac8c/metodos.md) · doc.f1027842938486
+- [Incrementalidad y monitoreo](../antecedentes/inventario-adquisicion/incrementalidad-monitoreo-4681eb/metodos.md) · doc.4246c899025bc7
+- [OCR y extracción documental](../antecedentes/inventario-adquisicion/ocr-extraccion-documental-112931/metodos.md) · doc.74e335f9736a10
+- [Operación, datos y trazabilidad](../antecedentes/inventario-adquisicion/operacion-datos-trazabilidad-d188ae/metodos.md) · doc.3abac7ecbaa25a
+- [Orquestación y reproducibilidad](../antecedentes/inventario-adquisicion/orquestacion-reproducibilidad-d8a0ec/metodos.md) · doc.9d954d77e1862c
+- [BI](../antecedentes/inventario-cientifico/-4b46e4/metodos.md) · doc.e35f6d3c448b80
+- [Aplicación científica](../antecedentes/inventario-cientifico/aplicacion-cientifica-7ec619/metodos.md) · doc.70b9fd28e42c58
+- [Biblioteca científica](../antecedentes/inventario-cientifico/biblioteca-cientifica-4f0338/metodos.md) · doc.a836d27a2ba886
+- [Biblioteca estándar](../antecedentes/inventario-cientifico/biblioteca-estandar-cff5bb/metodos.md) · doc.e6346d3eb11cb4
+- [Biblioteca de visualización](../antecedentes/inventario-cientifico/biblioteca-visualizacion-2a6e6c/metodos.md) · doc.5ea4b6e1073107
+- [Catálogo científico](../antecedentes/inventario-cientifico/catalogo-cientifico-5592d7/metodos.md) · doc.22a2da2e2d29d0
+- [Codificación y referencia](../antecedentes/inventario-cientifico/codificacion-referencia-93e605/metodos.md) · doc.e3a708e1cc917f
+- [Configuración y esquema](../antecedentes/inventario-cientifico/configuracion-esquema-cac360/metodos.md) · doc.f7e11239f0bffc
+- [Datos y consulta científica](../antecedentes/inventario-cientifico/datos-consulta-cientifica-6c3dc7/metodos.md) · doc.7a18ab8fb21670
+- [Ecosistema científico](../antecedentes/inventario-cientifico/ecosistema-cientifico-9cba9b/metodos.md) · doc.489aa720d54376
+- [Ejecución científica](../antecedentes/inventario-cientifico/ejecucion-cientifica-e2cda1/metodos.md) · doc.6a3bc18171f645
+- [Ejecución reproducible](../antecedentes/inventario-cientifico/ejecucion-reproducible-40639c/metodos.md) · doc.f363ae87e08a79
+- [Escritura](../antecedentes/inventario-cientifico/escritura-53fd99/metodos.md) · doc.40c43264b35d7a
+- [Estándar geoespacial](../antecedentes/inventario-cientifico/estandar-geoespacial-b83ae0/metodos.md) · doc.12d8757ca7926a
+- [Estándar semántico](../antecedentes/inventario-cientifico/estandar-semantico-27f848/metodos.md) · doc.2d152b61c14011
+- [Estándar de visualización](../antecedentes/inventario-cientifico/estandar-visualizacion-252452/metodos.md) · doc.f01dee09e10722
+- [Formato de intercambio](../antecedentes/inventario-cientifico/formato-intercambio-9aa2b4/metodos.md) · doc.df1e2de82c66cd
+- [Lengua de investigación](../antecedentes/inventario-cientifico/lengua-investigacion-41ba71/metodos.md) · doc.bed69933cd833e
+- [Lenguaje de consulta](../antecedentes/inventario-cientifico/lenguaje-consulta-8bd921/metodos.md) · doc.adc3933c4a87a8
+- [Lenguaje de estilos](../antecedentes/inventario-cientifico/lenguaje-estilos-737530/metodos.md) · doc.798ab81cfdca91
+- [Lenguaje de expresiones](../antecedentes/inventario-cientifico/lenguaje-expresiones-a3b6ef/metodos.md) · doc.df7fe51f728dcb
+- [Lenguaje de marcado](../antecedentes/inventario-cientifico/lenguaje-marcado-b27c04/metodos.md) · doc.233f0dcb440202
+- [Lenguaje de programación](../antecedentes/inventario-cientifico/lenguaje-programacion-a22c11/metodos.md) · doc.83f2c280cc256a
+- [Método de interoperabilidad](../antecedentes/inventario-cientifico/metodo-interoperabilidad-e88e40/metodos.md) · doc.de6920ce2553d1
+- [Método de visualización](../antecedentes/inventario-cientifico/metodo-visualizacion-09563a/metodos.md) · doc.8dbf6f8efd5950
+- [Notebooks y ejecución](../antecedentes/inventario-cientifico/notebooks-ejecucion-1f0f7c/metodos.md) · doc.48f4b902b5537c
+- [Publicación científica](../antecedentes/inventario-cientifico/publicacion-cientifica-3d0514/metodos.md) · doc.5cf4134b5aaca0
+- [Recurso de publicación científica](../antecedentes/inventario-cientifico/recurso-publicacion-cientifica-816cab/metodos.md) · doc.7e842787acc377
+- [Recurso de visualización](../antecedentes/inventario-cientifico/recurso-visualizacion-647949/metodos.md) · doc.ef9f5d5eda9ef5
+- [Shell](../antecedentes/inventario-cientifico/shell-a73328/metodos.md) · doc.9d4d3dd98abf32
+- [Solucionador](../antecedentes/inventario-cientifico/solucionador-b1cf09/metodos.md) · doc.00152f46cc24d1
+- [Calidad, faltantes y auditoría](../antecedentes/inventario-identidad/calidad-faltantes-auditoria-29e72c/metodos.md) · doc.b0750d9601ec2f
+- [Catálogos y semántica](../antecedentes/inventario-identidad/catalogos-semantica-643c18/metodos.md) · doc.8567d9d916b7cd
+- [Estándares de identidad y datos](../antecedentes/inventario-identidad/estandares-identidad-datos-7fc978/metodos.md) · doc.43e680981de285
+- [Formatos y contratos de intercambio](../antecedentes/inventario-identidad/formatos-contratos-intercambio-543c54/metodos.md) · doc.22bba79f93f82f
+- [Gobernanza y acceso](../antecedentes/inventario-identidad/gobernanza-acceso-84bc9c/metodos.md) · doc.cab7ed7a6d17d9
+- [Grafos y evidencia relacional](../antecedentes/inventario-identidad/grafos-evidencia-relacional-08dd93/metodos.md) · doc.d9ed66597ee5e5
+- [Lenguaje de consulta](../antecedentes/inventario-identidad/lenguaje-consulta-8bd921/metodos.md) · doc.be88f7e5d7eb98
+- [Métodos de identidad](../antecedentes/inventario-identidad/metodos-identidad-afe496/metodos.md) · doc.73fa482303c376
+- [Normas archivísticas y de calidad](../antecedentes/inventario-identidad/normas-archivisticas-calidad-2b4fbb/metodos.md) · doc.8bd73ba33f0add
+- [Procedencia y preservación](../antecedentes/inventario-identidad/procedencia-preservacion-fe9513/metodos.md) · doc.ec5c065377158b
+- [Protocolos y representación versionada](../antecedentes/inventario-identidad/protocolos-representacion-versionada-07d8e5/metodos.md) · doc.182560456fc086
+- [Software de calidad y temporalidad](../antecedentes/inventario-identidad/software-calidad-temporalidad-e4a277/metodos.md) · doc.ad44ec40fe6053
+- [Software de identidad](../antecedentes/inventario-identidad/software-identidad-cb9f69/metodos.md) · doc.f76bc9d1a4e244
+- [Temporalidad y reconciliación](../antecedentes/inventario-identidad/temporalidad-reconciliacion-152abe/metodos.md) · doc.5014dabe419f53

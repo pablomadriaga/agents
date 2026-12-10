@@ -1,0 +1,12 @@
+# 8. Rumano · `ro`
+
+[Adquisición y medición en fuentes adversas de Europa](../../../../../../investigacion-observatorios/fuentes-adversas-europa.md)
+
+
+**Verificación puntual con captura fechada.** El manual de BROD documenta la verificación de una imagen adulterada que aparentaba mostrar un artículo de prensa. Busca la portada en un archivo cerca de la fecha alegada y contrasta la evidencia con la captura del artículo publicado y verificaciones independientes. Una captura provee evidencia del alcance y momento que preservó. Un hueco puede reflejar elección del rastreador, error o falta de preservación. Para el observatorio, usá esta técnica para verificar casos concretos y almacená URL reclamada, URL archivada, fecha, contexto contrastado y grado de respaldo. El material consultado en rumano es una guía de práctica documentada. Las búsquedas en la biblioteca y el archivo nacionales no dieron un estudio primario abierto que estableciera un marco nacional de recolección web disponible durante esta revisión. [Arhive web, caso de verificación en rumano](https://brodhub.eu/ro/educatie-media/fact-checking-si-verificare/fact-checking-tools-tips/web-archives/)
+
+**Alfabeto histórico y comparación con y sin léxico.** El proyecto DeLORo de la Academia Rumana documenta la identificación de impresos e imágenes y un estándar de corpus con metadatos y objetos anotados para el rumano escrito en cirílico. En una tesis en rumano del repositorio de la Universidad Estatal de Moldavia, Bumbu compara corridas de OCR con y sin diccionario y distintas cantidades de entrenamiento para impresos antiguos. Una prueba muestra totales de 1.460 caracteres y 256 palabras en la página evaluada. La magnitud de la muestra y la edición histórica acotan la generalización. El diccionario puede mejorar palabras conocidas y alterar nombres, grafías o formas raras. Para el observatorio, fijá la página y el conjunto de entrenamiento al probar un cambio de diccionario. Medí por separado caracteres, palabras, nombres y cifras. Conservá imagen, transcripción y transliteración como evidencias relacionadas y versionadas. [DeLORo, método primario en rumano](https://deloro.iit.academiaromana-is.ro/) · [Tesis de Bumbu, ficha del repositorio en rumano](https://msuir.usm.md/items/12de67c0-7a20-4e4d-9594-4d56b5a0d827) · [Tesis, evaluación del capítulo 2](https://anacec.md/files/Bumbu-teza.pdf#page=61)
+
+---
+
+[Mapa](../../../../../../MAPA.md) · doc.4b523f141f07c1

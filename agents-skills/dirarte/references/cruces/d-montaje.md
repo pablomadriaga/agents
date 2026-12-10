@@ -1,0 +1,22 @@
+# Recorridos desde Cómo conectar varias tomas para producir significado
+
+[Volver a la decisión](../biblioteca/arte/escena/cine/tiempo/montaje.md)
+
+- [Mover el punto de vista con una razón](../biblioteca/arte/escena/cine/tiempo/camara.md)
+- [Cuando la luz revela espacio, codifica estado o mide distancia](../biblioteca/arte/escena/cine/iluminacion.md)
+- [Diseñar el gesto, la interrupción y el reposo](../biblioteca/interfaz/experiencia/recorridos/continuidad/reposo.md)
+- [La lectura se organiza en etapas](../biblioteca/arte/direccion/contrastes/decisiones/08-la-lectura-se-organiza-en-etapas.md)
+- [El ritmo y la pausa se deciden](../biblioteca/arte/direccion/contrastes/decisiones/11-el-ritmo-y-la-pausa-se-deciden.md)
+- [Color como identidad, orientación o contradicción](../biblioteca/arte/escena/cine/dramaturgia.md)
+- [El montaje paralelo convierte dos espacios en una sola acción](../biblioteca/arte/escena/cine/operaciones/montaje-duracion-y-sonido/31-el-montaje-paralelo-convierte-dos-espacios-en-u.md)
+- [El contraplano de reacción completa el acontecimiento](../biblioteca/arte/escena/cine/operaciones/montaje-duracion-y-sonido/32-el-contraplano-de-reaccion-completa-el-aconteci.md)
+- [La relación entre sonido e imagen regula la espera](../biblioteca/arte/escena/cine/operaciones/montaje-duracion-y-sonido/33-la-relacion-entre-sonido-e-imagen-regula-la-esp.md)
+- [Cambiar el registro de imagen marca un nivel narrativo](../biblioteca/arte/escena/cine/operaciones/montaje-duracion-y-sonido/34-cambiar-el-registro-de-imagen-marca-un-nivel-na.md)
+- [La pausa hace visible un cambio pequeño](../biblioteca/arte/escena/cine/operaciones/montaje-duracion-y-sonido/35-la-pausa-hace-visible-un-cambio-pequeno.md)
+- [Harry busca a Ron y Gabrielle en el Lago Negro](../biblioteca/arte/escena/cine/transferencia/ritmo-y-contraste/h05.md)
+- [Harry y Hermione bailan en la tienda tras la partida de Ron](../biblioteca/arte/escena/cine/transferencia/ritmo-y-contraste/h08.md)
+- [Katniss habla de Rue durante la gira en el Distrito 11](../biblioteca/arte/escena/cine/transferencia/ritmo-y-contraste/j03.md)
+- [The Prestige (2006), el canario y la trampa bajo el teatro](../biblioteca/arte/escena/cine/transferencia/ritmo-y-contraste/n01.md)
+- [Interstellar (2014), Cooper ve veintitrés años de mensajes](../biblioteca/arte/escena/cine/transferencia/ritmo-y-contraste/n06.md)
+- [Avengers Endgame y la llegada por los portales](../biblioteca/arte/escena/cine/transferencia/ritmo-y-contraste/r01.md)
+- [11 · Escena cinematográfica](../biblioteca/arte/direccion/metodo/etapas/09-a-16/11-escena-cinematografica.md)

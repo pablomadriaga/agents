@@ -1,0 +1,13 @@
+# Reproducí el entorno efectivo y los cambios de versión
+
+[Julia y R en un mismo observatorio](../../../../investigacion-observatorios/julia-y-r-interoperabilidad.md)
+
+
+- **Julia.** Versioná `Project.toml` y el manifiesto que corresponde a la combinación efectivamente validada. Seleccioná el proyecto al lanzar el proceso y restauralo en un ambiente limpio. Pkg admite manifiestos por versión mayor y menor desde Julia 1.10.8. Si los usás, registrá cuál quedó activo. Para una dependencia local, preservá la fuente de esa revisión junto a sus insumos. [Proyecto y manifiesto](https://pkgdocs.julialang.org/v1/toml-files/), [entornos Julia](https://pkgdocs.julialang.org/v1/environments/), [opciones de línea de comandos](https://docs.julialang.org/en/v1/manual/command-line-interface/).
+- **R.** Versioná `renv.lock` y los archivos de activación del proyecto. Restaurá la biblioteca y aprovisioná por separado la versión exacta de R y las bibliotecas del sistema. Comprobá que procesos interactivos y de lote carguen la biblioteca del proyecto. [Flujo de renv](https://rstudio.github.io/renv/articles/renv.html), [renv y dependencias de sistema](https://rstudio.github.io/renv/articles/docker.html), [referencia de Posit](https://opensource.posit.co/resources/cheatsheets/renv/).
+- **Ejecutor.** Registrá versiones efectivas de Julia, R, puente, lectores, solucionador, Quarto y SO/arquitectura. Incluí BLAS, hilos, configuración regional, versión de base de zonas y dependencias espaciales o de códecs cuando afecten el resultado. Para corridas aleatorias, conservá semilla y algoritmo. Si los mismos sorteos deben cruzar lenguajes, materializá la tabla de sorteos por ID y versionala. [Artefactos de Julia](https://pkgdocs.julialang.org/v1/artifacts/), [preferencias de Julia](https://juliapackaging.github.io/Preferences.jl/stable/), [renv con Docker](https://rstudio.github.io/renv/articles/docker.html).
+- **Matriz de actualización.** Cotejá la combinación instalada y la candidata con la misma captura y los mismos archivos de prueba. Cambiá un componente por vez cuando se pueda. Compará primero importación y capacidad de restaurar, después paridad semántica, resultado, recursos y recuperación. RCall documenta en la versión 0.14.6 un cambio de compatibilidad vinculado a `jtypExtPtrs` y JuliaCall. Tomalo como caso para incluir una prueba de arranque conjunta. [Releases de RCall](https://github.com/JuliaInterop/RCall.jl/releases), [JuliaCall en CRAN](https://cran.r-project.org/web/packages/JuliaCall/index.html), [releases de Apache Arrow Julia](https://github.com/apache/arrow-julia/releases).
+
+---
+
+[Mapa](../../../../MAPA.md) · doc.ffb8ff85685cb9

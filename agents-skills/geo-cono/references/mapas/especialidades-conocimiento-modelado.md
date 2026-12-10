@@ -1,0 +1,42 @@
+# Especialidades conocimiento modelado
+
+[Todas las ramas](../MAPA.md)
+
+- [Ejemplo reproducible chatex1](../biblioteca/conocimiento/geosemantica/edificacion/bim-ifc-geobim/ejemplo-reproducible-chatex1.md) · doc.e8168bb3fe753e
+- [Elegir el estándar por la pregunta](../biblioteca/conocimiento/geosemantica/edificacion/bim-ifc-geobim/elegir-el-estandar-por-la-pregunta.md) · doc.1a9a26994fb8bb
+- [Referentes y lecturas](../biblioteca/conocimiento/geosemantica/edificacion/bim-ifc-geobim/referentes-y-lecturas.md) · doc.534ea152fa72e0
+- [Resolver edificio, planta y componente](../biblioteca/conocimiento/geosemantica/edificacion/bim-ifc-geobim/resolver-edificio-planta-y-componente.md) · doc.f92a0450ed0a19
+- [Verificar el resultado e integrarlo](../biblioteca/conocimiento/geosemantica/edificacion/bim-ifc-geobim/verificar-el-resultado-e-integrarlo.md) · doc.a2bde88d837751
+- [Combinar semántica formal, textual y aprendida](../biblioteca/conocimiento/geosemantica/vocabularios/diseno-ontologias/combinar-semantica-formal-textual-y-aprendida.md) · doc.51ecb023668a84
+- [De la pregunta a las pruebas](../biblioteca/conocimiento/geosemantica/vocabularios/diseno-ontologias/de-la-pregunta-a-las-pruebas.md) · doc.9dc9751f15ae97
+- [Lecturas de referencia](../biblioteca/conocimiento/geosemantica/vocabularios/diseno-ontologias/lecturas-de-referencia.md) · doc.d8fec7fd9c23cd
+- [Para qué usar una ontología](../biblioteca/conocimiento/geosemantica/vocabularios/diseno-ontologias/para-que-usar-una-ontologia.md) · doc.ca5d258c03ab41
+- [Usar el Catálogo de Objetos Geográficos de IDERA](../biblioteca/conocimiento/geosemantica/vocabularios/diseno-ontologias/usar-el-catalogo-de-objetos-geograficos-de-ider.md) · doc.c0234dde626ff2
+- [Cargar dos repositorios de prueba](../biblioteca/conocimiento/geosemantica/consultas/graphdb-neuquen/cargar-dos-repositorios-de-prueba.md) · doc.9dd20d6639c6e3
+- [Consultar con SPARQL y GeoSPARQL](../biblioteca/conocimiento/geosemantica/consultas/graphdb-neuquen/consultar-con-sparql-y-geosparql.md) · doc.027e991bba4468
+- [Probar el índice GeoSPARQL](../biblioteca/conocimiento/geosemantica/consultas/graphdb-neuquen/probar-el-indice-geosparql.md) · doc.8f895963ff38dd
+- [Qué contiene el grafo](../biblioteca/conocimiento/geosemantica/consultas/graphdb-neuquen/que-contiene-el-grafo.md) · doc.4657aa436db83c
+- [Verificar las inferencias](../biblioteca/conocimiento/geosemantica/consultas/graphdb-neuquen/verificar-las-inferencias.md) · doc.71ce6c67398867
+- [Contrato mínimo del servicio](../biblioteca/conocimiento/geosemantica/consultas/graphrag/contrato-minimo-del-servicio.md) · doc.cc20ff28c31be7
+- [Elegí primero cómo se obtiene la respuesta](../biblioteca/conocimiento/geosemantica/consultas/graphrag/elegi-primero-como-se-obtiene-la-respuesta.md) · doc.2be442ecd24f31
+- [Evaluación local](../biblioteca/conocimiento/geosemantica/consultas/graphrag/evaluacion-local.md) · doc.a5c335353265cd
+- [Cómo decidir si un piloto se sostiene](../biblioteca/conocimiento/infraestructura/infraestructura-conocimiento/como-decidir-si-un-piloto-se-sostiene.md) · doc.726b53cb45dd18
+- [Cómo se complementan la IDE y la GKI](../biblioteca/conocimiento/infraestructura/infraestructura-conocimiento/como-se-complementan-la-ide-y-la-gki.md) · doc.299cb961887204
+- [Nueve vías de implementación](../biblioteca/conocimiento/infraestructura/infraestructura-conocimiento/nueve-vias-de-implementacion.md) · doc.1522b8fece004e
+- [Qué aporta el razonamiento geográfico](../biblioteca/conocimiento/infraestructura/infraestructura-conocimiento/que-aporta-el-razonamiento-geografico.md) · doc.c35006998a36ab
+- [Contrato semántico](../biblioteca/conocimiento/infraestructura/interoperabilidad/contrato-semantico.md) · doc.76a2330e37a24f
+- [Contrato técnico](../biblioteca/conocimiento/infraestructura/interoperabilidad/contrato-tecnico.md) · doc.f61354c6bee851
+- [Dos contratos y una misma pregunta](../biblioteca/conocimiento/infraestructura/interoperabilidad/dos-contratos-y-una-misma-pregunta.md) · doc.3480f1fde467e9
+- [Pruebas de extremo a extremo](../biblioteca/conocimiento/infraestructura/interoperabilidad/pruebas-de-extremo-a-extremo.md) · doc.9e158d3565488c
+- [Tecnologías y responsabilidades](../biblioteca/conocimiento/infraestructura/interoperabilidad/tecnologias-y-responsabilidades.md) · doc.276fe1300ce1d8
+- [Identidad y correspondencias](../biblioteca/conocimiento/geosemantica/vocabularios/modelado/identidad-y-correspondencias.md) · doc.8a13b16079606f
+- [Modelo mínimo](../biblioteca/conocimiento/geosemantica/vocabularios/modelado/modelo-minimo.md) · doc.2b95e999524eeb
+- [Tres tiempos y evidencia](../biblioteca/conocimiento/geosemantica/vocabularios/modelado/tres-tiempos-y-evidencia.md) · doc.74c9e4af789a9d
+- [Validación por capas](../biblioteca/conocimiento/geosemantica/vocabularios/modelado/validacion-por-capas.md) · doc.3fe78d7c1d7833
+- [Combinaciones por pregunta](../biblioteca/conocimiento/geosemantica/vocabularios/ontologias-geociencias/combinaciones-por-pregunta.md) · doc.eca0f5d0ca23b5
+- [Cómo elegir y reutilizar términos](../biblioteca/conocimiento/geosemantica/vocabularios/ontologias-geociencias/como-elegir-y-reutilizar-terminos.md) · doc.cdcdd20d42c485
+- [Dónde verificar el perfil de Cruz del Eje](../biblioteca/conocimiento/geosemantica/vocabularios/ontologias-geociencias/donde-verificar-el-perfil-de-cruz-del-eje.md) · doc.f18b336ff83ad9
+- [Los 14 nombres de la lámina](../biblioteca/conocimiento/geosemantica/vocabularios/ontologias-geociencias/los-14-nombres-de-la-lamina.md) · doc.906fbeb384f7f1
+- [Consulta reproducible](../biblioteca/conocimiento/infraestructura/operacion/consulta-reproducible.md) · doc.6fc0352fccf8a3
+- [Ingesta con recuperación](../biblioteca/conocimiento/infraestructura/operacion/ingesta-con-recuperacion.md) · doc.cb9f23a0b1bfd9
+- [Matriz de pruebas mínimas por cambio](../biblioteca/conocimiento/infraestructura/operacion/matriz-de-pruebas-minimas-por-cambio.md) · doc.3776304378aeda

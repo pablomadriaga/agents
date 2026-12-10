@@ -1,0 +1,94 @@
+# evaluar-arquitectura
+
+[Catálogo](../README.md) · [Entrada](../evaluar-arquitectura/SKILL.md) · [Mapa de conocimiento](../evaluar-arquitectura/references/MAPA.md)
+
+- **agents/**
+  - [openai.yaml](../evaluar-arquitectura/agents/openai.yaml)
+- **references/**
+  - **biblioteca/**
+    - **arquitectura/**
+      - **decision/**
+        - **calidad/**
+          - [documentar-criterio.md](../evaluar-arquitectura/references/biblioteca/arquitectura/decision/calidad/documentar-criterio.md)
+          - [escenarios.md](../evaluar-arquitectura/references/biblioteca/arquitectura/decision/calidad/escenarios.md)
+          - [experimento.md](../evaluar-arquitectura/references/biblioteca/arquitectura/decision/calidad/experimento.md)
+          - [matriz-criterio.md](../evaluar-arquitectura/references/biblioteca/arquitectura/decision/calidad/matriz-criterio.md)
+          - [matriz.md](../evaluar-arquitectura/references/biblioteca/arquitectura/decision/calidad/matriz.md)
+          - [priorizar-criterio.md](../evaluar-arquitectura/references/biblioteca/arquitectura/decision/calidad/priorizar-criterio.md)
+      - **diseno/**
+        - **datos/**
+          - **autoridad/**
+            - [propiedad-criterio.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/datos/autoridad/propiedad-criterio.md)
+            - [propiedad_dato.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/datos/autoridad/propiedad_dato.md)
+          - **consistencia/**
+            - **concurrencia/**
+              - **aislamiento/**
+                - [bloqueo.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/datos/consistencia/concurrencia/aislamiento/bloqueo.md)
+                - [escrituras.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/datos/consistencia/concurrencia/aislamiento/escrituras.md)
+              - [trazado.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/datos/consistencia/concurrencia/trazado.md)
+          - **mensajeria/**
+            - [bandeja.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/datos/mensajeria/bandeja.md)
+            - [saga.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/datos/mensajeria/saga.md)
+          - [proyeccion.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/datos/proyeccion.md)
+        - **dominio/**
+          - [agregado.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/dominio/agregado.md)
+          - [contexto.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/dominio/contexto.md)
+        - **modularidad/**
+          - **cortes/**
+            - [dependencias-criterio.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/modularidad/cortes/dependencias-criterio.md)
+            - [puertos.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/modularidad/cortes/puertos.md)
+            - [vertical.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/modularidad/cortes/vertical.md)
+        - **operacion/**
+          - **fallo/**
+            - [aislamiento.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/operacion/fallo/aislamiento.md)
+            - [medir-criterio.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/operacion/fallo/medir-criterio.md)
+            - [plazo.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/operacion/fallo/plazo.md)
+        - **transicion/**
+          - **compatibilidad/**
+            - [despliegue-criterio.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/transicion/compatibilidad/despliegue-criterio.md)
+            - [extraccion.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/transicion/compatibilidad/extraccion.md)
+            - [retorno.md](../evaluar-arquitectura/references/biblioteca/arquitectura/diseno/transicion/compatibilidad/retorno.md)
+      - **reconstruccion/**
+        - **evidencia/**
+          - [confirmar.md](../evaluar-arquitectura/references/biblioteca/arquitectura/reconstruccion/evidencia/confirmar.md)
+          - [estado-actual-criterio.md](../evaluar-arquitectura/references/biblioteca/arquitectura/reconstruccion/evidencia/estado-actual-criterio.md)
+          - [recorrido.md](../evaluar-arquitectura/references/biblioteca/arquitectura/reconstruccion/evidencia/recorrido.md)
+      - **transicion/**
+        - **compatibilidad/**
+          - **esquemas/**
+            - [atrasados.md](../evaluar-arquitectura/references/biblioteca/arquitectura/transicion/compatibilidad/esquemas/atrasados.md)
+            - [doble.md](../evaluar-arquitectura/references/biblioteca/arquitectura/transicion/compatibilidad/esquemas/doble.md)
+  - **cruces/**
+    - [doc-69d9d18455dd69.md](../evaluar-arquitectura/references/cruces/doc-69d9d18455dd69.md)
+    - [doc-c7618bf21178fa.md](../evaluar-arquitectura/references/cruces/doc-c7618bf21178fa.md)
+  - **evidencia/**
+    - **decision/**
+      - **alternativas/**
+        - **contraste/**
+          - **historia/**
+            - [criterio.md](../evaluar-arquitectura/references/evidencia/decision/alternativas/contraste/historia/criterio.md)
+  - **mapas/**
+    - [decisiones-arquitectura.md](../evaluar-arquitectura/references/mapas/decisiones-arquitectura.md)
+    - [decisiones-decision.md](../evaluar-arquitectura/references/mapas/decisiones-decision.md)
+    - [decisiones-diagnostico.md](../evaluar-arquitectura/references/mapas/decisiones-diagnostico.md)
+    - [decisiones-reconstruccion.md](../evaluar-arquitectura/references/mapas/decisiones-reconstruccion.md)
+    - [decisiones-seguimiento.md](../evaluar-arquitectura/references/mapas/decisiones-seguimiento.md)
+    - [metodo-original.md](../evaluar-arquitectura/references/mapas/metodo-original.md)
+    - [procedimientos-y-criterios.md](../evaluar-arquitectura/references/mapas/procedimientos-y-criterios.md)
+  - **vigente/**
+    - **references/**
+      - [informe.md](../evaluar-arquitectura/references/vigente/references/informe.md)
+    - [procedimiento-previo.md](../evaluar-arquitectura/references/vigente/procedimiento-previo.md)
+  - [INDICE.md](../evaluar-arquitectura/references/INDICE.md)
+  - [INSTRUMENTOS.md](../evaluar-arquitectura/references/INSTRUMENTOS.md)
+  - [MAPA.md](../evaluar-arquitectura/references/MAPA.md)
+  - [catalogo.json](../evaluar-arquitectura/references/catalogo.json)
+  - [pasajes.json](../evaluar-arquitectura/references/pasajes.json)
+  - [relaciones.json](../evaluar-arquitectura/references/relaciones.json)
+  - [terminos.json](../evaluar-arquitectura/references/terminos.json)
+- **scripts/**
+  - [buscar.py](../evaluar-arquitectura/scripts/buscar.py)
+  - [pasajes.py](../evaluar-arquitectura/scripts/pasajes.py)
+  - [recuperar.py](../evaluar-arquitectura/scripts/recuperar.py)
+- [SKILL.md](../evaluar-arquitectura/SKILL.md)
+- [manifiesto.json](../evaluar-arquitectura/manifiesto.json)
