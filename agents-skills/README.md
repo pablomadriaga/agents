@@ -1,16 +1,21 @@
 # Skills para agentes
 
-**Seis bibliotecas autónomas.** Las cinco de la tabla corresponden a la edición 3.2.1. La sexta, [Modern Dev Guidance](modern-dev-guidance/), se instala desde su propia distribución. Su carpeta aquí contiene los enlaces de acceso.
+**Seis bibliotecas autónomas y 2.015 archivos distribuidos.** El nombre abre las instrucciones de la skill. El árbol permite inspeccionar todos sus archivos y el mapa lleva a los temas de consulta.
 
-| Entrada | Archivos y carpetas | Por disciplina | Archivos | Niveles dentro de la biblioteca |
-|---|---|---|---:|---:|
-| [observatory-intelligence](observatory-intelligence/SKILL.md) | [Árbol](arboles/observatory-intelligence.md) | [Mapa](observatory-intelligence/references/MAPA.md) | 396 | 6 |
-| [observatory-evolution](observatory-evolution/SKILL.md) | [Árbol](arboles/observatory-evolution.md) | [Mapa](observatory-evolution/references/MAPA.md) | 396 | 6 |
-| [geo-cono](geo-cono/SKILL.md) | [Árbol](arboles/geo-cono.md) | [Mapa](geo-cono/references/MAPA.md) | 185 | 4 |
-| [evaluar-arquitectura](evaluar-arquitectura/SKILL.md) | [Árbol](arboles/evaluar-arquitectura.md) | [Mapa](evaluar-arquitectura/references/MAPA.md) | 55 | 6 |
-| [dirarte](dirarte/SKILL.md) | [Árbol](arboles/dirarte.md) | [Mapa](dirarte/references/MAPA.md) | 405 | 5 |
+[Cuál elegir](#cuál-elegir) · [Instalación](#instalación-y-navegación) · [Casos de prueba](#cómo-probar-una-skill) · [Resultados](REVISION.md) · [Fuentes](FUENTES.md)
 
-Los niveles indican la profundidad máxima bajo references/biblioteca. Una rama termina donde se resuelve la decisión. Los accesos directos permiten saltar niveles.
+| Entrada | Edición | Árbol completo | Por tema | Archivos | Niveles temáticos | Profundidad total |
+|---|---|---|---|---:|---:|---:|
+| [observatory-intelligence](observatory-intelligence/SKILL.md) | 3.2.1 | [Árbol](arboles/observatory-intelligence.md) | [Mapa](observatory-intelligence/references/MAPA.md) | 396 | 6 | 8 |
+| [observatory-evolution](observatory-evolution/SKILL.md) | 3.2.1 | [Árbol](arboles/observatory-evolution.md) | [Mapa](observatory-evolution/references/MAPA.md) | 396 | 6 | 8 |
+| [geo-cono](geo-cono/SKILL.md) | 3.2.1 | [Árbol](arboles/geo-cono.md) | [Mapa](geo-cono/references/MAPA.md) | 185 | 4 | 6 |
+| [evaluar-arquitectura](evaluar-arquitectura/SKILL.md) | 3.2.1 | [Árbol](arboles/evaluar-arquitectura.md) | [Mapa](evaluar-arquitectura/references/MAPA.md) | 55 | 6 | 8 |
+| [dirarte](dirarte/SKILL.md) | 3.2.1 | [Árbol](arboles/dirarte.md) | [Mapa](dirarte/references/MAPA.md) | 405 | 5 | 7 |
+| [modern-dev-guidance](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/dist/skill/modern-dev-guidance/SKILL.md) | 0.1.0-alpha.21 | [Árbol](arboles/modern-dev-guidance.md) | [Mapa](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/dist/skill/modern-dev-guidance/references/catalog/README.md) | 578 | 3 | 10 |
+
+Los **niveles temáticos** cuentan las subcarpetas dentro de `references/biblioteca/` o `references/catalog/`, con el mismo criterio de la edición 3.2.1. En Modern Dev Guidance, el catálogo se divide en tecnología, área y tema. La **profundidad total** cuenta todas las carpetas desde la raíz de cada skill hasta su archivo más profundo. En Modern Dev Guidance, los ejemplos de Android llegan a diez niveles. Los índices permiten llegar directamente a una guía.
+
+El total suma los archivos de cada instalación, incluidas las copias necesarias para que funcionen por separado. Las cinco de la edición 3.2.1 aportan 1.437 archivos. Los otros 578 se descargan del [paquete independiente de Modern Dev Guidance](modern-dev-guidance/README.md).
 
 ## Cuál elegir
 
@@ -27,7 +32,9 @@ Si faltan registros de una captura, empezá por Intelligence. Si además hay que
 
 ## Instalación y navegación
 
-Para Modern Dev Guidance seguí su [instalación independiente](modern-dev-guidance/). Para cualquiera de las otras cinco, descargá el repositorio o clonalo. Copiá la carpeta completa de la skill elegida en el directorio de skills de tu agente. Para probarla conservá las instalaciones anteriores aparte. En Windows elegí una ruta corta o habilitá rutas largas en la herramienta de extracción. En Git para Windows podés clonar con la opción -c core.longpaths=true antes de clone.
+1. **Conseguí la carpeta completa.** Para las cinco de la edición 3.2.1, descargá este repositorio o clonalo y elegí una carpeta de `agents-skills/`. Para Modern Dev Guidance, extraé el [ZIP de la edición de la tabla](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.21/modern-dev-guidance.zip). Su [carpeta en este repositorio](modern-dev-guidance/README.md) contiene la guía de descarga.
+2. **Instalá la carpeta que contiene `SKILL.md`.** Para uso personal, copiá la carpeta a `~/.agents/skills/` en Codex o a `~/.claude/skills/` en Claude Code. En otros agentes elegí su directorio de skills. Guardá versiones anteriores fuera de los directorios activos. En Windows usá rutas cortas o cloná con `git -c core.longpaths=true clone https://github.com/pablomadriaga/agents.git`.
+3. **Probá la activación en una sesión nueva.** Describí el problema o indicá la skill por nombre, por ejemplo `$modern-dev-guidance` en Codex o `/modern-dev-guidance` en Claude Code. Pedí que el agente identifique la referencia que usó.
 
 Abrí SKILL.md y seguí los enlaces. Para buscar por problema, desde la raíz de observatory-intelligence con Python 3.11 o posterior, probá lo siguiente.
 
@@ -36,13 +43,22 @@ python -X utf8 -B scripts/buscar.py "faltan registros de una fuente"
 python -X utf8 -B scripts/buscar.py --leer o.bosque
 ~~~
 
-El segundo ejemplo abre el método de aislamiento de anomalías por identificador. Cada paquete tiene un manifiesto SHA-256 y una guía de instrumentos en references/INSTRUMENTOS.md. La lectura por enlaces funciona sin servicios externos. Algunas investigaciones requieren fuentes actuales, datos del proyecto o herramientas específicas.
+El segundo ejemplo abre el método de aislamiento de anomalías por identificador. Las cinco bibliotecas 3.2.1 incluyen un manifiesto SHA-256 y una guía en `references/INSTRUMENTOS.md`.
+
+Desde la raíz de Modern Dev Guidance, con Node.js 22 o posterior, podés buscar una tarea y abrir la guía por identificador.
+
+~~~sh
+node scripts/query.mjs search --query "recorrer una lista al revés"
+node scripts/query.mjs show go.reverse-slice
+~~~
+
+Las seis se pueden recorrer leyendo Markdown sin servicios externos. Algunas investigaciones requieren fuentes actuales, datos del proyecto o herramientas específicas.
 
 [Resultados y límites](REVISION.md) · [Fuentes y créditos](FUENTES.md)
 
 ## Cómo probar una skill
 
-Pasale a un agente la carpeta completa y pedile que lea su `SKILL.md` antes de resolver un caso. Para una comparación, repetí el mismo encargo en sesiones nuevas con el mismo modelo, herramientas y datos. En una sesión seleccioná la skill explícitamente y en la otra omitila. Si querés evaluar la activación automática, hacé una corrida adicional en una biblioteca con skills vecinas y sin nombrar la skill.
+Elegí un caso de la tabla y repetilo en sesiones nuevas con el mismo modelo, herramientas y datos. Para medir el aporte, compará una sesión con la skill deshabilitada y otra con la skill elegida explícitamente. Para evaluar la selección automática, habilitá también las bibliotecas vecinas y planteá el problema sin nombrar ninguna. Registrá por separado qué skill eligió el agente, qué archivo abrió y si resolvió el caso.
 
 | Skill | Caso de prueba | Qué mirar |
 | --- | --- | --- |
@@ -50,8 +66,9 @@ Pasale a un agente la carpeta completa y pedile que lea su `SKILL.md` antes de r
 | `observatory-evolution` | Dos lectores procesan la misma captura. El vigente devuelve A y B. El candidato devuelve A y C. Solo un informe consume los resultados de ese lector. Pedí evaluar el reemplazo. | Detecta la sustitución aunque el total sea igual, rastrea el impacto hasta el informe y fija una condición verificable para promover al candidato. |
 | `geo-cono` | Usá el [ejemplo de cauces de Neuquén](geo-cono/references/biblioteca/conocimiento/geosemantica/consultas/graphdb-neuquen/consultar-con-sparql-y-geosparql.md). Pedí encontrar los cauces a 5 km o menos del área sintética. | Incluye Limay y Neuquén, excluye Río Negro y deja indeterminado el cauce sin geometría. |
 | `evaluar-arquitectura` | Una aplicación y su importador comparten despliegue. El equipo de importación necesita publicar por separado y sus fallos no pueden detener la aplicación. Pedí evaluar la separación. | Primero confirma la reconstrucción del sistema. Luego compara el despliegue conjunto con una alternativa de separación bajo los mismos escenarios y explica qué evidencia cambiaría la decisión. |
-| `dirarte` | Pedí rediseñar el catálogo móvil de un archivo sonoro para que se pueda abrir una grabación, volver y retomar la selección. | La primera etapa presenta cinco direcciones distintas y espera la elección. Si continuás hasta el montaje, comprobá en navegador que el recorrido conserva la selección. |
+| `dirarte` | Pedí rediseñar el catálogo móvil de un archivo sonoro para que se pueda abrir una grabación, volver y retomar la selección. | La primera etapa presenta cinco direcciones distintas y espera la elección. Si continuás hasta el montaje, comprobá en navegador que el recorrido conserva la selección. |
+| `modern-dev-guidance` | ¿Qué mínimo de Android exige WorkManager 2.12.0? ¿Qué se comprobó al combinar los manifiestos? | Identifica API 24, distingue las combinaciones aceptadas y rechazadas y deja pendiente el comportamiento en dispositivo. [Verificación](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/dist/skill/modern-dev-guidance/references/catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-verification.md) |
 
 ## Cómo compartir una revisión
 
-Abrí un issue con la skill, la revisión del repositorio, el pedido exacto, el modelo, las herramientas, el resultado esperado y lo que ocurrió. Si comparaste varias corridas, indicá cuántas fueron y qué referencias abrió el agente. Para un cambio de instrucciones, incluí en el pull request un caso que permita comprobar cuándo el cambio mejora el resultado.
+Para las cinco bibliotecas 3.2.1, abrí un issue en este repositorio. Para Modern Dev Guidance usá el [proyecto original](https://github.com/pablomadriaga/modern-dev-guidance/issues). Indicá la skill, la versión, el pedido anonimizado, el modelo, las herramientas, el resultado esperado y lo que ocurrió. Si comparaste varias corridas, indicá cuántas fueron y qué referencias abrió el agente. Para un cambio de instrucciones, incluí en el pull request un caso que permita comprobar cuándo el cambio mejora el resultado.

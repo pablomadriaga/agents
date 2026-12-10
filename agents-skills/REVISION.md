@@ -1,15 +1,27 @@
-# Alcance de la edición 3.2.1
+# Verificación de las seis bibliotecas
+
+Los resultados se presentan por distribución. Podés consultar los [árboles y casos de prueba](README.md) y las [fuentes y atribuciones](FUENTES.md).
+
+## Modern Dev Guidance · 0.1.0-alpha.21
+
+El [paquete independiente](modern-dev-guidance/README.md) contiene 578 archivos. Las 69 guías conservan acceso por identificador y navegación por tecnología, área y tema. El corte documental es el 7 de diciembre de 2026.
+
+- Se comprobó el acceso desde la entrada a los 444 documentos Markdown y se verificaron 1.526 enlaces locales. Se cotejó el ZIP de GitHub Releases con la descarga de Pages y la instalación.
+- Pasaron las 31 pruebas del proyecto y la comprobación de paridad en Chrome. Las [pruebas de navegación](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/tests/portable.test.mjs) incluyen preguntas en español e inglés, búsquedas sin resultados, filtros, rutas y enlaces.
+- El buscador puede ofrecer coincidencias parciales. Comprobá la operación, la versión y el entorno en la guía y sus fuentes. Una búsqueda vacía deja abierta la disponibilidad de una función. Cuando la pregunta exige novedades posteriores al corte, consultá también las fuentes actuales.
+
+## Cinco bibliotecas de la edición 3.2.1
 
 Las cinco bibliotecas se publican para revisión. Cada una contiene sus propios recursos de navegación y cálculo. Hay 1.437 archivos dentro de las skills, con 1.034 contenidos distintos por huella. Las dos Observatory comparten 392 de 396 archivos por ruta y bytes para que cada instalación funcione por separado.
 
-## Qué se comprobó
+### Qué se comprobó
 
 - Los cinco paquetes se extrajeron en carpetas nuevas en Windows con Python 3.12.10. Pasaron 61 invocaciones de prueba, incluidas 26 entradas que debían rechazarse. Se comprobó la salida de texto de los instrumentos en 47 casos con dos configuraciones de codificación.
 - Se verificaron 14.937 enlaces locales de las bibliotecas, incluidos 171 fragmentos. Los 1.357 documentos Markdown son alcanzables desde las entradas. El buscador léxico puede perder una referencia si la consulta usa vocabulario diferente. Conviene probar también los enlaces por decisión y el mapa.
 - La conversión del ejemplo IFC requiere IfcOpenShell y RDFLib. Se verificaron la conversión y consultas locales. Falta comprobar el flujo completo en un servidor GraphDB limpio y repetir la instalación en otros sistemas operativos.
 - En Observatory, descubrir.py 0.5.1 escribe la salida de consola en UTF-8. Para continuar un estudio sellado con la versión anterior, usá descubrir_050.py con Python en modo UTF-8 y verificá la huella del instrumento original.
 
-## Qué pasó con agentes
+### Qué pasó con agentes
 
 En una edición previa, sobre siete pedidos repetidos dos veces por condición, se cumplieron todos los requisitos de la rúbrica en 4 de 14 respuestas sin estas bibliotecas, 7 con selección explícita y 9 con selección automática. Las medianas de entrada fueron aproximadamente 48.787, 70.331 y 69.383 tokens. Los tiempos medianos fueron 23,29, 28,01 y 29,05 segundos. Algunas respuestas omitieron declarar comprobaciones recientes pendientes.
 
