@@ -1,0 +1,41 @@
+name: Field report or bug / Experiencia o fallo
+description: Share a result, including a failure. Contanos qué pasó, incluso si falló.
+body:
+  - type: markdown
+    attributes:
+      value: "Public / Público. Omit secrets, private data and full chats. Omití secretos, datos privados y chats completos. [Modern Dev Guidance](https://github.com/pablomadriaga/modern-dev-guidance/issues) has its own tracker / tiene su propio canal."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Library / Biblioteca
+      multiple: true
+      options:
+        - observatory-intelligence
+        - observatory-evolution
+        - geo-cono
+        - evaluar-arquitectura
+        - dirarte
+        - Catalog, site or installation / Catálogo, sitio o instalación
+    validations:
+      required: true
+  - type: textarea
+    id: field0
+    attributes:
+      label: "Task and expected decision / Pedido y decisión esperada"
+      description: "Give a minimal anonymized example. Usá un ejemplo mínimo anonimizado."
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "What happened? / ¿Qué ocurrió?"
+      description: "Separate selection, files opened and correctness. Distinguí selección, archivos abiertos y acierto."
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "Environment / Entorno"
+      description: "Version, OS, agent, model, language, automatic or explicit selection, steps and repeats, if known. Versión, sistema, agente, modelo, idioma, selección, pasos y repeticiones si los conocés."
+    validations:
+      required: false

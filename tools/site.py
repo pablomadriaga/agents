@@ -1,0 +1,116 @@
+"""Build the bilingual static catalog with Python 3.11+. Run from any directory."""
+from html import escape as esc
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CASES = json.loads(Path(__file__).with_name("examples.json").read_text(encoding="utf8"))
+REPO = "https://github.com/pablomadriaga/agents"
+WEB = "https://pablomadriaga.github.io/agents/"
+BLOB = REPO + "/blob/main/"
+LIB = BLOB + "agents-skills/"
+UP = "https://github.com/pablomadriaga/modern-dev-guidance"
+TAG = "v0.1.0-alpha.21"
+DIST = UP + "/blob/" + TAG + "/dist/skill/modern-dev-guidance/"
+ZIP = UP + "/releases/download/" + TAG + "/modern-dev-guidance.zip"
+
+
+def link(url, label):
+    return f'<a href="{esc(url)}">{esc(label)}</a>'
+
+
+def search(c):
+    if c["id"] == "modern-dev-guidance":
+        return f'node scripts/query.mjs search --query "{c["query"]}"\nnode scripts/query.mjs show {c["ref"]}'
+    cmd = "python -X utf8 -B scripts/buscar.py"
+    return f'{cmd} "{c["query"]}" -k 2\n{cmd} --leer {c["ref"]}'
+
+
+def sources(c):
+    external = c["id"] == "modern-dev-guidance"
+    base = DIST if external else LIB + c["id"] + "/"
+    return (base + "SKILL.md", base + "references/" + ("catalog/README.md" if external else "MAPA.md"),
+            LIB + "arboles/" + c["id"] + ".md", base + "references/" + c["path"])
+
+
+def page(lang, case=None):
+    es = lang == "es"
+    def t(en, spanish):
+        return spanish if es else en
+    prefix = "es/" if es else ""
+    suffix = case["id"] + ".html" if case else ""
+    other = "../" if es else "es/"
+    css = "../style.css" if es else "style.css"
+    home = "index.html"
+    guide = BLOB + t("CONTRIBUTING.md", "CONTRIBUTING.es.md")
+    catalog = LIB + t("CATALOG.md", "README.md")
+    title = case["name"] if case else t("Six libraries for AI agents", "Seis bibliotecas para agentes")
+    description = case[lang]["about"] if case else t(
+        "Give Codex, Claude Code or another agent a problem. Follow the references it opens and check the decision it makes.",
+        "Planteale un problema a Codex, Claude Code u otro agente. Seguí las referencias que abre y comprobá la decisión que toma.")
+    path = prefix + (suffix or home)
+    head = f"""<!doctype html>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)} · Agents</title><meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{WEB + prefix + suffix}">
+<link rel="alternate" hreflang="en" href="{WEB + suffix}"><link rel="alternate" hreflang="es" href="{WEB}es/{suffix}">
+<link rel="stylesheet" href="{css}"></head><body>
+<header><a class="brand" href="{home}">Agents<span>.</span></a><nav aria-label="{t('Main','Principal')}">
+<a hreflang="{t('es','en')}" lang="{t('es','en')}" href="{other + (suffix or home)}">{t('Español','English')}</a>
+{link(guide,t('Contribute','Colaborar'))}{link(REPO,'GitHub')}</nav></header><main>"""
+    foot = f"""</main><footer>{link(home,t('All libraries','Bibliotecas'))}{link(catalog,t('Installation','Instalación'))}
+{link(REPO+'/contribute',t('First tasks','Primeras tareas'))}{link(BLOB+'THIRD_PARTY_NOTICES.md','Apache 2.0')}
+{link(BLOB+'CONTRIBUTORS.md',t('Credits','Créditos'))}</footer></body></html>"""
+    if not case:
+        rows = []
+        for i, c in enumerate(CASES, 1):
+            d = c[lang]
+            rows.append(f"""<li><a class="row" href="{c['id']}.html"><span class="num">0{i}</span>
+<strong>{esc(c['name'])}</strong><span>{esc(d['title'])}</span><b aria-hidden="true">→</b></a></li>""")
+        body = f"""<section class="intro"><div><small>{t('Field guide','Guía de uso')} / 01–06</small>
+<h1>{esc(title)}</h1></div><div><p>{esc(description)}</p><p class="muted">{t(
+'Five libraries are written mainly in Spanish. Each English walkthrough includes the exact search phrase and a direct link to the method. Modern Dev Guidance ships separately.',
+'Cada recorrido incluye un pedido, una búsqueda reproducible y el enlace directo al método. Modern Dev Guidance se distribuye por separado.')}</p>
+{link(catalog,t('Installation and full file trees','Instalación y árboles completos'))}</div></section>
+<ol>{''.join(rows)}</ol><aside><h2>{t('Where did the answer go wrong?', '¿Dónde falló la respuesta?')}</h2>
+<p>{t('A useful report can be three lines. Tell us what you asked, which file the agent opened and which decision you would change. Remove private details.',
+'Un aporte útil puede ocupar tres líneas. Contanos qué pediste, qué archivo abrió el agente y qué decisión cambiarías. Omití datos privados.')}</p>
+{link(REPO+'/issues/new/choose',t('Share a case','Compartir un caso'))} · {link(REPO+'/discussions',t('Discuss a question','Conversar'))}</aside>"""
+    else:
+        c = case
+        d = c[lang]
+        external = c["id"] == "modern-dev-guidance"
+        version = TAG if external else "3.2.1"
+        entry, subject, tree, method = sources(c)
+        install = link(ZIP,t('Download the independent ZIP','Descargar el ZIP independiente')) if external else (
+            '<pre><code>npx skills@1.10.1 add pablomadriaga/agents --skill '+c["id"]+'</code></pre>')
+        requirements = t('Extract the folder containing SKILL.md. Local search uses Node.js 22+.',
+                         'Extraé la carpeta que contiene SKILL.md. El buscador usa Node.js 22 o posterior.') if external else t(
+            'Run this with npm in your project and choose an agent. Local search uses Python 3.11+.',
+            'Ejecutá el comando con npm en tu proyecto y elegí el agente. El buscador usa Python 3.11 o posterior.')
+        report = UP+'/issues' if external else REPO+'/issues/new/choose'
+        evidence = t('These are checks for your run. The published trials separate finding a procedure from applying it.','Estos criterios sirven para revisar tu ejecución. Los ensayos publicados separan encontrar el procedimiento de aplicarlo.')
+        body = f"""<article><small>{esc(d['area'])} / {version}</small><h1>{esc(c['name'])}</h1><p>{esc(description)}</p>
+<nav class="refs" aria-label="{t('Library','Biblioteca')}">{link(entry,'SKILL.md')}{link(subject,t('Subject map','Mapa temático'))}
+{link(tree,str(c['files'])+t(' files',' archivos'))}</nav>
+<h2>{t('Install','Instalar')}</h2><p>{requirements} {link(catalog,t('Manual setup','Instalación manual'))}</p>{install}
+<h2>{esc(d['title'])}</h2><p>{t('Start a new chat. To select this skill explicitly, prefix the request with','Abrí un chat nuevo. Para elegir esta skill, anteponé al pedido')}
+<code>&#36;{c['id']}</code> (Codex) {t('or','o')} <code>/{c['id']}</code> (Claude Code).</p>
+<blockquote>{esc(d['prompt'])}</blockquote><details><summary>{t('Check the decision','Comprobar la decisión')}</summary><p>{esc(d['check'])}</p>
+<p>{evidence} {link(catalog+'#'+t('evidence','cómo-probar-una-skill'),t('Test guide','Guía de prueba'))} · {link(LIB+'REVISION.md',t('Published results (Spanish)','Resultados publicados'))}</p></details>
+<h2>{t('Trace the reference','Seguir la referencia')}</h2><p>{t('Run both commands inside the installed folder. In the linked edition the first search returns the target at position','Ejecutá ambos comandos dentro de la carpeta instalada. En la edición enlazada la búsqueda devuelve el destino en la posición')}
+{c['rank']}. {t('The second command opens it by ID. Compare it with what your agent actually read.','El segundo comando lo abre por identificador. Comparalo con lo que efectivamente leyó el agente.')}</p>
+<pre><code>{esc(search(c))}</code></pre>{link(method,t('Read the source passage','Leer la referencia'))}
+<aside><h2>{t('Try a second case','Probá otro caso')}</h2><p>{esc(d['help'])}</p>{link(report,t('Share an anonymized result','Compartir un resultado anonimizado'))}</aside></article>"""
+    return "docs/" + path, head + body + foot + "\n"
+
+
+def pages():
+    return dict(page(lang, case) for lang in ("en", "es") for case in [None, *CASES])
+
+
+if __name__ == "__main__":
+    for filename, content in pages().items():
+        dest = ROOT / filename
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(content, encoding="utf8", newline="\n")

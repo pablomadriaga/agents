@@ -1,0 +1,152 @@
+[
+  {
+    "id": "observatory-intelligence",
+    "name": "Observatory Intelligence",
+    "files": 396,
+    "query": "captura incompleta cobertura inventario",
+    "ref": "obs.captura.cobertura",
+    "rank": 2,
+    "path": "biblioteca/observacion/adquisicion/cobertura/cobertura-criterio.md",
+    "en": {
+      "area": "Data collection",
+      "title": "Did the record disappear?",
+      "about": "Track changing sources, preserve snapshots and test competing explanations for missing observations.",
+      "prompt": "Yesterday the complete catalog contained A, B and C. Today the last page failed. We saw A and B. Reconcile the captures and cite the procedure you used.",
+      "check": "Keep yesterday’s baseline. Record today’s partial coverage and leave C unresolved. A later complete capture could change that decision. If the reader itself needs replacement, pass both snapshots and the gap to Evolution.",
+      "help": "Try a public catalog in your country. Describe how its pagination signals an incomplete capture."
+    },
+    "es": {
+      "area": "Captura de datos",
+      "title": "¿Desapareció el registro?",
+      "about": "Seguí fuentes cambiantes, preservá capturas y contrastá explicaciones para los faltantes.",
+      "prompt": "Ayer el catálogo completo contenía A, B y C. Hoy falló la última página. Vimos A y B. Reconciliá las capturas y citá el procedimiento que usaste.",
+      "check": "Conservá la base válida de ayer. Registrá la cobertura parcial y dejá C sin confirmar. Una captura completa posterior puede cambiar la decisión. Si hay que evaluar el lector, transferí a Evolution las dos capturas y el faltante.",
+      "help": "Probá un catálogo público de tu país. Describí cómo detectar una captura incompleta en su paginación."
+    }
+  },
+  {
+    "id": "observatory-evolution",
+    "name": "Observatory Evolution",
+    "files": 396,
+    "query": "reversión retorno despliegue",
+    "ref": "o.retorno",
+    "rank": 1,
+    "path": "biblioteca/evolucion/decision/despliegue/retorno.md",
+    "en": {
+      "area": "Instrument evaluation",
+      "title": "Can we replace the parser?",
+      "about": "Compare instruments on identical inputs, trace downstream effects and rehearse a rollback.",
+      "prompt": "The old parser returns A and B. The candidate returns A and C on the same input. One report consumes its output. Should we switch? Cite a procedure and explain how to undo the change after a write.",
+      "check": "Equal counts hide a substitution. Check both records against the original, identify affected reports and set an adoption condition. Include a way to reconcile writes and correct reports after rollback.",
+      "help": "Share a minimal regression where counts alone missed a changed record."
+    },
+    "es": {
+      "area": "Evaluación de instrumentos",
+      "title": "¿Podemos reemplazar el lector?",
+      "about": "Compará instrumentos sobre los mismos originales, rastreá efectos y ensayá la reversión.",
+      "prompt": "El lector vigente devuelve A y B. El candidato devuelve A y C con la misma entrada. Un informe consume la salida. ¿Conviene cambiar? Citá un procedimiento y explicá cómo volver atrás después de una escritura.",
+      "check": "Los totales ocultan una sustitución. Contrastá ambos registros con el original, ubicá los informes afectados y fijá una condición de adopción. Incluí cómo conciliar escrituras y rectificar informes al volver atrás.",
+      "help": "Compartí una regresión mínima donde el total haya ocultado un cambio de identidad."
+    }
+  },
+  {
+    "id": "geo-cono",
+    "name": "Geo-cono",
+    "files": 185,
+    "query": "GraphDB Neuquén GeoSPARQL",
+    "ref": "doc.027e991bba4468",
+    "rank": 2,
+    "path": "biblioteca/conocimiento/geosemantica/consultas/graphdb-neuquen/consultar-con-sparql-y-geosparql.md",
+    "en": {
+      "area": "Geospatial analysis",
+      "title": "Which rivers are nearby?",
+      "about": "Investigate Southern Cone data sources, coordinates, spatial joins, networks and knowledge graphs.",
+      "prompt": "Using the synthetic Neuquén example in examples/graphdb-neuquen, identify waterways within 5 km of the area. Cite the query. Say whether you ran it or inspected the fixture.",
+      "check": "Expect Limay and Neuquén inside, Río Negro outside and the waterway without geometry unresolved. Inspect distance units and missing values. A full run on a clean GraphDB server remains open.",
+      "help": "Run the fixture on a fresh GraphDB server. Report version, inference settings and all four outcomes."
+    },
+    "es": {
+      "area": "Análisis geoespacial",
+      "title": "¿Qué ríos están cerca?",
+      "about": "Investigá fuentes del Cono Sur, coordenadas, cruces espaciales, redes y grafos de conocimiento.",
+      "prompt": "Con el ejemplo sintético de Neuquén en examples/graphdb-neuquen, identificá los cauces a 5 km o menos del área. Citá la consulta. Aclará si la ejecutaste o inspeccionaste los datos.",
+      "check": "Se esperan Limay y Neuquén dentro, Río Negro fuera y el cauce sin geometría indeterminado. Revisá unidades y ausencias. Sigue pendiente la ejecución completa en un servidor GraphDB limpio.",
+      "help": "Probá el ejemplo en GraphDB limpio. Informá versión, inferencia y los cuatro resultados."
+    }
+  },
+  {
+    "id": "evaluar-arquitectura",
+    "name": "Evaluar arquitectura",
+    "files": 55,
+    "query": "reconstrucción estado actual",
+    "ref": "arq.reconstruccion.evidencia",
+    "rank": 2,
+    "path": "biblioteca/arquitectura/reconstruccion/evidencia/estado-actual-criterio.md",
+    "en": {
+      "area": "Software architecture",
+      "title": "Does this need a service?",
+      "about": "Reconstruct the running system, confirm assumptions and compare alternatives against the same constraints.",
+      "prompt": "Our importer ships with the app. Its team needs independent releases and a failed import must leave the app usable. Should we split them?",
+      "check": "First expect a reconstruction of at most 40 lines and a request for confirmation. Correct or confirm it. Then compare joint and independent deployment under the same failure and release scenarios. Look for evidence that could reverse the choice.",
+      "help": "Describe an anonymized case where isolation justified an extra deployment."
+    },
+    "es": {
+      "area": "Arquitectura de software",
+      "title": "¿Hace falta otro servicio?",
+      "about": "Reconstruí el sistema, confirmá supuestos y compará alternativas bajo las mismas restricciones.",
+      "prompt": "El importador se publica con la aplicación. Su equipo necesita publicar por separado y la aplicación debe seguir funcionando si falla una importación. ¿Conviene separarlos?",
+      "check": "Primero esperá una reconstrucción de hasta 40 líneas y un pedido de confirmación. Corregila o confirmala. Después compará ambos despliegues bajo los mismos escenarios de fallo y publicación. Buscá evidencia que invertiría la elección.",
+      "help": "Describí un caso anonimizado en el que el aislamiento justificó otro despliegue."
+    }
+  },
+  {
+    "id": "dirarte",
+    "name": "Dirarte",
+    "files": 405,
+    "query": "recorridos diseño etapas",
+    "ref": "doc.d618041cf0f38a",
+    "rank": 1,
+    "path": "vigente/references/metodo/recorridos-de-diseno.md",
+    "en": {
+      "area": "Web art direction",
+      "title": "Can a listener find their place?",
+      "about": "Develop a visual language from the subject, choose a direction and test the interaction in a browser.",
+      "prompt": "Redesign a mobile sound archive. Listeners should open a recording, return and resume their selection. Help me choose the visual direction.",
+      "check": "Expect five distinct directions tied to the listening task and a pause for your choice. Check recent references. If you proceed to implementation, test the return path on a small screen and with a keyboard.",
+      "help": "Share a design decision and its effect on navigation, using only assets you can publish."
+    },
+    "es": {
+      "area": "Dirección de arte web",
+      "title": "¿Puede volver quien escucha?",
+      "about": "Desarrollá un lenguaje visual desde el tema, elegí una dirección y probá la interacción en navegador.",
+      "prompt": "Rediseñá un archivo sonoro móvil. Quiero poder abrir una grabación, volver y retomar la selección. Ayudame a elegir la dirección visual.",
+      "check": "Esperá cinco direcciones distintas ligadas a la escucha y una pausa para elegir. Revisá las referencias recientes. Si llegás a implementar, probá el regreso en pantalla chica y con teclado.",
+      "help": "Compartí una decisión visual y su efecto en la navegación con recursos que puedas publicar."
+    }
+  },
+  {
+    "id": "modern-dev-guidance",
+    "name": "Modern Dev Guidance",
+    "files": 578,
+    "query": "WorkManager",
+    "ref": "android.workmanager-min-sdk",
+    "rank": 1,
+    "path": "catalog/android-jetpack/background-work/workmanager-min-sdk/guide.md",
+    "en": {
+      "area": "Developer documentation",
+      "title": "Will this upgrade build?",
+      "about": "Look up changes by version, compare compatibility and check evidence for existing or new code in a separate offline catalog.",
+      "prompt": "What Android minimum does WorkManager 2.12.0 require? Which manifest combinations were checked? Cite the guide and identify what still needs testing.",
+      "check": "Look for API 24, accepted and rejected manifest merges, and an explicit distinction between build evidence and device behavior. The linked release is a dated snapshot.",
+      "help": "Propose a version change with official evidence in the upstream project."
+    },
+    "es": {
+      "area": "Documentación de desarrollo",
+      "title": "¿Compila con esta actualización?",
+      "about": "Consultá cambios por versión, compatibilidad y evidencia para código existente o nuevo en un catálogo independiente que funciona sin conexión.",
+      "prompt": "¿Qué mínimo de Android exige WorkManager 2.12.0? ¿Qué combinaciones de manifiestos se comprobaron? Citá la guía y señalá qué queda por probar.",
+      "check": "Buscá API 24, combinaciones aceptadas y rechazadas y una distinción entre evidencia de compilación y comportamiento en dispositivo. La edición enlazada tiene fecha de corte.",
+      "help": "Proponé un cambio de versión con evidencia oficial en el proyecto original."
+    }
+  }
+]

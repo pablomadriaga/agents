@@ -1,5 +1,7 @@
 # Skills para agentes
 
+[English catalog](CATALOG.md) · [Portada en español](../README.es.md) · [Ejemplos guiados](https://pablomadriaga.github.io/agents/es/) · [Colaborar](../CONTRIBUTING.es.md) · [Licencia y atribuciones](../THIRD_PARTY_NOTICES.md)
+
 **Seis bibliotecas autónomas y 2.015 archivos distribuidos.** El nombre abre las instrucciones de la skill. El árbol permite inspeccionar todos sus archivos y el mapa lleva a los temas de consulta.
 
 [Cuál elegir](#cuál-elegir) · [Instalación](#instalación-y-navegación) · [Casos de prueba](#cómo-probar-una-skill) · [Resultados](REVISION.md) · [Fuentes](FUENTES.md)
@@ -31,6 +33,14 @@ El total suma los archivos de cada instalación, incluidas las copias necesarias
 Si faltan registros de una captura, empezá por Intelligence. Si además hay que decidir si conviene cambiar el lector, transferí a Evolution el corte, los originales y las discrepancias. Las dos bibliotecas llevan su propia copia de los métodos compartidos.
 
 ## Instalación y navegación
+
+Con Node.js y npm también podés instalar una de las cinco bibliotecas locales desde tu proyecto. Elegí el agente y el alcance cuando te lo pregunte. Cambiá el nombre para elegir otra.
+
+~~~sh
+npx skills@1.10.1 add pablomadriaga/agents --skill dirarte
+~~~
+
+Para la instalación manual seguí estos pasos.
 
 1. **Conseguí la carpeta completa.** Para las cinco de la edición 3.2.1, descargá este repositorio o clonalo y elegí una carpeta de `agents-skills/`. Para Modern Dev Guidance, extraé el [ZIP de la edición de la tabla](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.21/modern-dev-guidance.zip). Su [carpeta en este repositorio](modern-dev-guidance/README.md) contiene la guía de descarga.
 2. **Instalá la carpeta que contiene `SKILL.md`.** Para uso personal, copiá la carpeta a `~/.agents/skills/` en Codex o a `~/.claude/skills/` en Claude Code. En otros agentes elegí su directorio de skills. Guardá versiones anteriores fuera de los directorios activos. En Windows usá rutas cortas o cloná con `git -c core.longpaths=true clone https://github.com/pablomadriaga/agents.git`.

@@ -1,20 +1,40 @@
 # Agents
 
-Proyectos de Pablo Madriaga para agentes de inteligencia artificial.
+**English** · [Español](README.es.md) · [Browse the six libraries](https://pablomadriaga.github.io/agents/) · [Contribute](CONTRIBUTING.md)
 
-## [Agents Skills](agents-skills/)
+Give a coding agent a problem and a library it can consult one method at a time. Each skill has a short entry point, a subject map, a local search tool and procedures you can inspect. The five packages here are written mainly in Spanish. The English guides include sample requests, search terms and ways to check the answer.
 
-El [catálogo de las seis skills](agents-skills/README.md) reúne los árboles completos, los mapas de conocimiento y un caso de prueba por biblioteca. Podés instalar cada una por separado.
+| Library | Try it on this question |
+| --- | --- |
+| [observatory-intelligence](agents-skills/observatory-intelligence/SKILL.md) | A record disappeared from an incomplete capture. Can we mark it as deleted? |
+| [observatory-evolution](agents-skills/observatory-evolution/SKILL.md) | Two parsers return the same count but different records. Is the replacement safe? |
+| [geo-cono](agents-skills/geo-cono/SKILL.md) | Which waterways are within five kilometres of a site in Neuquén? |
+| [evaluar-arquitectura](agents-skills/evaluar-arquitectura/SKILL.md) | Should an importer deploy independently from the application? |
+| [dirarte](agents-skills/dirarte/SKILL.md) | How should a mobile sound archive look and behave when listeners return to a recording? |
+| [modern-dev-guidance](agents-skills/modern-dev-guidance/README.md) | What does a dependency upgrade actually require on Android? |
 
-| Biblioteca | Cuándo usarla |
-|---|---|
-| [observatory-intelligence](agents-skills/observatory-intelligence/SKILL.md) | Capturar, preservar y analizar datos de fuentes cambiantes. |
-| [observatory-evolution](agents-skills/observatory-evolution/SKILL.md) | Comparar instrumentos del observatorio, detectar regresiones y evaluar reemplazos. |
-| [geo-cono](agents-skills/geo-cono/SKILL.md) | Investigar fuentes territoriales, geometrías y grafos geoespaciales. |
-| [evaluar-arquitectura](agents-skills/evaluar-arquitectura/SKILL.md) | Reconstruir una arquitectura de software y comparar alternativas. |
-| [dirarte](agents-skills/dirarte/SKILL.md) | Dirigir la identidad visual y la interacción de una interfaz web. |
-| [modern-dev-guidance](agents-skills/modern-dev-guidance/README.md) | Consultar novedades tecnológicas, compatibilidad por versión y evidencia para código existente o nuevo. |
+## Try one skill
 
-Las cinco bibliotecas de la edición 3.2.1 se distribuyen en este repositorio. Modern Dev Guidance se descarga desde su [proyecto original](https://github.com/pablomadriaga/modern-dev-guidance/releases).
+With Node.js and npm, run this in a project you control. Select your agent and installation scope when prompted. Review the files before running tools.
 
-[Instalación](agents-skills/README.md#instalación-y-navegación) · [Pruebas y limitaciones](agents-skills/REVISION.md) · [Fuentes y créditos](agents-skills/FUENTES.md)
+~~~sh
+npx skills@1.10.1 add pablomadriaga/agents --skill observatory-intelligence
+~~~
+
+Start a fresh chat. In Codex, try the request below. In Claude Code use `/observatory-intelligence`. Replace the name in the command to install any of the other four local skills.
+
+> $observatory-intelligence Yesterday we saw A, B and C. Today the last page failed and we saw A and B. Reconcile the snapshots. Answer in English and name the procedure you opened.
+
+Look for a preserved baseline, a partial capture and an unresolved status for C. [Open the procedure yourself](agents-skills/observatory-intelligence/references/biblioteca/observacion/adquisicion/cobertura/cobertura-criterio.md).
+
+**Modern Dev Guidance** ships from its [own repository](https://github.com/pablomadriaga/modern-dev-guidance). Use its [versioned ZIP](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.21/modern-dev-guidance.zip).
+
+[Full catalog, manual installation and examples](agents-skills/CATALOG.md) · [Published tests and limits](agents-skills/CATALOG.md#evidence) · [Sources](agents-skills/FUENTES.md)
+
+## Help improve a decision
+
+Try one case in your language. Tell us which file the agent found and where its answer helped or failed. A small, anonymized example is useful even if you never write code.
+
+[First tasks](https://github.com/pablomadriaga/agents/contribute) · [Report a case](https://github.com/pablomadriaga/agents/issues/new/choose) · [Discuss an idea](https://github.com/pablomadriaga/agents/discussions) · [Send a pull request](CONTRIBUTING.md) · [Credits](CONTRIBUTORS.md)
+
+Original work by Pablo Madriaga and contributors is available under [Apache 2.0](LICENSE). See [scope and third-party notices](THIRD_PARTY_NOTICES.md).

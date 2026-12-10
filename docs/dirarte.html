@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dirarte · Agents</title><meta name="description" content="Develop a visual language from the subject, choose a direction and test the interaction in a browser.">
+<link rel="canonical" href="https://pablomadriaga.github.io/agents/dirarte.html">
+<link rel="alternate" hreflang="en" href="https://pablomadriaga.github.io/agents/dirarte.html"><link rel="alternate" hreflang="es" href="https://pablomadriaga.github.io/agents/es/dirarte.html">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="index.html">Agents<span>.</span></a><nav aria-label="Main">
+<a hreflang="es" lang="es" href="es/dirarte.html">Español</a>
+<a href="https://github.com/pablomadriaga/agents/blob/main/CONTRIBUTING.md">Contribute</a><a href="https://github.com/pablomadriaga/agents">GitHub</a></nav></header><main><article><small>Web art direction / 3.2.1</small><h1>Dirarte</h1><p>Develop a visual language from the subject, choose a direction and test the interaction in a browser.</p>
+<nav class="refs" aria-label="Library"><a href="https://github.com/pablomadriaga/agents/blob/main/agents-skills/dirarte/SKILL.md">SKILL.md</a><a href="https://github.com/pablomadriaga/agents/blob/main/agents-skills/dirarte/references/MAPA.md">Subject map</a>
+<a href="https://github.com/pablomadriaga/agents/blob/main/agents-skills/arboles/dirarte.md">405 files</a></nav>
+<h2>Install</h2><p>Run this with npm in your project and choose an agent. Local search uses Python 3.11+. <a href="https://github.com/pablomadriaga/agents/blob/main/agents-skills/CATALOG.md">Manual setup</a></p><pre><code>npx skills@1.10.1 add pablomadriaga/agents --skill dirarte</code></pre>
+<h2>Can a listener find their place?</h2><p>Start a new chat. To select this skill explicitly, prefix the request with
+<code>&#36;dirarte</code> (Codex) or <code>/dirarte</code> (Claude Code).</p>
+<blockquote>Redesign a mobile sound archive. Listeners should open a recording, return and resume their selection. Help me choose the visual direction.</blockquote><details><summary>Check the decision</summary><p>Expect five distinct directions tied to the listening task and a pause for your choice. Check recent references. If you proceed to implementation, test the return path on a small screen and with a keyboard.</p>
+<p>These are checks for your run. The published trials separate finding a procedure from applying it. <a href="https://github.com/pablomadriaga/agents/blob/main/agents-skills/CATALOG.md#evidence">Test guide</a> · <a href="https://github.com/pablomadriaga/agents/blob/main/agents-skills/REVISION.md">Published results (Spanish)</a></p></details>
+<h2>Trace the reference</h2><p>Run both commands inside the installed folder. In the linked edition the first search returns the target at position
+1. The second command opens it by ID. Compare it with what your agent actually read.</p>
+<pre><code>python -X utf8 -B scripts/buscar.py &quot;recorridos diseño etapas&quot; -k 2
+python -X utf8 -B scripts/buscar.py --leer doc.d618041cf0f38a</code></pre><a href="https://github.com/pablomadriaga/agents/blob/main/agents-skills/dirarte/references/vigente/references/metodo/recorridos-de-diseno.md">Read the source passage</a>
+<aside><h2>Try a second case</h2><p>Share a design decision and its effect on navigation, using only assets you can publish.</p><a href="https://github.com/pablomadriaga/agents/issues/new/choose">Share an anonymized result</a></aside></article></main><footer><a href="index.html">All libraries</a><a href="https://github.com/pablomadriaga/agents/blob/main/agents-skills/CATALOG.md">Installation</a>
+<a href="https://github.com/pablomadriaga/agents/contribute">First tasks</a><a href="https://github.com/pablomadriaga/agents/blob/main/THIRD_PARTY_NOTICES.md">Apache 2.0</a>
+<a href="https://github.com/pablomadriaga/agents/blob/main/CONTRIBUTORS.md">Credits</a></footer></body></html>

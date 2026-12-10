@@ -1,5 +1,7 @@
 # Procedencia y créditos
 
+[Apache 2.0 para el trabajo propio](../LICENSE) · [Alcance y materiales de terceros / Scope and notices](../THIRD_PARTY_NOTICES.md)
+
 Las seis bibliotecas reúnen procedimientos, estudios, síntesis y herramientas de Pablo Madriaga. Los documentos enlazan fuentes técnicas, investigaciones y estándares. Las comparaciones históricas corresponden a los cortes y versiones indicados en cada estudio. Cuando una guía remite al expediente local, los datos originales de ese ensayo pueden requerirse para reproducirlo desde cero.
 
 - **Observatory.** Los [estudios por problema](observatory-intelligence/references/MAPA.md) y los [inventarios](observatory-intelligence/references/antecedentes/INDICE.md) distinguen aplicaciones propuestas y evidencia disponible. Los [resultados de Ridgecrest](observatory-evolution/references/resultados/replay-ridgecrest.md) identifican el origen USGS ComCat, la consulta y las huellas de las capturas.

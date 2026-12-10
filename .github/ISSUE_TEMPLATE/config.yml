@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Modern Dev Guidance
+    url: https://github.com/pablomadriaga/modern-dev-guidance/issues
+    about: Report package issues upstream. Informá problemas del paquete en su propio proyecto.
+  - name: Discussions / Conversaciones
+    url: https://github.com/pablomadriaga/agents/discussions
+    about: Ask a question or explore an idea. Preguntá o proponé una idea.
+  - name: Security / Seguridad
+    url: https://github.com/pablomadriaga/agents/security/advisories/new
+    about: Report vulnerabilities privately. Informá vulnerabilidades en privado.

@@ -1,0 +1,42 @@
+name: Method or documentation / Método o documentación
+description: Suggest a correction, reference or example. Proponé una corrección, referencia o ejemplo.
+labels: [documentation]
+body:
+  - type: markdown
+    attributes:
+      value: "Public / Público. Omit secrets, private data and full chats. Omití secretos, datos privados y chats completos. [Modern Dev Guidance](https://github.com/pablomadriaga/modern-dev-guidance/issues) has its own tracker / tiene su propio canal."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Library / Biblioteca
+      multiple: true
+      options:
+        - observatory-intelligence
+        - observatory-evolution
+        - geo-cono
+        - evaluar-arquitectura
+        - dirarte
+        - Catalog, site or installation / Catálogo, sitio o instalación
+    validations:
+      required: true
+  - type: textarea
+    id: field0
+    attributes:
+      label: "Passage and problem / Pasaje y problema"
+      description: "Link the file or search phrase. Enlazá el archivo o indicá la búsqueda."
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "Suggested change and check / Cambio y comprobación"
+      description: "Give a case where the decision changes. Mostrá un caso donde cambie la decisión."
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "Sources and rights / Fuentes y derechos"
+      description: "For new material include a URL, version, license and attribution. Para material nuevo incluí enlace, versión, licencia y atribución."
+    validations:
+      required: false
