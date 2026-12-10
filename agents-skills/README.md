@@ -1,6 +1,6 @@
 # Skills para agentes
 
-**Edición 3.2.1 en revisión.** Cada skill es una biblioteca autónoma. Empezá por la pregunta que necesitás resolver. La entrada enlaza decisiones frecuentes, el mapa organiza las disciplinas y el árbol permite inspeccionar todos los archivos.
+**Seis bibliotecas autónomas.** Las cinco de la tabla corresponden a la edición 3.2.1. La sexta, [Modern Dev Guidance](modern-dev-guidance/), se instala desde su propia distribución. Su carpeta aquí contiene los enlaces de acceso.
 
 | Entrada | Archivos y carpetas | Por disciplina | Archivos | Niveles dentro de la biblioteca |
 |---|---|---|---:|---:|
@@ -21,12 +21,13 @@ Los niveles indican la profundidad máxima bajo references/biblioteca. Una rama 
 | [`geo-cono`](geo-cono/SKILL.md) | Investiga y verifica problemas geoespaciales, con foco en el Cono Sur. Cubre fuentes públicas, cruces de capas, cartografía, grafos, GeoSPARQL, rutas y BIM/IFC. |
 | [`evaluar-arquitectura`](evaluar-arquitectura/SKILL.md) | Reconstruye el sistema, contrasta alternativas bajo los mismos escenarios y propone una decisión arquitectónica según los requisitos y la evidencia del proyecto. |
 | [`dirarte`](dirarte/SKILL.md) | Guía un diseño o rediseño web con identidad propia. Trabaja por etapas desde las referencias y la composición hasta el movimiento, la implementación y la comprobación en navegador. |
+| [`modern-dev-guidance`](modern-dev-guidance/) | Documenta novedades, versiones, entornos y evidencia para modernizar código existente y escribir código nuevo. |
 
 Si faltan registros de una captura, empezá por Intelligence. Si además hay que decidir si conviene cambiar el lector, transferí a Evolution el corte, los originales y las discrepancias. Las dos bibliotecas llevan su propia copia de los métodos compartidos.
 
 ## Instalación y navegación
 
-Descargá el repositorio o clonalo. Copiá la carpeta completa de la skill elegida en el directorio de skills de tu agente. Para probarla conservá las instalaciones anteriores aparte. En Windows elegí una ruta corta o habilitá rutas largas en la herramienta de extracción. En Git para Windows podés clonar con la opción -c core.longpaths=true antes de clone.
+Para Modern Dev Guidance seguí su [instalación independiente](modern-dev-guidance/). Para cualquiera de las otras cinco, descargá el repositorio o clonalo. Copiá la carpeta completa de la skill elegida en el directorio de skills de tu agente. Para probarla conservá las instalaciones anteriores aparte. En Windows elegí una ruta corta o habilitá rutas largas en la herramienta de extracción. En Git para Windows podés clonar con la opción -c core.longpaths=true antes de clone.
 
 Abrí SKILL.md y seguí los enlaces. Para buscar por problema, desde la raíz de observatory-intelligence con Python 3.11 o posterior, probá lo siguiente.
 
