@@ -1,6 +1,6 @@
 # Contributors / Reconocimientos
 
-[Pablo Madriaga](https://github.com/pablomadriaga) started the collection and maintains the five libraries distributed here.
+[Pablo Madriaga](https://github.com/pablomadriaga) started the collection and maintains the six libraries distributed here.
 
 [Commit authors](https://github.com/pablomadriaga/agents/graphs/contributors) · [Merged contributions](https://github.com/pablomadriaga/agents/pulls?q=is%3Apr+is%3Amerged) · [Source credits](agents-skills/FUENTES.md)
 

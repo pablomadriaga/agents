@@ -148,5 +148,28 @@
       "check": "Buscá API 24, combinaciones aceptadas y rechazadas y una distinción entre evidencia de compilación y comportamiento en dispositivo. La edición enlazada tiene fecha de corte.",
       "help": "Proponé un cambio de versión con evidencia oficial en el proyecto original."
     }
+  },
+  {
+    "id": "apren-do",
+    "name": "apren-do",
+    "version": "0.1.0",
+    "files": 12,
+    "path": "pedagogia/explicar/contrastes/revisar-una-idea.md",
+    "en": {
+      "area": "Learning by doing",
+      "title": "Did the form work or is the button broken?",
+      "about": "Build a project at your own pace. Learn what each change does, ask for a hint and discover how to check the agent’s work for yourself.",
+      "prompt": "I’m building my first workshop website. The signup form rejected a registration when there were no spots left. How can I tell if the rule works or if the button is broken? I have a test copy.",
+      "check": "The rejection fits both explanations. On the test copy, leave one spot open and try the same fictional registration. Check that it goes through once and the last spot is taken. The agent should explain why this test matters and say whether it actually ran it.",
+      "help": "Ask for just one hint. Check whether the agent leaves you a decision to make."
+    },
+    "es": {
+      "area": "Aprender haciendo",
+      "title": "¿Funcionó el formulario o está roto el botón?",
+      "about": "Construí un proyecto a tu ritmo. Descubrí qué hace cada cambio, pedí una pista cuando la necesites y aprendé a comprobar por tu cuenta lo que hizo el agente.",
+      "prompt": "Estoy aprendiendo a crear una web para talleres. El formulario rechazó una inscripción cuando no quedaban lugares. ¿Cómo compruebo que funciona y que el botón no está roto? Sólo tengo una copia de prueba.",
+      "check": "El rechazo encaja con ambas explicaciones. En la copia, dejá un lugar libre y probá con los mismos datos ficticios. Comprobá que se registre una sola inscripción y se ocupe el último lugar. El agente debería explicar por qué sirve esa prueba y aclarar si llegó a hacerla.",
+      "help": "Pedí una sola pista. Fijate si el agente te deja una decisión para que puedas resolverla por tu cuenta."
+    }
   }
 ]

@@ -1,12 +1,12 @@
 # Agents
 
-[English](README.md) · **Español** · [Explorar las seis bibliotecas](https://pablomadriaga.github.io/agents/es/) · [Cómo colaborar](CONTRIBUTING.es.md)
+[English](README.md) · **Español** · [Explorar las siete bibliotecas](https://pablomadriaga.github.io/agents/es/) · [Cómo colaborar](CONTRIBUTING.es.md)
 
 Proyectos de Pablo Madriaga para agentes de inteligencia artificial.
 
 ## [Agents Skills](agents-skills/)
 
-El [catálogo de las seis skills](agents-skills/README.md) reúne los árboles completos, los mapas de conocimiento y un caso de prueba por biblioteca. Podés instalar cada una por separado.
+El [catálogo de las siete skills](agents-skills/README.md) reúne los árboles completos, los mapas de conocimiento y un caso de prueba por biblioteca. Podés instalar cada una por separado.
 
 | Biblioteca | Cuándo usarla |
 |---|---|
@@ -16,8 +16,9 @@ El [catálogo de las seis skills](agents-skills/README.md) reúne los árboles c
 | [evaluar-arquitectura](agents-skills/evaluar-arquitectura/SKILL.md) | Reconstruir una arquitectura de software y comparar alternativas. |
 | [dirarte](agents-skills/dirarte/SKILL.md) | Dirigir la identidad visual y la interacción de una interfaz web. |
 | [modern-dev-guidance](agents-skills/modern-dev-guidance/README.md) | Consultar novedades tecnológicas, compatibilidad por versión y evidencia para código existente o nuevo. |
+| [apren-do](agents-skills/apren-do/SKILL.md) | Aprender mientras construís un proyecto y desarrollar tu propio criterio para comprobar el trabajo del agente. |
 
-Las cinco bibliotecas de la edición 3.2.1 se distribuyen en este repositorio. Modern Dev Guidance se descarga desde su [proyecto original](https://github.com/pablomadriaga/modern-dev-guidance/releases).
+apren-do y las cinco bibliotecas de la edición 3.2.1 se distribuyen en este repositorio. Modern Dev Guidance se descarga desde su [proyecto original](https://github.com/pablomadriaga/modern-dev-guidance/releases).
 
 [Instalación](agents-skills/README.md#instalación-y-navegación) · [Pruebas y limitaciones](agents-skills/REVISION.md) · [Fuentes y créditos](agents-skills/FUENTES.md)
 
@@ -29,7 +30,7 @@ Desde tu proyecto, con Node.js y npm, elegí agente y alcance de instalación. R
 npx skills@1.10.1 add pablomadriaga/agents --skill observatory-intelligence
 ~~~
 
-Abrí un chat nuevo en Codex. En Claude Code usá `/observatory-intelligence`. Podés cambiar el nombre del comando para instalar cualquiera de las otras cuatro bibliotecas locales.
+Abrí un chat nuevo en Codex. En Claude Code usá `/observatory-intelligence`. Podés cambiar el nombre del comando para instalar cualquiera de las otras cinco bibliotecas locales.
 
 > $observatory-intelligence Ayer vimos A, B y C. Hoy falló la última página y vimos A y B. Reconciliá las capturas e indicá qué procedimiento abriste.
 

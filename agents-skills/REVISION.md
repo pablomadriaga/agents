@@ -1,6 +1,12 @@
-# Verificación de las seis bibliotecas
+# Verificación de las siete bibliotecas
 
 Los resultados se presentan por distribución. Podés consultar los [árboles y casos de prueba](README.md) y las [fuentes y atribuciones](FUENTES.md).
+
+## apren-do · 0.1.0
+
+El [paquete](apren-do/SKILL.md) incluye ocho guías, un mapa bilingüe, instrucciones, interfaz y manifiesto. La comprobación local recorre 34 enlaces internos y coteja los archivos con sus huellas SHA-256.
+
+En ocho ejecuciones aisladas de Codex con pedidos ficticios se observó la lectura automática de la entrada en dos consultas de aprendizaje y en ninguno de dos controles ajenos. Para el formulario, las dos respuestas con selección explícita y las dos sin la skill propusieron probar con y sin lugares disponibles. El agente no siempre explicó por qué esa comparación permite distinguir las causas. Estos casos no establecen una mejora del aprendizaje en personas.
 
 ## Modern Dev Guidance · 0.1.0-alpha.21
 

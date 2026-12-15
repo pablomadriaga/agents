@@ -103,6 +103,22 @@ for case in site["CASES"]:
     require(listed == actual, name + " file tree differs")
     for path, digest in manifest.items():
         require(sha(folder + path) == digest, folder + path + " hash mismatch")
+    packages[name] = manifest
+    print(name, len(actual), "files")
+    if name == "apren-do":
+        require(json.loads(read(folder + "manifiesto.json"))["version"] == case["version"],
+                "apren-do version differs from catalog")
+        entry = read(folder + "SKILL.md")
+        require("name: apren-do\n" in entry and f'version: "{case["version"]}"' in entry,
+                "Review apren-do metadata")
+        require("$apren-do" in read(folder + "agents/openai.yaml"), "Review apren-do invocation")
+        guide = "pedagogia/README.md"
+        require(guide in links(entry), "Missing apren-do guide map")
+        mapped = {posixpath.normpath("pedagogia/" + x) for x in links(read(folder + guide))}
+        require(mapped == {p for p in manifest if p.endswith(".md") and p != guide},
+                "Review apren-do guide map")
+        require(case["path"] in mapped, "Missing apren-do example")
+        continue
     passages = json.loads(read(folder + "references/terminos.json"))["pasajes"]
     require([p["archivo"] for p in passages if p["id"] == case["ref"]] == ["references/" + case["path"]],
             name + " example points to the wrong passage")
@@ -114,8 +130,6 @@ for case in site["CASES"]:
                 name + " search rank changed")
         passage = subprocess.check_output(cmd + ["--leer", case["ref"]], cwd=root / folder).decode()
         require(bool(passage.strip()), name + " returned an empty passage")
-    packages[name] = manifest
-    print(name, len(actual), "files")
 
 require({f.split("/")[1] for f in files if re.fullmatch(r"agents-skills/[^/]+/SKILL.md", f)}
         == set(packages), "Review the library catalog")

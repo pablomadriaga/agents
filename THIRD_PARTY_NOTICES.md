@@ -15,5 +15,6 @@ Cada aportante otorga los derechos que le corresponden. Las obras externas, cita
 | Evaluar arquitectura | The review procedures refer to established methods. External publications and specifications retain their terms. / Los procedimientos remiten a métodos publicados cuyas fuentes conservan sus condiciones. |
 | Dirarte | The commentary and design exercises refer to other creators’ work. Rights to their visuals, fonts, recordings and other assets remain with their holders. / Las interpretaciones y ejercicios remiten a obras ajenas. Los derechos sobre esos recursos corresponden a sus titulares. [Credits and 22 video references / Créditos](agents-skills/FUENTES.md) |
 | Modern Dev Guidance | Only a catalog entry and links live here. Its package has its [own license](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/LICENSE) and [notices](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/THIRD_PARTY_NOTICES.md). / Su paquete se distribuye por separado con sus propios avisos. |
+| apren-do | The teaching guides and fictional examples are original. / Las guías pedagógicas y los ejemplos ficticios son originales. [Background and credits / Antecedentes y créditos](agents-skills/FUENTES.md) |
 
 [Detailed sources / Procedencia detallada](agents-skills/FUENTES.md) · [Corrections / Correcciones](CONTRIBUTING.md)

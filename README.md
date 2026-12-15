@@ -1,8 +1,8 @@
 # Agents
 
-**English** · [Español](README.es.md) · [Browse the six libraries](https://pablomadriaga.github.io/agents/) · [Contribute](CONTRIBUTING.md)
+**English** · [Español](README.es.md) · [Browse the seven libraries](https://pablomadriaga.github.io/agents/) · [Contribute](CONTRIBUTING.md)
 
-Give a coding agent a problem and a library it can consult one method at a time. Each skill has a short entry point, a subject map, a local search tool and procedures you can inspect. The five packages here are written mainly in Spanish. The English guides include sample requests, search terms and ways to check the answer.
+Give a coding agent a problem and a library it can consult one method at a time. Each skill has an entry point, a map and procedures you can inspect. Five include a Python search tool. The six packages here are written mainly in Spanish. The English guides include sample requests, search terms and ways to check the answer.
 
 | Library | Try it on this question |
 | --- | --- |
@@ -12,6 +12,7 @@ Give a coding agent a problem and a library it can consult one method at a time.
 | [evaluar-arquitectura](agents-skills/evaluar-arquitectura/SKILL.md) | Should an importer deploy independently from the application? |
 | [dirarte](agents-skills/dirarte/SKILL.md) | How should a mobile sound archive look and behave when listeners return to a recording? |
 | [modern-dev-guidance](agents-skills/modern-dev-guidance/README.md) | What does a dependency upgrade actually require on Android? |
+| [apren-do](agents-skills/apren-do/SKILL.md) | How can I learn while building my first project and check the agent’s work for myself? |
 
 ## Try one skill
 
@@ -21,7 +22,7 @@ With Node.js and npm, run this in a project you control. Select your agent and i
 npx skills@1.10.1 add pablomadriaga/agents --skill observatory-intelligence
 ~~~
 
-Start a fresh chat. In Codex, try the request below. In Claude Code use `/observatory-intelligence`. Replace the name in the command to install any of the other four local skills.
+Start a fresh chat. In Codex, try the request below. In Claude Code use `/observatory-intelligence`. Replace the name in the command to install any of the other five local skills.
 
 > $observatory-intelligence Yesterday we saw A, B and C. Today the last page failed and we saw A and B. Reconcile the snapshots. Answer in English and name the procedure you opened.
 

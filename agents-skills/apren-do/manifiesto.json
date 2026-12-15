@@ -1,0 +1,16 @@
+{
+  "archivos": {
+    "SKILL.md": "3795897cb53e165dcabee2292af8fe236fc7bf4c3b3786782acb35e1543e5a72",
+    "agents/openai.yaml": "11100c7a23e8d72d36cee48d08507f1bd4515cf8caef77357a4f825c2fefc9ad",
+    "pedagogia/README.md": "df7b327e2ecaae5a0bef5ed3159d31515046d3110c54b24692e88ca31d4f0f7a",
+    "pedagogia/autonomia/retirar-la-ayuda.md": "38cbfd0d9e6e6a4516c2367ef6b033e2a4d618c23cd1ccd4c66d0ccc6d0e0e35",
+    "pedagogia/confianza/intentos/volver-a-probar.md": "ba2c47dc4458498d69863fa8d7bd0d1230cca75b5a7b7ad355a9bc2c5cad30d4",
+    "pedagogia/confianza/preguntar.md": "d8efa0ef704760a98e4cf5a524540314182af8a9e3aebacbdb127c756d311e2f",
+    "pedagogia/explicar/contrastes/cambiar-una-cosa.md": "55e5b26495ed1d80002e8c84f0c50cd538cb90cf9529e1123aececed136f0e53",
+    "pedagogia/explicar/contrastes/revisar-una-idea.md": "08a91ef2dad8022e35abe0bdd15702dcd6d72094a2791dd22741142f3f98dcf1",
+    "pedagogia/explicar/seguir-el-recorrido.md": "8761d7e57ad5dd5327bedef174b6a9103a0295bf49ece4b0102d6d241fc391a5",
+    "pedagogia/ritmo/persona-y-proyecto.md": "df7f552e11891166622423bcda27e5ba765348fcd471b74c8610be05505baf83",
+    "pedagogia/ritmo/primer-encuentro.md": "d43a3204608871096d99f50d825c8b9046cec13fb9b48764e1d0211143ada3f7"
+  },
+  "version": "0.1.0"
+}

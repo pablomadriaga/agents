@@ -29,6 +29,9 @@ def search(c):
 def sources(c):
     external = c["id"] == "modern-dev-guidance"
     base = DIST if external else LIB + c["id"] + "/"
+    if c["id"] == "apren-do":
+        return (base + "SKILL.md", base + "pedagogia/README.md",
+                LIB + "arboles/apren-do.md", base + c["path"])
     return (base + "SKILL.md", base + "references/" + ("catalog/README.md" if external else "MAPA.md"),
             LIB + "arboles/" + c["id"] + ".md", base + "references/" + c["path"])
 
@@ -44,7 +47,7 @@ def page(lang, case=None):
     home = "index.html"
     guide = BLOB + t("CONTRIBUTING.md", "CONTRIBUTING.es.md")
     catalog = LIB + t("CATALOG.md", "README.md")
-    title = case["name"] if case else t("Six libraries for AI agents", "Seis bibliotecas para agentes")
+    title = case["name"] if case else t("Seven libraries for AI agents", "Siete bibliotecas para agentes")
     description = case[lang]["about"] if case else t(
         "Give Codex, Claude Code or another agent a problem. Follow the references it opens and check the decision it makes.",
         "Planteale un problema a Codex, Claude Code u otro agente. Seguí las referencias que abre y comprobá la decisión que toma.")
@@ -67,10 +70,10 @@ def page(lang, case=None):
             d = c[lang]
             rows.append(f"""<li><a class="row" href="{c['id']}.html"><span class="num">0{i}</span>
 <strong>{esc(c['name'])}</strong><span>{esc(d['title'])}</span><b aria-hidden="true">→</b></a></li>""")
-        body = f"""<section class="intro"><div><small>{t('Field guide','Guía de uso')} / 01–06</small>
+        body = f"""<section class="intro"><div><small>{t('Field guide','Guía de uso')} / 01–{len(CASES):02d}</small>
 <h1>{esc(title)}</h1></div><div><p>{esc(description)}</p><p class="muted">{t(
-'Five libraries are written mainly in Spanish. Each English walkthrough includes the exact search phrase and a direct link to the method. Modern Dev Guidance ships separately.',
-'Cada recorrido incluye un pedido, una búsqueda reproducible y el enlace directo al método. Modern Dev Guidance se distribuye por separado.')}</p>
+'Six libraries here are mainly in Spanish. Each walkthrough links to a method. Try apren-do to learn while building a project. Modern Dev Guidance ships separately.',
+'Cada recorrido incluye un pedido y un enlace al método. Con apren-do podés aprender mientras construís un proyecto. Modern Dev Guidance se distribuye por separado.')}</p>
 {link(catalog,t('Installation and full file trees','Instalación y árboles completos'))}</div></section>
 <ol>{''.join(rows)}</ol><aside><h2>{t('Where did the answer go wrong?', '¿Dónde falló la respuesta?')}</h2>
 <p>{t('A useful report can be three lines. Tell us what you asked, which file the agent opened and which decision you would change. Remove private details.',
@@ -80,7 +83,7 @@ def page(lang, case=None):
         c = case
         d = c[lang]
         external = c["id"] == "modern-dev-guidance"
-        version = TAG if external else "3.2.1"
+        version = TAG if external else c.get("version", "3.2.1")
         entry, subject, tree, method = sources(c)
         install = link(ZIP,t('Download the independent ZIP','Descargar el ZIP independiente')) if external else (
             '<pre><code>npx skills@1.10.1 add pablomadriaga/agents --skill '+c["id"]+'</code></pre>')
@@ -88,6 +91,16 @@ def page(lang, case=None):
                          'Extraé la carpeta que contiene SKILL.md. El buscador usa Node.js 22 o posterior.') if external else t(
             'Run this with npm in your project and choose an agent. Local search uses Python 3.11+.',
             'Ejecutá el comando con npm en tu proyecto y elegí el agente. El buscador usa Python 3.11 o posterior.')
+        if c["id"] == "apren-do":
+            requirements = t('Run this with npm in your project and choose an agent. The eight guides use Markdown and need no search tool.',
+                             'Ejecutá el comando con npm en tu proyecto y elegí el agente. Las ocho guías se leen directamente en Markdown.')
+            trace = t('Open the guide map and follow “Check a claim against another explanation”. Compare your result with the example.',
+                      'En el mapa, seguí «¿Cómo compruebo lo que me dijo el agente?». Compará tu resultado con el ejemplo.')
+            reference = f'<p>{trace}</p>'
+        else:
+            reference = f"""<p>{t('Run both commands inside the installed folder. In the linked edition the first search returns the target at position','Ejecutá ambos comandos dentro de la carpeta instalada. En la edición enlazada la búsqueda devuelve el destino en la posición')}
+{c['rank']}. {t('The second command opens it by ID. Compare it with what your agent actually read.','El segundo comando lo abre por identificador. Comparalo con lo que efectivamente leyó el agente.')}</p>
+<pre><code>{esc(search(c))}</code></pre>"""
         report = UP+'/issues' if external else REPO+'/issues/new/choose'
         evidence = t('These are checks for your run. The published trials separate finding a procedure from applying it.','Estos criterios sirven para revisar tu ejecución. Los ensayos publicados separan encontrar el procedimiento de aplicarlo.')
         body = f"""<article><small>{esc(d['area'])} / {version}</small><h1>{esc(c['name'])}</h1><p>{esc(description)}</p>
@@ -98,9 +111,7 @@ def page(lang, case=None):
 <code>&#36;{c['id']}</code> (Codex) {t('or','o')} <code>/{c['id']}</code> (Claude Code).</p>
 <blockquote>{esc(d['prompt'])}</blockquote><details><summary>{t('Check the decision','Comprobar la decisión')}</summary><p>{esc(d['check'])}</p>
 <p>{evidence} {link(catalog+'#'+t('evidence','cómo-probar-una-skill'),t('Test guide','Guía de prueba'))} · {link(LIB+'REVISION.md',t('Published results (Spanish)','Resultados publicados'))}</p></details>
-<h2>{t('Trace the reference','Seguir la referencia')}</h2><p>{t('Run both commands inside the installed folder. In the linked edition the first search returns the target at position','Ejecutá ambos comandos dentro de la carpeta instalada. En la edición enlazada la búsqueda devuelve el destino en la posición')}
-{c['rank']}. {t('The second command opens it by ID. Compare it with what your agent actually read.','El segundo comando lo abre por identificador. Comparalo con lo que efectivamente leyó el agente.')}</p>
-<pre><code>{esc(search(c))}</code></pre>{link(method,t('Read the source passage','Leer la referencia'))}
+<h2>{t('Trace the reference','Seguir la referencia')}</h2>{reference}{link(method,t('Read the source passage','Leer la referencia'))}
 <aside><h2>{t('Try a second case','Probá otro caso')}</h2><p>{esc(d['help'])}</p>{link(report,t('Share an anonymized result','Compartir un resultado anonimizado'))}</aside></article>"""
     return "docs/" + path, head + body + foot + "\n"
 

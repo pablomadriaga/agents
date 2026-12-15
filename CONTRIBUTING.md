@@ -19,7 +19,9 @@ Use synthetic or anonymized inputs. Keep credentials, full chats, identifying de
 3. Run `python tools/check.py` with Python 3.11+ from the repository root. Report what you ran, any failures and what remains untested. This checks distribution integrity. For behavior changes, also try the original problem and a nearby case that should behave differently. Compare with the same model, tools and inputs. Separate automatic selection, document retrieval and final correctness. Report repetitions, cost and time if measured. Stage new files with Git so the checker can see them. In a trusted checkout, add `--search` to run the five local search examples.
 4. Open a pull request against `main`, link any issue and describe the evidence. Drafts are welcome. A maintainer reviews the change, resolves packaging work and checks the affected cases before merging. See [recognition](CONTRIBUTORS.md).
 
-### Working on the five packaged libraries
+### Working on the six packaged libraries
+
+For **apren-do**, start with the [guide map](agents-skills/apren-do/pedagogia/README.md). Check both a request for a hint and one for a complete solution. Use fictional projects and keep learners’ questions private.
 
 Each folder is independently installable. Link directly to the narrowest useful reference, keep stable identifiers and cite sources, versions and limits. Preserve the current Spanish procedures. Suggest translations alongside them. Keep shared Observatory documents consistent in both copies. Explain any deliberate difference.
 

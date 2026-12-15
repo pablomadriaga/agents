@@ -19,7 +19,9 @@ Usá datos sintéticos o anonimizados. Mantené fuera de issues, forks y commits
 3. Ejecutá `python tools/check.py` desde la raíz con Python 3.11 o posterior. Informá pruebas, fallos y pendientes. Este control verifica la distribución. Si cambia el comportamiento, probá también el problema original y otro cercano que deba resolverse de forma distinta. Conservá modelo, herramientas y datos. Separá selección automática, recuperación y resolución. Informá repeticiones, costo y tiempo si los mediste. Agregá los archivos nuevos al índice de Git para que el control los vea. Si confiás en el código, sumá `--search` para ejecutar las cinco búsquedas locales.
 4. Abrí un pull request hacia `main`, vinculá el issue si existe y explicá la evidencia. Podés enviar un borrador. Quien mantiene la colección revisa el cambio, resuelve el empaquetado y verifica los casos afectados antes de integrarlo. Consultá los [reconocimientos](CONTRIBUTORS.md).
 
-### Las cinco bibliotecas distribuidas acá
+### Las seis bibliotecas distribuidas acá
+
+Para **apren-do**, empezá por el [mapa](agents-skills/apren-do/pedagogia/README.md). Probá un pedido de una pista y otro de una solución completa. Usá proyectos ficticios y mantené en privado las consultas de quienes aprenden.
 
 Cada carpeta se instala por separado. Enlazá la referencia más precisa, conservá los identificadores y citá fuentes, versiones y límites. Preservá los procedimientos en español y proponé traducciones junto a ellos. Sincronizá los documentos comunes de Observatory y justificá cualquier diferencia deliberada.
 

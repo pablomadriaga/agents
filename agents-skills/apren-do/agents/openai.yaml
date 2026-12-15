@@ -1,0 +1,4 @@
+interface:
+  display_name: "apren-do"
+  short_description: "Aprendé a construir tu proyecto y a revisar el resultado"
+  default_prompt: "Usá $apren-do para acompañarme mientras construimos mi proyecto. Explicame lo importante a medida que aparece y mostrame cómo comprobarlo."
