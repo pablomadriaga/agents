@@ -16,6 +16,7 @@ body:
         - evaluar-arquitectura
         - dirarte
         - apren-do
+        - terri-mation
         - Catalog, site or installation / Catálogo, sitio o instalación
     validations:
       required: true

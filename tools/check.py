@@ -99,12 +99,24 @@ for case in site["CASES"]:
     require(actual == set(manifest) | {"manifiesto.json"}, name + " manifest file set differs")
     require(len(actual) == case["files"], name + " count in examples.json is stale")
     prefix = "../" + name + "/"
-    listed = {unquote(x[len(prefix):]) for x in tree if x.startswith(prefix)}
+    listed = {unquote(urlsplit(x).path[len(prefix):]) for x in tree if x.startswith(prefix)}
     require(listed == actual, name + " file tree differs")
     for path, digest in manifest.items():
         require(sha(folder + path) == digest, folder + path + " hash mismatch")
     packages[name] = manifest
     print(name, len(actual), "files")
+    if name == "terri-mation":
+        require(json.loads(read(folder + "manifiesto.json"))["version"] == case["version"],
+                "Terri-mation version differs from catalog")
+        entry = read(folder + "SKILL.md")
+        require("name: terri-mation\n" in entry, "Review Terri-mation metadata")
+        mapped = {urlsplit(x).path for x in links(entry)}
+        require(mapped == set(manifest) - {"SKILL.md"}, "Review Terri-mation procedure map")
+        require(case["path"] in mapped, "Missing Terri-mation example")
+        for path in manifest:
+            require(path.endswith(".md") and 0 < len(read(folder + path).splitlines()) <= 80,
+                    f"Review Terri-mation file type or length: {path}")
+        continue
     if name == "apren-do":
         require(json.loads(read(folder + "manifiesto.json"))["version"] == case["version"],
                 "apren-do version differs from catalog")

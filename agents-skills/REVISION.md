@@ -1,6 +1,12 @@
-# Verificación de las siete bibliotecas
+# Verificación de las ocho bibliotecas
 
 Los resultados se presentan por distribución. Podés consultar los [árboles y casos de prueba](README.md) y las [fuentes y atribuciones](FUENTES.md).
+
+## Terri-mation · 0.1.0
+
+La [entrada](terri-mation/SKILL.md) enlaza directamente a 15 procedimientos. El manifiesto permite verificar los 16 archivos de instrucciones. Cada uno tiene como máximo 80 líneas.
+
+En el [caso guiado](https://pablomadriaga.github.io/agents/es/terri-mation.html), comprobá si el agente identifica la revisión de la norma y explica cómo averiguar si perjudicaría a los hogares rurales. Nombrar un concepto no demuestra que su efecto se haya producido. Revisá especialmente las condiciones que el agente atribuye al caso y las fechas de las fuentes que consulta.
 
 ## apren-do · 0.1.0
 

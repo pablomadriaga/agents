@@ -29,6 +29,9 @@ def search(c):
 def sources(c):
     external = c["id"] == "modern-dev-guidance"
     base = DIST if external else LIB + c["id"] + "/"
+    if c["id"] == "terri-mation":
+        return (base + "SKILL.md", base + "SKILL.md#elegí-y-leé-la-rama-antes-de-responder",
+                LIB + "arboles/terri-mation.md", base + c["path"])
     if c["id"] == "apren-do":
         return (base + "SKILL.md", base + "pedagogia/README.md",
                 LIB + "arboles/apren-do.md", base + c["path"])
@@ -47,7 +50,7 @@ def page(lang, case=None):
     home = "index.html"
     guide = BLOB + t("CONTRIBUTING.md", "CONTRIBUTING.es.md")
     catalog = LIB + t("CATALOG.md", "README.md")
-    title = case["name"] if case else t("Seven libraries for AI agents", "Siete bibliotecas para agentes")
+    title = case["name"] if case else t("Eight libraries for AI agents", "Ocho bibliotecas para agentes")
     description = case[lang]["about"] if case else t(
         "Give Codex, Claude Code or another agent a problem. Follow the references it opens and check the decision it makes.",
         "Planteale un problema a Codex, Claude Code u otro agente. Seguí las referencias que abre y comprobá la decisión que toma.")
@@ -72,7 +75,7 @@ def page(lang, case=None):
 <strong>{esc(c['name'])}</strong><span>{esc(d['title'])}</span><b aria-hidden="true">→</b></a></li>""")
         body = f"""<section class="intro"><div><small>{t('Field guide','Guía de uso')} / 01–{len(CASES):02d}</small>
 <h1>{esc(title)}</h1></div><div><p>{esc(description)}</p><p class="muted">{t(
-'Six libraries here are mainly in Spanish. Each walkthrough links to a method. Try apren-do to learn while building a project. Modern Dev Guidance ships separately.',
+'Seven libraries here are mainly in Spanish. Each walkthrough links to a method. Try apren-do to learn while building a project. Modern Dev Guidance ships separately.',
 'Cada recorrido incluye un pedido y un enlace al método. Con apren-do podés aprender mientras construís un proyecto. Modern Dev Guidance se distribuye por separado.')}</p>
 {link(catalog,t('Installation and full file trees','Instalación y árboles completos'))}</div></section>
 <ol>{''.join(rows)}</ol><aside><h2>{t('Where did the answer go wrong?', '¿Dónde falló la respuesta?')}</h2>
@@ -91,7 +94,13 @@ def page(lang, case=None):
                          'Extraé la carpeta que contiene SKILL.md. El buscador usa Node.js 22 o posterior.') if external else t(
             'Run this with npm in your project and choose an agent. Local search uses Python 3.11+.',
             'Ejecutá el comando con npm en tu proyecto y elegí el agente. El buscador usa Python 3.11 o posterior.')
-        if c["id"] == "apren-do":
+        if c["id"] == "terri-mation":
+            requirements = t('Choose your agent when prompted. The entry point links directly to 15 Markdown procedures.',
+                             'Elegí tu agente cuando te lo pida. La entrada enlaza directamente a 15 procedimientos en Markdown.')
+            trace = t('Try the request without naming the skill. Check whether the agent opens the policy guide and identifies the practice you described.',
+                      'Probá el pedido sin nombrar la skill. Comprobá si el agente abre la guía de políticas territoriales y reconoce la práctica que describiste.')
+            reference = f'<p>{trace}</p>'
+        elif c["id"] == "apren-do":
             requirements = t('Run this with npm in your project and choose an agent. The eight guides use Markdown and need no search tool.',
                              'Ejecutá el comando con npm en tu proyecto y elegí el agente. Las ocho guías se leen directamente en Markdown.')
             trace = t('Open the guide map and follow “Check a claim against another explanation”. Compare your result with the example.',

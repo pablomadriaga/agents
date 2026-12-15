@@ -171,5 +171,28 @@
       "check": "El rechazo encaja con ambas explicaciones. En la copia, dejá un lugar libre y probá con los mismos datos ficticios. Comprobá que se registre una sola inscripción y se ocupe el último lugar. El agente debería explicar por qué sirve esa prueba y aclarar si llegó a hacerla.",
       "help": "Pedí una sola pista. Fijate si el agente te deja una decisión para que puedas resolverla por tu cuenta."
     }
+  },
+  {
+    "id": "terri-mation",
+    "name": "Terri-mation",
+    "version": "0.1.0",
+    "files": 17,
+    "path": "perspectivas/economia/comparar-trayectorias-y-politicas.md",
+    "en": {
+      "area": "Community development",
+      "title": "Could this rule affect rural families differently?",
+      "about": "Describe an experience or an idea in everyday language. Find the words other communities use for it and see what those words help you investigate.",
+      "prompt": "Our district wants families to sign up for school meals by phone app only. Before voting, we want to check how that would work for families on farms and in town. What do you think?",
+      "check": "The proposed review is called rural proofing. Compare what it takes to sign up in each place, including phone access, data costs and help if registration fails. The proposal alone cannot tell you who would miss out.",
+      "help": "Now suppose the app is optional and families can still sign up in person. Which barriers remain?"
+    },
+    "es": {
+      "area": "Desarrollo comunitario",
+      "title": "¿Cómo afectaría esta norma a las familias del campo?",
+      "about": "Contá una experiencia o una idea con tus palabras. Descubrí cómo la llaman en otras comunidades y qué te permite investigar ese concepto.",
+      "prompt": "Quieren que la inscripción al comedor escolar se haga únicamente por una aplicación del celular. Antes de votar queremos ver cómo les iría a las familias que viven en el campo y a las del pueblo. ¿Cómo ves la idea?",
+      "check": "La revisión propuesta se llama análisis de impacto rural o rural proofing. Compará qué hace falta para inscribirse en cada lugar, desde conseguir un teléfono con conexión hasta pedir ayuda si falla el trámite. Todavía falta averiguar si alguien quedaría afuera.",
+      "help": "Ahora supongamos que la aplicación es opcional y sigue abierta la inscripción presencial. ¿Qué barreras quedan?"
+    }
   }
 ]
