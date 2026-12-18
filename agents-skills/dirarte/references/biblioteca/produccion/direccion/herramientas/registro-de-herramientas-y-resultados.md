@@ -9,6 +9,8 @@ En la 02 guardá una fila por trabajo en el registro del proyecto o en la entreg
 | --- | --- | --- | --- | --- | --- | --- |
 | 05 | Producir una toma fija de cámara con un cambio visible en el sujeto | Google Flow para producir variantes de video con el modelo disponible en la cuenta | Persona usuaria. Cuenta declarada, archivo pendiente | Fotograma inicial y brief del cambio | Clip máster y póster | Inspeccionar encuadre, estado inicial, transformación y reposo |
 
+Para [dirigir el movimiento](../../../motion/escenas/movimiento-protagonista.md), acordá cómo construir, reproducir y comparar secuencias. Recomendá según el trabajo real, por ejemplo Rive para una pieza con estados, GSAP para coordinar capas o Three.js para cambiar el punto de vista. [Comparar herramientas de movimiento](../catalogo/motion-interactivo-y-3d-web.md). Conservá la versión base, la más expresiva, la prueba de apagado y la alternativa accesible mediante archivos o estados reproducibles de la misma pieza.
+
 Usá el registro en cada etapa.
 
 1. **Al abrir.** Nombrá las herramientas acordadas para el trabajo de esa etapa. Decí qué entra a cada entorno y qué salida esperás. En la 01 recuperá las herramientas que la persona ya mencionó y dejá la recomendación para la 02.

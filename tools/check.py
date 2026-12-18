@@ -94,7 +94,13 @@ for case in site["CASES"]:
         listed = {x for x in tree if x.startswith(site["DIST"])}
         require(len(listed) == case["files"], "Review versioned upstream tree")
         continue
-    manifest = json.loads(read(folder + "manifiesto.json"))["archivos"]
+    package = json.loads(read(folder + "manifiesto.json"))
+    manifest = package["archivos"]
+    if name == "dirarte":
+        version = package["version"].removeprefix("laboratorio-")
+        require(case.get("version") == version, "Dirarte version differs from the site catalog")
+        require(f"| [dirarte](dirarte/SKILL.md) | {version} |" in read("agents-skills/README.md"),
+                "Dirarte version differs from the installation table")
     actual = {f[len(folder):] for f in files if f.startswith(folder)}
     require(actual == set(manifest) | {"manifiesto.json"}, name + " manifest file set differs")
     require(len(actual) == case["files"], name + " count in examples.json is stale")

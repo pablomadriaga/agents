@@ -170,6 +170,7 @@
             - [01-investigar-antes-de-presentar-los-caminos.md](../dirarte/references/biblioteca/arte/direccion/metodo/tendencias/01-investigar-antes-de-presentar-los-caminos.md)
             - [03-investigar-la-apuesta-elegida.md](../dirarte/references/biblioteca/arte/direccion/metodo/tendencias/03-investigar-la-apuesta-elegida.md)
             - [investigar-la-decision-de-cada-etapa.md](../dirarte/references/biblioteca/arte/direccion/metodo/tendencias/investigar-la-decision-de-cada-etapa.md)
+          - [diversidad.md](../dirarte/references/biblioteca/arte/direccion/metodo/diversidad.md)
       - **escena/**
         - **cine/**
           - **espacio/**
@@ -381,6 +382,8 @@
         - [estados-fundamentos.md](../dirarte/references/biblioteca/motion/escenas/estados-fundamentos.md)
         - [narracion-fundamentos.md](../dirarte/references/biblioteca/motion/escenas/narracion-fundamentos.md)
         - [objetos-fundamentos.md](../dirarte/references/biblioteca/motion/escenas/objetos-fundamentos.md)
+        - [momentos-del-recorrido.md](../dirarte/references/biblioteca/motion/escenas/momentos-del-recorrido.md)
+        - [movimiento-protagonista.md](../dirarte/references/biblioteca/motion/escenas/movimiento-protagonista.md)
     - **produccion/**
       - **direccion/**
         - **acabado/**
@@ -409,6 +412,7 @@
         - [navegador-fundamentos.md](../dirarte/references/biblioteca/produccion/verificacion/navegador-fundamentos.md)
         - [render-fundamentos.md](../dirarte/references/biblioteca/produccion/verificacion/render-fundamentos.md)
       - [CATALOGO.md](../dirarte/references/biblioteca/produccion/CATALOGO.md)
+      - [modos-y-calidad.md](../dirarte/references/biblioteca/produccion/modos-y-calidad.md)
   - **cruces/**
     - [cine-criterios.md](../dirarte/references/cruces/cine-criterios.md)
     - [d-acabado.md](../dirarte/references/cruces/d-acabado.md)

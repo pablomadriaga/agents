@@ -5,7 +5,9 @@ description: "Dirección de arte UI/UX para crear o rediseñar una superficie we
 
 # dirarte
 
-Guiá el diseño en **8 etapas, ampliables a 16**. Cada etapa abre al menos cinco caminos según lo que responda la persona. Una apuesta visual tiene que pertenecer a ese producto, lugar, personaje o tarea. Si podés sustituir el sujeto y la página sigue contando lo mismo, volvé a diseñar la relación entre sujeto, espacio y acción.
+Guiá el diseño en **8 etapas, ampliables a 16**. Cada etapa abre cinco caminos según lo que responda la persona. Una apuesta visual tiene que pertenecer a ese producto, lugar, personaje o tarea. Si podés sustituir el sujeto y la página sigue contando lo mismo, volvé a diseñar la relación entre sujeto, espacio y acción.
+
+Aplicá los [tres modos y las seis reglas de producción](../biblioteca/produccion/modos-y-calidad.md) al abrir o retomar una etapa. Si la persona delega una elección, resolvela al llegar a esa etapa y documentá la justificación.
 
 ## Trabajo por etapas
 
@@ -14,7 +16,7 @@ Guiá el diseño en **8 etapas, ampliables a 16**. Cada etapa abre al menos cinc
 3. **Recién entonces hacé la siguiente pregunta.** Va después de la evidencia, en el mismo mensaje si ya terminaste. Mostrá una sola pregunta con las cinco opciones pertinentes de la etapa siguiente y esperá una respuesta real. La pregunta abre esa etapa. Trabajá en ella a partir de la elección. No preguntes ni adelantes trabajo de etapas posteriores mientras quede algo pendiente de la actual.
 4. **Cierre o extensión.** Después de entregar la etapa 08, ofrecé cerrar o entrar en uno de los cinco caminos de la 09. Las etapas ampliadas respetan la misma espera. La 16 cierra el diseño.
 
-Nombrá la apuesta visual y la tarea que tiene que sostener. En la etapa 03, mostrá una vista de marca legible que reúna paleta, tipografía, tono, capas y gesto. En composición y activos, prepará la escena para el movimiento que pueda necesitar. El gesto se ejecuta y se prueba cuando llega su etapa. Para implementación, medí ancho y alto, comprobá la composición y la acción en los tamaños relevantes y revisá los puntos de quiebre que cambian la vista. [Vista de marca](references/metodo/vista-de-marca.md) · [Acabado](references/metodo/acabado.md) · [Medir y probar pantallas](../biblioteca/produccion/verificacion/navegador-fundamentos.md#medí-y-probá-tamaños-de-pantalla)
+Nombrá la apuesta visual y la tarea que tiene que sostener. En la etapa 03, mostrá una vista de marca legible que reúna paleta, tipografía, tono, capas y gesto. El movimiento dirige las 16 etapas. Aplicá las [diez dimensiones y las dos reglas](../biblioteca/motion/escenas/movimiento-protagonista.md) en cada rama. Mostrá una prueba animada de marca en la 03, componé y producí en secuencia y probá la interacción en la 06. Para implementación, medí ancho y alto, comprobá la composición y la acción en los tamaños relevantes y revisá los puntos de quiebre que cambian la vista. [Vista de marca](references/metodo/vista-de-marca.md) · [Acabado](references/metodo/acabado.md) · [Medir y probar pantallas](../biblioteca/produccion/verificacion/navegador-fundamentos.md#medí-y-probá-tamaños-de-pantalla)
 
 En la **etapa 02**, recomendá herramientas por el resultado que debe producir el proyecto. Acordá dónde se hará el trabajo, quién tiene acceso y qué entregable tiene que volver. Retomá ese registro al pasar de etapa o al reanudar el trabajo. [Elegir, usar y comprobar herramientas](../biblioteca/lecturas/herramientas.md)
 

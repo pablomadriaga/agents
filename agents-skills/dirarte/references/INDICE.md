@@ -1,6 +1,8 @@
 # Decisiones de la edición anterior
 
-[Explorar la biblioteca ampliada](MAPA.md)
+[Explorar la biblioteca ampliada](MAPA.md) · [Movimiento en toda la aplicación](biblioteca/motion/escenas/movimiento-protagonista.md) · [Momentos del recorrido y recursos expresivos](biblioteca/motion/escenas/momentos-del-recorrido.md)
+
+- [Cinco ideas que se sienten iguales](biblioteca/arte/direccion/metodo/diversidad.md) · Comparar acción, transformación y consecuencia cuando hay libertad de diseño.
 
 - [Dirección y prueba del activo principal](biblioteca/produccion/direccion/validacion/activos/toma-decisiva-criterio.md) · Necesito dirigir la toma del producto para que su material se entienda en la página / Tengo que exportar una pieza principal que funcione con texto encima y recortes distintos
 - [Encuadre, protagonista y acción](biblioteca/arte/escena/cine/espacio/foco-y-accion-criterio.md) · La página se siente intercambiable y quiero que el producto dirija la mirada / La foto compite con el titular o tapa el control cuando se angosta la pantalla / Necesito decidir qué capas del encuadre se pueden desplazar sin perder la acción

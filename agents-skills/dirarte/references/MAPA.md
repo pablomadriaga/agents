@@ -4,9 +4,15 @@
 
 Elegí la pregunta más próxima. Cada familia da acceso directo a sus documentos. En una búsqueda por término podés saltar directamente al pasaje. Los estudios conservan el alcance y la fecha de la investigación original. Para operar rigen las instrucciones de la entrada y la guía especializada.
 
+[Diversidad creativa, cinco caminos y memoria opcional](biblioteca/arte/direccion/metodo/diversidad.md)
+
+[Modos de ejecución y prueba del protagonista](biblioteca/produccion/modos-y-calidad.md)
+
+[Movimiento protagonista](biblioteca/motion/escenas/movimiento-protagonista.md) · [16 etapas y sus cinco caminos](biblioteca/arte/direccion/metodo/recorridos-de-diseno/mapa-de-las-etapas.md) · [Momentos del recorrido y recursos expresivos](biblioteca/motion/escenas/momentos-del-recorrido.md)
+
 - [Decisiones arte](mapas/decisiones-arte.md) (12)
 - [Decisiones interfaz](mapas/decisiones-interfaz.md) (18)
-- [Decisiones motion](mapas/decisiones-motion.md) (2)
+- [Decisiones motion](mapas/decisiones-motion.md) (3)
 - [Decisiones produccion](mapas/decisiones-produccion.md) (4)
 - [Cine color y materia](mapas/cine-color-y-materia.md) (15)
 - [Cine escala](mapas/cine-escala.md) (15)

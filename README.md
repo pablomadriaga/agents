@@ -10,7 +10,7 @@ Give a coding agent a problem and a library it can consult one method at a time.
 | [observatory-evolution](agents-skills/observatory-evolution/SKILL.md) | Two parsers return the same count but different records. Is the replacement safe? |
 | [geo-cono](agents-skills/geo-cono/SKILL.md) | Which waterways are within five kilometres of a site in Neuquén? |
 | [evaluar-arquitectura](agents-skills/evaluar-arquitectura/SKILL.md) | Should an importer deploy independently from the application? |
-| [dirarte](agents-skills/dirarte/SKILL.md) | How should a mobile sound archive look and behave when listeners return to a recording? |
+| [dirarte](agents-skills/dirarte/SKILL.md) | How can listeners explore a sound archive through motion and return to the recording they chose? |
 | [modern-dev-guidance](agents-skills/modern-dev-guidance/README.md) | What does a dependency upgrade actually require on Android? |
 | [apren-do](agents-skills/apren-do/SKILL.md) | How can I learn while building my first project and check the agent’s work for myself? |
 | [terri-mation](agents-skills/terri-mation/SKILL.md) | What do planners call checking a new rule for unintended effects on rural communities? |

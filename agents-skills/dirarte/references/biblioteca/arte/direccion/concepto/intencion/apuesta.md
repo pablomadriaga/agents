@@ -6,6 +6,8 @@ Extraé del sujeto una geometría, una transformación, una tensión y una escal
 
 Hacé la prueba de sustitución. Retirá logotipo y nombre, intercambiá el activo con otro sector y señalá qué relación espacial o narrativa pierde sentido. Una portada puede estar perfectamente ordenada y seguir siendo intercambiable. Conservá al menos una decisión arriesgada visible también en móvil. Descartá la que oculte la acción crucial.
 
+[Compará las diez parejas y descartá repeticiones](../../metodo/diversidad.md). Si tenés libertad, variá las disciplinas de origen en cada encargo. Las operaciones de esta ficha son ilustrativas.
+
 ## Decisiones relacionadas
 
 [Comparar los 13 recorridos vinculados](../../../../../cruces/d-apuesta.md)

@@ -3,6 +3,8 @@
 [Mapa de la biblioteca](../../MAPA.md) · [Catálogo de 50 herramientas](../produccion/CATALOGO.md)
 
 
+[Qué exigir en Exprés, Prototipo y Producción](../produccion/modos-y-calidad.md)
+
 ## Elegir según el proyecto
 
 [Leer Elegir según el proyecto](../produccion/direccion/herramientas/elegir-segun-el-proyecto.md)

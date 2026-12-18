@@ -2,7 +2,7 @@
 
 [Mapa de la biblioteca](../../../MAPA.md) · [Mapa de la biblioteca](../../../MAPA.md) · [Revisar el acabado](../../../vigente/references/metodo/acabado.md)
 
-Usá esta familia para dar una forma reconocible a cambios reales.
+Usá esta familia para dar una forma reconocible a cambios reales. Para juzgar si la intensidad alcanza en toda la experiencia, aplicá [las dos pruebas de movimiento protagonista](movimiento-protagonista.md).
 
 | Mecanismo | Cómo llevarlo a una interfaz |
 | --- | --- |

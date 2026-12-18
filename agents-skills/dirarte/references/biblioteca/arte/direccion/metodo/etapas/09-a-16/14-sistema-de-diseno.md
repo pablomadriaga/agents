@@ -3,17 +3,25 @@
 [Etapas 09 a 16](../../../../../../vigente/references/metodo/etapas/09-a-16.md)
 
 
-**Pregunta.** ¿Qué parte de esta dirección querés convertir en un sistema que se pueda reutilizar?
+**Pregunta.** ¿Qué parte de la identidad en movimiento querés volver reutilizable?
 
-| Opción | Trabajo de la rama |
-| --- | --- |
-| **A · Escala tipográfica** | Definí roles, escala y tratamiento de títulos, rótulos y datos. Probá ejemplos en texto real largo y corto. |
-| **B · Color, luz y material** | Documentá roles de contraste y estado, referencias de textura y condiciones de uso. Aplicá los valores a dos vistas pertinentes. |
-| **C · Formas, iconos y controles** | Sistematizá siluetas, áreas de pulsación y estados de controles. Verificá que lo reutilizado conserve función y legibilidad. |
-| **D · Gramática de movimiento** | Definí cómo entra, cambia y descansa cada familia de gestos. Aplicá la regla a dos estados y a movimiento reducido. |
-| **E · Familias de composición** | Extraé relaciones de escala, planos y posición. Comprobá que sirven en otra vista y que dejan lugar para un sujeto distinto. |
+| Opción | Trabajo de la rama | Movimiento que dirige la escena |
+| --- | --- | --- |
+| **A · Escala tipográfica** | Definí roles, escala y tratamiento de títulos, rótulos y datos. Probá ejemplos en texto real largo y corto. | Vinculá el acento de cada rol con su entrada y estabilización. |
+| **B · Color, luz y material** | Documentá roles de contraste y estado, referencias de textura y condiciones de uso. Aplicá los valores a dos vistas pertinentes. | Definí cómo viaja la luz entre cambios de estado. |
+| **C · Formas, iconos y controles** | Sistematizá siluetas, áreas de pulsación y estados de controles. Verificá que lo reutilizado conserve función y legibilidad. | Especificá el recorrido de pulsación, respuesta y recuperación. |
+| **D · Gramática de movimiento** | Definí cómo entra, cambia y descansa cada familia de gestos. Aplicá la regla a dos estados y a movimiento reducido. | Coordiná ritmos y relevos entre familias, incluida la interrupción. |
+| **E · Familias de composición** | Extraé relaciones de escala, planos y posición. Comprobá que sirven en otra vista y que dejan lugar para un sujeto distinto. | Documentá qué se desplaza y qué permanece al recomponer la escena. |
 
 **Después de la elección.** Buscá en un sistema de diseño publicado una regla que permita variar la expresión y conservar el comportamiento. Trasladala a la familia elegida y comprobá su utilidad en otra vista o estado del proyecto.
+
+**[Lenguaje compartido](../../../../../motion/escenas/momentos-del-recorrido.md) · A–E.** Vinculá cada patrón a una intención de uso. Definí qué anuncia, qué lo activa, qué se puede interrumpir y qué estado deja. Diferenciá el acento de contacto del de confirmación y especificá cuándo cada uno debe omitirse.
+
+**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#dos-movimientos-antes-del-primer-clic).** Documentá los dos movimientos como una regla reproducible con inicio, amplitud, duración, curva, relevo, interrupción, reposo y alternativa reducida. Mostrá su aplicación a dos vistas o estados distintos, con el mismo carácter y una variación adecuada a cada uso.
+
+**[Calidad visual en A–E](../../../../../produccion/modos-y-calidad.md).** Trasladá el criterio de material, luz o encuadre a una segunda pieza. Comprobá su carácter propio y registrá qué conserva el sistema y qué necesita dirección particular en cada caso.
+
+**[Diversidad creativa](../../diversidad.md).** Separá los rasgos de marca que deben repetirse de los que pueden variar entre productos. Verificalos en dos contextos.
 
 **Cierre.** Cerrá con las reglas, valores o piezas reutilizables y una aplicación en contexto. [Biblioteca visual](../../../../../lecturas/direccion-de-arte.md)
 

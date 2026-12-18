@@ -22,9 +22,15 @@ El [paquete independiente](modern-dev-guidance/README.md) contiene 578 archivos.
 - Pasaron las 31 pruebas del proyecto y la comprobación de paridad en Chrome. Las [pruebas de navegación](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/tests/portable.test.mjs) incluyen preguntas en español e inglés, búsquedas sin resultados, filtros, rutas y enlaces.
 - El buscador puede ofrecer coincidencias parciales. Comprobá la operación, la versión y el entorno en la guía y sus fuentes. Una búsqueda vacía deja abierta la disponibilidad de una función. Cuando la pregunta exige novedades posteriores al corte, consultá también las fuentes actuales.
 
-## Cinco bibliotecas de la edición 3.2.1
+## Dirarte · 3.7.0
 
-Las cinco bibliotecas se publican para revisión. Cada una contiene sus propios recursos de navegación y cálculo. Hay 1.437 archivos dentro de las skills, con 1.034 contenidos distintos por huella. Las dos Observatory comparten 392 de 396 archivos por ruta y bytes para que cada instalación funcione por separado.
+La [edición actual](dirarte/SKILL.md) contiene 409 archivos. El [mapa](dirarte/references/biblioteca/arte/direccion/metodo/recorridos-de-diseno/mapa-de-las-etapas.md) distribuye los momentos de navegación entre ocho etapas y ocho opcionales, con cinco caminos por etapa.
+
+En el [ejemplo del archivo sonoro](https://pablomadriaga.github.io/agents/es/dirarte.html), observá la escena en reposo y después desplazate antes de pulsar un mando. En la versión expresiva se deben distinguir dos movimientos, uno de ellos dirigido por quien explora. Comprobá que sea posible regresar a la misma grabación con teclado y con movimiento reducido. Estos son criterios de uso. Las mediciones de la edición 3.2.1 corresponden a la versión anterior de Dirarte.
+
+## Antecedente de las cinco bibliotecas de la edición 3.2.1
+
+Las cinco bibliotecas se publicaron para revisión. Cada una contiene sus propios recursos de navegación y cálculo. Esa edición contenía 1.437 archivos dentro de las skills, con 1.034 contenidos distintos por huella. Las dos Observatory comparten 392 de 396 archivos por ruta y bytes para que cada instalación funcione por separado.
 
 ### Qué se comprobó
 
