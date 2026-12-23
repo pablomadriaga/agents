@@ -50,6 +50,16 @@ class Hrefs(HTMLParser):
 
 def verify(doc, url):
     global checked
+    if url.startswith(site["UP"] + "/blob/"):
+        if "/skill/modern-dev-guidance/" in url or "/catalog/" in url:
+            require(url.startswith((site["SKILL"], site["GUIDES"])),
+                    f"{doc} -> review skill version or live catalog path: {url}")
+        elif url.endswith(("/LICENSE", "/THIRD_PARTY_NOTICES.md")):
+            require(url.startswith(site["RELEASE"]), f"{doc} -> review skill notices: {url}")
+    if url.startswith(site["UP"] + "/releases/") and (
+            url.endswith("/modern-dev-guidance.zip") or "/tag/skill-v" in url):
+        require(url in {site["ZIP"], site["UP"] + "/releases/tag/" + site["TAG"]},
+                f"{doc} -> stale Modern Dev Guidance release: {url}")
     if url.startswith(site["BLOB"]):
         doc, url = "README.md", url[len(site["BLOB"]):]
     elif url.startswith(site["WEB"]):
@@ -90,9 +100,18 @@ for case in site["CASES"]:
         require("| [" + name + "](" in read(doc), f"{doc} missing {name}")
     tree = links(read("agents-skills/arboles/" + name + ".md"))
     if name == "modern-dev-guidance":
-        require(folder + "SKILL.md" not in files, "Keep the independent package upstream")
-        listed = {x for x in tree if x.startswith(site["DIST"])}
-        require(len(listed) == case["files"], "Review versioned upstream tree")
+        require({f for f in files if f.startswith(folder)} == {folder + "README.md"},
+                "Keep the independent package upstream")
+        entry = site["SKILL"] + "SKILL.md"
+        methods = {url for url in tree if url.startswith(site["SKILL"] + "metodo/")}
+        require(entry in tree and site["RELEASE"] + "LICENSE" in tree and
+                len(methods) + 2 == case["files"], "Review versioned upstream tree")
+        row = next((line for line in read("agents-skills/README.md").splitlines()
+                    if line.startswith(f"| [{name}]({entry}) | {case['version']} |")), "")
+        require(f"| {case['files']} |" in row, "Review Modern Dev Guidance installation table")
+        for doc in ("README.md", "README.es.md", "agents-skills/README.md",
+                    "agents-skills/CATALOG.md", folder + "README.md"):
+            require(site["ZIP"] in links(read(doc)), f"{doc} missing the current skill ZIP")
         continue
     package = json.loads(read(folder + "manifiesto.json"))
     manifest = package["archivos"]

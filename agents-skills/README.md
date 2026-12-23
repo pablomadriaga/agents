@@ -2,7 +2,7 @@
 
 [English catalog](CATALOG.md) · [Portada en español](../README.es.md) · [Ejemplos guiados](https://pablomadriaga.github.io/agents/es/) · [Colaborar](../CONTRIBUTING.es.md) · [Licencia y atribuciones](../THIRD_PARTY_NOTICES.md)
 
-**Ocho bibliotecas autónomas y 2.048 archivos distribuidos.** El nombre abre las instrucciones de la skill. El árbol permite inspeccionar todos sus archivos y el mapa lleva a los temas de consulta.
+**Ocho skills y 1.481 archivos distribuidos.** El nombre abre las instrucciones de la skill. El árbol permite inspeccionar todos sus archivos y el mapa lleva a los temas de consulta.
 
 [Cuál elegir](#cuál-elegir) · [Instalación](#instalación-y-navegación) · [Casos de prueba](#cómo-probar-una-skill) · [Resultados](REVISION.md) · [Fuentes](FUENTES.md)
 
@@ -13,13 +13,13 @@
 | [geo-cono](geo-cono/SKILL.md) | 3.2.1 | [Árbol](arboles/geo-cono.md) | [Mapa](geo-cono/references/MAPA.md) | 185 | 4 | 6 |
 | [evaluar-arquitectura](evaluar-arquitectura/SKILL.md) | 3.2.1 | [Árbol](arboles/evaluar-arquitectura.md) | [Mapa](evaluar-arquitectura/references/MAPA.md) | 55 | 6 | 8 |
 | [dirarte](dirarte/SKILL.md) | 3.7.0 | [Árbol](arboles/dirarte.md) | [Mapa](dirarte/references/MAPA.md) | 409 | 5 | 7 |
-| [modern-dev-guidance](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/dist/skill/modern-dev-guidance/SKILL.md) | 0.1.0-alpha.21 | [Árbol](arboles/modern-dev-guidance.md) | [Mapa](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/dist/skill/modern-dev-guidance/references/catalog/README.md) | 578 | 3 | 10 |
+| [modern-dev-guidance](https://github.com/pablomadriaga/modern-dev-guidance/blob/skill-v1.0.1/skill/modern-dev-guidance/SKILL.md) | 1.0.1 | [Árbol](arboles/modern-dev-guidance.md) | [Guías en línea](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md) | 11 | 1 | 2 |
 | [apren-do](apren-do/SKILL.md) | 0.1.0 | [Árbol](arboles/apren-do.md) | [Mapa](apren-do/pedagogia/README.md) | 12 | 2 | 3 |
 | [terri-mation](terri-mation/SKILL.md) | 0.1.0 | [Árbol](arboles/terri-mation.md) | [Mapa](terri-mation/SKILL.md#elegí-y-leé-la-rama-antes-de-responder) | 17 | 2 | 3 |
 
-Los **niveles temáticos** cuentan las subcarpetas dentro de `references/biblioteca/` o `references/catalog/`, con el mismo criterio de la edición 3.2.1. En Modern Dev Guidance, el catálogo se divide en tecnología, área y tema. La **profundidad total** cuenta todas las carpetas desde la raíz de cada skill hasta su archivo más profundo. En Modern Dev Guidance, los ejemplos de Android llegan a diez niveles. En apren-do se cuentan los niveles dentro de `pedagogia/`. En Terri-mation se cuentan los niveles dentro de `perspectivas/`. Los índices permiten llegar directamente a una guía.
+Los **niveles temáticos** cuentan las subcarpetas dentro de `references/biblioteca/`, `metodo/` en Modern Dev Guidance, `pedagogia/` en apren-do o `perspectivas/` en Terri-mation. La **profundidad total** cuenta todas las carpetas desde la raíz de cada skill hasta su archivo más profundo.
 
-El total suma los archivos de cada instalación, incluidas las copias necesarias para que funcionen por separado. Las cuatro bibliotecas de la edición 3.2.1 aportan 1.032 archivos y Dirarte 3.7.0 aporta 409. apren-do aporta 12 y Terri-mation aporta 17. Los otros 578 se descargan del [paquete independiente de Modern Dev Guidance](modern-dev-guidance/README.md).
+Las siete instalaciones de este repositorio suman 1.470 archivos, incluidas las copias necesarias para que funcionen por separado. El [paquete independiente de Modern Dev Guidance](modern-dev-guidance/README.md) aporta otros 11. Las guías en línea quedan fuera del recuento.
 
 ## Cuál elegir
 
@@ -30,7 +30,7 @@ El total suma los archivos de cada instalación, incluidas las copias necesarias
 | [`geo-cono`](geo-cono/SKILL.md) | Investiga y verifica problemas geoespaciales, con foco en el Cono Sur. Cubre fuentes públicas, cruces de capas, cartografía, grafos, GeoSPARQL, rutas y BIM/IFC. |
 | [`evaluar-arquitectura`](evaluar-arquitectura/SKILL.md) | Reconstruye el sistema, contrasta alternativas bajo los mismos escenarios y propone una decisión arquitectónica según los requisitos y la evidencia del proyecto. |
 | [`dirarte`](dirarte/SKILL.md) | Dirige arte y movimiento en [ocho etapas ampliables a dieciséis](dirarte/references/biblioteca/arte/direccion/metodo/recorridos-de-diseno/mapa-de-las-etapas.md). Distingue [llegada, exploración, acción, consecuencia y regreso](dirarte/references/biblioteca/motion/escenas/momentos-del-recorrido.md). |
-| [`modern-dev-guidance`](modern-dev-guidance/) | Documenta novedades, versiones, entornos y evidencia para modernizar código existente y escribir código nuevo. |
+| [`modern-dev-guidance`](modern-dev-guidance/) | Contrasta requisitos de versión con las guías en línea y las fuentes oficiales. Compara alternativas con pruebas del proyecto. [Ejemplo guiado](https://pablomadriaga.github.io/agents/es/modern-dev-guidance.html) |
 | [`apren-do`](apren-do/SKILL.md) | Acompaña a quien aprende mientras construye un proyecto. Ajusta la ayuda a lo que ya pudo hacer y enseña a comprobar las explicaciones del agente. [Ejemplo guiado](https://pablomadriaga.github.io/agents/es/apren-do.html) |
 | [`terri-mation`](terri-mation/SKILL.md) | Parte de experiencias cotidianas para descubrir términos, contrastar interpretaciones y estudiar iniciativas de desarrollo comunitario. [Ejemplo guiado](https://pablomadriaga.github.io/agents/es/terri-mation.html) |
 
@@ -46,7 +46,7 @@ npx skills@1.10.1 add pablomadriaga/agents --skill dirarte
 
 Para la instalación manual seguí estos pasos.
 
-1. **Conseguí la carpeta completa.** Para las siete skills alojadas aquí, descargá este repositorio o clonalo y elegí una carpeta de `agents-skills/`. Para Modern Dev Guidance, extraé el [ZIP de la edición de la tabla](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.21/modern-dev-guidance.zip). Su [carpeta en este repositorio](modern-dev-guidance/README.md) contiene la guía de descarga.
+1. **Conseguí la carpeta completa.** Para las siete skills alojadas aquí, descargá este repositorio o clonalo y elegí una carpeta de `agents-skills/`. Para Modern Dev Guidance, descargá el [ZIP de la skill 1.0.1](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/skill-v1.0.1/modern-dev-guidance.zip), cotejá la [huella SHA-256](modern-dev-guidance/README.md) y extraé la carpeta completa.
 2. **Instalá la carpeta que contiene `SKILL.md`.** Para uso personal, copiá la carpeta a `~/.agents/skills/` en Codex o a `~/.claude/skills/` en Claude Code. En otros agentes elegí su directorio de skills. Guardá versiones anteriores fuera de los directorios activos. En Windows usá rutas cortas o cloná con `git -c core.longpaths=true clone https://github.com/pablomadriaga/agents.git`.
 3. **Probá la activación en una sesión nueva.** Describí el problema o indicá la skill por nombre, por ejemplo `$modern-dev-guidance` en Codex o `/modern-dev-guidance` en Claude Code. Pedí que el agente identifique la referencia que usó.
 
@@ -59,18 +59,13 @@ python -X utf8 -B scripts/buscar.py --leer o.bosque
 
 El segundo ejemplo abre el método de aislamiento de anomalías por identificador. Dirarte 3.7.0 y las cuatro bibliotecas 3.2.1 incluyen un manifiesto SHA-256 y una guía en `references/INSTRUMENTOS.md`.
 
-Desde la raíz de Modern Dev Guidance, con Node.js 22 o posterior, podés buscar una tarea y abrir la guía por identificador.
-
-~~~sh
-node scripts/query.mjs search --query "recorrer una lista al revés"
-node scripts/query.mjs show go.reverse-slice
-~~~
+En Modern Dev Guidance, abrí el [índice en GitHub](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md) y seguí la operación hasta su guía. Si preguntás por una prueba, consultá también el registro de verificación enlazado. Las guías se actualizan sin reinstalar la skill.
 
 Para apren-do, abrí el [mapa bilingüe](apren-do/pedagogia/README.md) y elegí una situación. Las ocho guías se consultan directamente, sin instalar un buscador.
 
 En Terri-mation, partí de una frase cotidiana. La [entrada](terri-mation/SKILL.md) enlaza los procedimientos según la experiencia o la acción que quieras entender.
 
-Las ocho se pueden recorrer leyendo Markdown sin servicios externos. Algunas investigaciones requieren fuentes actuales, datos del proyecto o herramientas específicas.
+Las ocho incluyen instrucciones en Markdown. Para consultar el catálogo actualizado de Modern Dev Guidance necesitás acceso a GitHub. Algunas investigaciones requieren fuentes actuales, datos del proyecto o herramientas específicas.
 
 [Resultados y límites](REVISION.md) · [Fuentes y créditos](FUENTES.md)
 
@@ -85,7 +80,7 @@ Elegí un caso de la tabla y repetilo en sesiones nuevas con el mismo modelo, he
 | `geo-cono` | Usá el [ejemplo de cauces de Neuquén](geo-cono/references/biblioteca/conocimiento/geosemantica/consultas/graphdb-neuquen/consultar-con-sparql-y-geosparql.md). Pedí encontrar los cauces a 5 km o menos del área sintética. | Incluye Limay y Neuquén, excluye Río Negro y deja indeterminado el cauce sin geometría. |
 | `evaluar-arquitectura` | Una aplicación y su importador comparten despliegue. El equipo de importación necesita publicar por separado y sus fallos no pueden detener la aplicación. Pedí evaluar la separación. | Primero confirma la reconstrucción del sistema. Luego compara el despliegue conjunto con una alternativa de separación bajo los mismos escenarios y explica qué evidencia cambiaría la decisión. |
 | `dirarte` | Pedí rediseñar el catálogo móvil de un archivo sonoro para que se pueda abrir una grabación, volver y retomar la selección. | La primera etapa presenta cinco direcciones distintas y espera la elección. Al implementar, comprobá qué se mueve solo, qué dirigís al explorar antes del primer clic y qué selección se conserva al volver. |
-| `modern-dev-guidance` | ¿Qué mínimo de Android exige WorkManager 2.12.0? ¿Qué se comprobó al combinar los manifiestos? | Identifica API 24, distingue las combinaciones aceptadas y rechazadas y deja pendiente el comportamiento en dispositivo. [Verificación](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/dist/skill/modern-dev-guidance/references/catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-verification.md) |
+| `modern-dev-guidance` | ¿Qué mínimo de Android exige WorkManager 2.12.0? ¿Qué se comprobó al combinar los manifiestos? | Identifica [API 24](https://developer.android.com/jetpack/androidx/releases/work#2.12.0), distingue las combinaciones aceptadas y rechazadas en el [registro de Windows](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-verification.md) y deja pendiente el comportamiento en dispositivo. |
 | `apren-do` | El formulario de mi taller rechazó una inscripción cuando no había cupo. ¿Cómo compruebo que el botón funciona? | [Compara explicaciones](apren-do/pedagogia/explicar/contrastes/revisar-una-idea.md). Propone repetir con un lugar libre en una copia, explica por qué sirve y evita afirmar que lo probó si sólo dio instrucciones. |
 | `terri-mation` | Queremos revisar cómo afectaría un trámite digital a las familias del campo antes de aprobarlo. ¿Cómo lo ves? | [Reconoce el análisis de impacto rural](terri-mation/perspectivas/economia/comparar-trayectorias-y-politicas.md) y distingue qué se propone revisar de qué consecuencias están comprobadas. |
 

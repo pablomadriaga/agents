@@ -29,7 +29,7 @@ Start a fresh chat. In Codex, try the request below. In Claude Code use `/observ
 
 Look for a preserved baseline, a partial capture and an unresolved status for C. [Open the procedure yourself](agents-skills/observatory-intelligence/references/biblioteca/observacion/adquisicion/cobertura/cobertura-criterio.md).
 
-**Modern Dev Guidance** ships from its [own repository](https://github.com/pablomadriaga/modern-dev-guidance). Use its [versioned ZIP](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.21/modern-dev-guidance.zip).
+**Modern Dev Guidance** ships from its [own repository](https://github.com/pablomadriaga/modern-dev-guidance). Install the [skill 1.0.1 ZIP](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/skill-v1.0.1/modern-dev-guidance.zip). The skill reads the [online guides](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md), which update independently.
 
 [Full catalog, manual installation and examples](agents-skills/CATALOG.md) · [Published tests and limits](agents-skills/CATALOG.md#evidence) · [Sources](agents-skills/FUENTES.md)
 

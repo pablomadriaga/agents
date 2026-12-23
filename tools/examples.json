@@ -128,25 +128,24 @@
   {
     "id": "modern-dev-guidance",
     "name": "Modern Dev Guidance",
-    "files": 578,
-    "query": "WorkManager",
-    "ref": "android.workmanager-min-sdk",
-    "rank": 1,
-    "path": "catalog/android-jetpack/background-work/workmanager-min-sdk/guide.md",
+    "version": "1.0.1",
+    "files": 11,
+    "path": "android-jetpack/background-work/workmanager-min-sdk/guide.md",
+    "verification": "workmanager-min-sdk-verification.md",
     "en": {
       "area": "Developer documentation",
-      "title": "Will this upgrade build?",
-      "about": "Look up changes by version, compare compatibility and check evidence for existing or new code in a separate offline catalog.",
-      "prompt": "What Android minimum does WorkManager 2.12.0 require? Which manifest combinations were checked? Cite the guide and identify what still needs testing.",
-      "check": "Look for API 24, accepted and rejected manifest merges, and an explicit distinction between build evidence and device behavior. The linked release is a dated snapshot.",
+      "title": "Will the Android manifests merge?",
+      "about": "Check version requirements against online guides and official sources. Compare implementation options using evidence from your project.",
+      "prompt": "What Android minimum does WorkManager 2.12.0 require? Which manifest combinations were checked? Cite the guide and the test record. What still needs testing?",
+      "check": "On Windows the manifest merger accepted WorkManager 2.11.2 with API 23 and 2.12.0 with API 24. It rejected 2.12.0 with API 23. Device behavior still needs testing.",
       "help": "Propose a version change with official evidence in the upstream project."
     },
     "es": {
       "area": "Documentación de desarrollo",
-      "title": "¿Compila con esta actualización?",
-      "about": "Consultá cambios por versión, compatibilidad y evidencia para código existente o nuevo en un catálogo independiente que funciona sin conexión.",
-      "prompt": "¿Qué mínimo de Android exige WorkManager 2.12.0? ¿Qué combinaciones de manifiestos se comprobaron? Citá la guía y señalá qué queda por probar.",
-      "check": "Buscá API 24, combinaciones aceptadas y rechazadas y una distinción entre evidencia de compilación y comportamiento en dispositivo. La edición enlazada tiene fecha de corte.",
+      "title": "¿Se pueden combinar los manifiestos de Android?",
+      "about": "Contrastá requisitos de versión con las guías en línea y las fuentes oficiales. Compará alternativas con pruebas de tu proyecto.",
+      "prompt": "¿Qué mínimo de Android exige WorkManager 2.12.0? ¿Qué combinaciones de versiones se probaron al combinar los manifiestos? Citá la guía y el registro de pruebas. ¿Qué queda por probar?",
+      "check": "En Windows, la herramienta de fusión de manifiestos aceptó WorkManager 2.11.2 con API 23 y 2.12.0 con API 24. Rechazó 2.12.0 con API 23. Queda pendiente la prueba en dispositivo.",
       "help": "Proponé un cambio de versión con evidencia oficial en el proyecto original."
     }
   },

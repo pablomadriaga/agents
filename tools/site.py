@@ -10,8 +10,10 @@ WEB = "https://pablomadriaga.github.io/agents/"
 BLOB = REPO + "/blob/main/"
 LIB = BLOB + "agents-skills/"
 UP = "https://github.com/pablomadriaga/modern-dev-guidance"
-TAG = "v0.1.0-alpha.21"
-DIST = UP + "/blob/" + TAG + "/dist/skill/modern-dev-guidance/"
+TAG = "skill-v" + next(c["version"] for c in CASES if c["id"] == "modern-dev-guidance")
+RELEASE = UP + "/blob/" + TAG + "/"
+SKILL = RELEASE + "skill/modern-dev-guidance/"
+GUIDES = UP + "/blob/main/catalog/"
 ZIP = UP + "/releases/download/" + TAG + "/modern-dev-guidance.zip"
 
 
@@ -20,22 +22,22 @@ def link(url, label):
 
 
 def search(c):
-    if c["id"] == "modern-dev-guidance":
-        return f'node scripts/query.mjs search --query "{c["query"]}"\nnode scripts/query.mjs show {c["ref"]}'
     cmd = "python -X utf8 -B scripts/buscar.py"
     return f'{cmd} "{c["query"]}" -k 2\n{cmd} --leer {c["ref"]}'
 
 
 def sources(c):
-    external = c["id"] == "modern-dev-guidance"
-    base = DIST if external else LIB + c["id"] + "/"
+    if c["id"] == "modern-dev-guidance":
+        return (SKILL + "SKILL.md", GUIDES + "TREE.md",
+                LIB + "arboles/modern-dev-guidance.md", GUIDES + c["path"])
+    base = LIB + c["id"] + "/"
     if c["id"] == "terri-mation":
         return (base + "SKILL.md", base + "SKILL.md#elegí-y-leé-la-rama-antes-de-responder",
                 LIB + "arboles/terri-mation.md", base + c["path"])
     if c["id"] == "apren-do":
         return (base + "SKILL.md", base + "pedagogia/README.md",
                 LIB + "arboles/apren-do.md", base + c["path"])
-    return (base + "SKILL.md", base + "references/" + ("catalog/README.md" if external else "MAPA.md"),
+    return (base + "SKILL.md", base + "references/MAPA.md",
             LIB + "arboles/" + c["id"] + ".md", base + "references/" + c["path"])
 
 
@@ -75,8 +77,8 @@ def page(lang, case=None):
 <strong>{esc(c['name'])}</strong><span>{esc(d['title'])}</span><b aria-hidden="true">→</b></a></li>""")
         body = f"""<section class="intro"><div><small>{t('Field guide','Guía de uso')} / 01–{len(CASES):02d}</small>
 <h1>{esc(title)}</h1></div><div><p>{esc(description)}</p><p class="muted">{t(
-'Seven libraries here are mainly in Spanish. Each walkthrough links to a method. Try apren-do to learn while building a project. Modern Dev Guidance ships separately.',
-'Cada recorrido incluye un pedido y un enlace al método. Con apren-do podés aprender mientras construís un proyecto. Modern Dev Guidance se distribuye por separado.')}</p>
+'Seven libraries here are mainly in Spanish. Each walkthrough links to a method. Try apren-do to learn while building a project. Modern Dev Guidance ships separately and reads its guides online.',
+'Cada recorrido incluye un pedido y un enlace al método. Con apren-do podés aprender mientras construís un proyecto. Modern Dev Guidance se distribuye por separado y consulta sus guías en línea.')}</p>
 {link(catalog,t('Installation and full file trees','Instalación y árboles completos'))}</div></section>
 <ol>{''.join(rows)}</ol><aside><h2>{t('Where did the answer go wrong?', '¿Dónde falló la respuesta?')}</h2>
 <p>{t('A useful report can be three lines. Tell us what you asked, which file the agent opened and which decision you would change. Remove private details.',
@@ -86,15 +88,29 @@ def page(lang, case=None):
         c = case
         d = c[lang]
         external = c["id"] == "modern-dev-guidance"
-        version = TAG if external else c.get("version", "3.2.1")
+        version = c.get("version", "3.2.1")
         entry, subject, tree, method = sources(c)
-        install = link(ZIP,t('Download the independent ZIP','Descargar el ZIP independiente')) if external else (
+        subject_label = t('Online guides','Guías en línea') if external else t('Subject map','Mapa temático')
+        setup = catalog
+        evidence = t('These are checks for your run. The published trials separate finding a procedure from applying it.','Estos criterios sirven para revisar tu ejecución. Los ensayos publicados separan encontrar el procedimiento de aplicarlo.')
+        install = link(ZIP,t('Download skill ZIP','Descargar ZIP de la skill') + ' ' + version) if external else (
             '<pre><code>npx skills@1.10.1 add pablomadriaga/agents --skill '+c["id"]+'</code></pre>')
-        requirements = t('Extract the folder containing SKILL.md. Local search uses Node.js 22+.',
-                         'Extraé la carpeta que contiene SKILL.md. El buscador usa Node.js 22 o posterior.') if external else t(
+        requirements = t(
             'Run this with npm in your project and choose an agent. Local search uses Python 3.11+.',
             'Ejecutá el comando con npm en tu proyecto y elegí el agente. El buscador usa Python 3.11 o posterior.')
-        if c["id"] == "terri-mation":
+        if external:
+            setup = t(catalog + "#install", LIB + "modern-dev-guidance/README.md")
+            evidence = t('Check whether the agent read the test record before reporting results.',
+                         'Comprobá si el agente leyó el registro de pruebas antes de informar resultados.')
+            requirements = t('Extract the entire modern-dev-guidance folder into your agent’s skills directory. The guides update independently on GitHub.',
+                             'Extraé la carpeta completa modern-dev-guidance en el directorio de skills de tu agente. Las guías se actualizan por separado en GitHub.')
+            record = method.rsplit("/", 1)[0] + "/" + c["verification"]
+            trace = t('Find WorkManager in the online guides. Compare the official minimum with the manifest merger results.',
+                      'Buscá WorkManager en las guías en línea. Compará el mínimo oficial con los resultados de la fusión de manifiestos.')
+            official = link("https://developer.android.com/jetpack/androidx/releases/work#2.12.0",
+                            t('Android release notes', 'Notas de Android'))
+            reference = f'<p>{trace}</p>{official} · {link(record, t("Test record", "Registro de pruebas"))} · '
+        elif c["id"] == "terri-mation":
             requirements = t('Choose your agent when prompted. The entry point links directly to 15 Markdown procedures.',
                              'Elegí tu agente cuando te lo pida. La entrada enlaza directamente a 15 procedimientos en Markdown.')
             trace = t('Try the request without naming the skill. Check whether the agent opens the policy guide and identifies the practice you described.',
@@ -111,11 +127,10 @@ def page(lang, case=None):
 {c['rank']}. {t('The second command opens it by ID. Compare it with what your agent actually read.','El segundo comando lo abre por identificador. Comparalo con lo que efectivamente leyó el agente.')}</p>
 <pre><code>{esc(search(c))}</code></pre>"""
         report = UP+'/issues' if external else REPO+'/issues/new/choose'
-        evidence = t('These are checks for your run. The published trials separate finding a procedure from applying it.','Estos criterios sirven para revisar tu ejecución. Los ensayos publicados separan encontrar el procedimiento de aplicarlo.')
         body = f"""<article><small>{esc(d['area'])} / {version}</small><h1>{esc(c['name'])}</h1><p>{esc(description)}</p>
-<nav class="refs" aria-label="{t('Library','Biblioteca')}">{link(entry,'SKILL.md')}{link(subject,t('Subject map','Mapa temático'))}
+<nav class="refs" aria-label="{t('Library','Biblioteca')}">{link(entry,'SKILL.md')}{link(subject,subject_label)}
 {link(tree,str(c['files'])+t(' files',' archivos'))}</nav>
-<h2>{t('Install','Instalar')}</h2><p>{requirements} {link(catalog,t('Manual setup','Instalación manual'))}</p>{install}
+<h2>{t('Install','Instalar')}</h2><p>{requirements} {link(setup,t('Manual setup','Instalación manual'))}</p>{install}
 <h2>{esc(d['title'])}</h2><p>{t('Start a new chat. To select this skill explicitly, prefix the request with','Abrí un chat nuevo. Para elegir esta skill, anteponé al pedido')}
 <code>&#36;{c['id']}</code> (Codex) {t('or','o')} <code>/{c['id']}</code> (Claude Code).</p>
 <blockquote>{esc(d['prompt'])}</blockquote><details><summary>{t('Check the decision','Comprobar la decisión')}</summary><p>{esc(d['check'])}</p>

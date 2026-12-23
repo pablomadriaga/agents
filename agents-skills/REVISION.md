@@ -14,13 +14,11 @@ El [paquete](apren-do/SKILL.md) incluye ocho guías, un mapa bilingüe, instrucc
 
 En ocho ejecuciones aisladas de Codex con pedidos ficticios se observó la lectura automática de la entrada en dos consultas de aprendizaje y en ninguno de dos controles ajenos. Para el formulario, las dos respuestas con selección explícita y las dos sin la skill propusieron probar con y sin lugares disponibles. El agente no siempre explicó por qué esa comparación permite distinguir las causas. Estos casos no establecen una mejora del aprendizaje en personas.
 
-## Modern Dev Guidance · 0.1.0-alpha.21
+## Modern Dev Guidance · 1.0.1
 
-El [paquete independiente](modern-dev-guidance/README.md) contiene 578 archivos. Las 69 guías conservan acceso por identificador y navegación por tecnología, área y tema. El corte documental es el 7 de diciembre de 2026.
+Se cotejó la huella SHA-256 del [ZIP 1.0.1](modern-dev-guidance/README.md) con la [publicación de GitHub](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/skill-v1.0.1). El [árbol](arboles/modern-dev-guidance.md) enumera los 11 archivos del paquete. El [catálogo en línea](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md) se actualiza por separado.
 
-- Se comprobó el acceso desde la entrada a los 444 documentos Markdown y se verificaron 1.526 enlaces locales. Se cotejó el ZIP de GitHub Releases con la descarga de Pages y la instalación.
-- Pasaron las 31 pruebas del proyecto y la comprobación de paridad en Chrome. Las [pruebas de navegación](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/tests/portable.test.mjs) incluyen preguntas en español e inglés, búsquedas sin resultados, filtros, rutas y enlaces.
-- El buscador puede ofrecer coincidencias parciales. Comprobá la operación, la versión y el entorno en la guía y sus fuentes. Una búsqueda vacía deja abierta la disponibilidad de una función. Cuando la pregunta exige novedades posteriores al corte, consultá también las fuentes actuales.
+Para revisar el [caso de WorkManager](https://pablomadriaga.github.io/agents/es/modern-dev-guidance.html), seguí la [guía](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/android-jetpack/background-work/workmanager-min-sdk/guide.md) hasta las [notas de Android](https://developer.android.com/jetpack/androidx/releases/work#2.12.0) y el [registro de verificación](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-verification.md). Comprobá si el agente identifica el mínimo exigido y explica qué combinaciones aceptó o rechazó la herramienta de fusión de manifiestos en Windows. Queda pendiente la prueba en dispositivo.
 
 ## Dirarte · 3.7.0
 

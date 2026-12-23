@@ -19,7 +19,7 @@ El [catálogo de las ocho skills](agents-skills/README.md) reúne los árboles c
 | [apren-do](agents-skills/apren-do/SKILL.md) | Aprender mientras construís un proyecto y desarrollar tu propio criterio para comprobar el trabajo del agente. |
 | [terri-mation](agents-skills/terri-mation/SKILL.md) | Encontrar las palabras para explicar lo que pasa en un barrio o pueblo y estudiar cómo una decisión cambia la vida de sus habitantes. |
 
-Dirarte 3.7.0, Terri-mation, apren-do y las cuatro bibliotecas de la edición 3.2.1 se distribuyen en este repositorio. Modern Dev Guidance se descarga desde su [proyecto original](https://github.com/pablomadriaga/modern-dev-guidance/releases).
+Dirarte 3.7.0, Terri-mation, apren-do y las cuatro bibliotecas de la edición 3.2.1 se distribuyen en este repositorio. Para Modern Dev Guidance, descargá el [ZIP de la skill 1.0.1](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/skill-v1.0.1/modern-dev-guidance.zip) del [proyecto original](https://github.com/pablomadriaga/modern-dev-guidance). Las [guías en línea](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md) se actualizan por separado.
 
 [Instalación](agents-skills/README.md#instalación-y-navegación) · [Pruebas y limitaciones](agents-skills/REVISION.md) · [Fuentes y créditos](agents-skills/FUENTES.md)
 

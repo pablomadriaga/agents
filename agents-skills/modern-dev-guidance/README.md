@@ -1,17 +1,23 @@
-# Modern Dev Guidance
+# Modern Dev Guidance · 1.0.1
 
-[Proyecto original](https://github.com/pablomadriaga/modern-dev-guidance) · [Catálogo web](https://pablomadriaga.github.io/modern-dev-guidance/) · [Versiones](https://github.com/pablomadriaga/modern-dev-guidance/releases)
+[Proyecto original](https://github.com/pablomadriaga/modern-dev-guidance) · [English installation guide](../CATALOG.md#install) · [SKILL.md](https://github.com/pablomadriaga/modern-dev-guidance/blob/skill-v1.0.1/skill/modern-dev-guidance/SKILL.md) · [Árbol de los 11 archivos](../arboles/modern-dev-guidance.md)
 
-[Colección completa](../README.md) · [Entrada de la skill](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/dist/skill/modern-dev-guidance/SKILL.md) · [Árbol de los 578 archivos](../arboles/modern-dev-guidance.md) · [Mapa por tecnología](https://github.com/pablomadriaga/modern-dev-guidance/blob/v0.1.0-alpha.21/dist/skill/modern-dev-guidance/references/catalog/README.md)
-
-Esta biblioteca documenta cambios tecnológicos, requisitos de versión, entornos y comprobaciones. Cada proyecto decide cómo aprovechar esa información. Si estás evaluando una arquitectura, podés consultar aquí las condiciones técnicas de una alternativa antes de compararla.
+Consultá requisitos de versión y compatibilidad, o compará alternativas para tu proyecto. La skill trae las instrucciones, nueve documentos de método y la licencia. Lee las [guías en GitHub](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md) y contrasta los datos con las fuentes oficiales. El [catálogo web](https://pablomadriaga.github.io/modern-dev-guidance/) se actualiza por separado.
 
 ## Instalación
 
-Esta carpeta es una referencia. Descargá el [ZIP de la edición documentada](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.21/modern-dev-guidance.zip) o el [ZIP vigente del sitio](https://pablomadriaga.github.io/modern-dev-guidance/modern-dev-guidance.zip). Extraé la carpeta completa que contiene SKILL.md en el directorio de skills de tu agente. Conservá la versión anterior fuera de los directorios activos.
+Esta carpeta contiene la guía de instalación. El paquete se distribuye desde el proyecto original.
 
-La huella SHA-256 del ZIP de la edición 0.1.0-alpha.21 es `3bc506097924745eb1a0d97dd554b45600028bf4b9a0a7f84a340e069d783484`. Si el sitio publica una versión posterior, consultá la huella de esa versión.
+1. Descargá el [ZIP de la skill 1.0.1](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/skill-v1.0.1/modern-dev-guidance.zip) y comprobá su SHA-256 con la [publicación de GitHub](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/skill-v1.0.1).
+2. Extraé la carpeta completa `modern-dev-guidance` en `~/.agents/skills/` para Codex o en `~/.claude/skills/` para Claude Code. Guardá la versión anterior fuera de los directorios activos.
+3. Abrí un chat nuevo. Usá `$modern-dev-guidance` en Codex o `/modern-dev-guidance` en Claude Code.
 
-En Codex podés usar `$modern-dev-guidance` y en Claude Code `/modern-dev-guidance`. Probá preguntar qué versión mínima de Android requiere WorkManager y qué combinaciones se comprobaron. Desde la entrada podés recorrer la biblioteca por enlaces. El buscador local requiere Node.js 22 o posterior.
+**SHA-256 del ZIP 1.0.1** · `6b0517ec47bdb7a935360cd6a840d156747c66ba04fb1f10e415dab43d45db39`
 
-La [edición 0.1.0-alpha.21](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.21) incorpora la biblioteca enlazada al paquete. Las actualizaciones se distribuyen desde el proyecto original, con su [licencia Apache-2.0](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/LICENSE) y sus [atribuciones](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/THIRD_PARTY_NOTICES.md).
+## Probá una consulta
+
+> ¿Qué mínimo de Android exige WorkManager 2.12.0? ¿Qué combinaciones de versiones se probaron al combinar los manifiestos? Citá la guía y el registro de pruebas.
+
+En el [ejemplo guiado](https://pablomadriaga.github.io/agents/es/modern-dev-guidance.html), comprobá si el agente distingue el requisito oficial de lo que se probó en Windows. Si solo obtiene un enlace o un error, debe intentar otra vía para leer el documento. Si sigue sin acceso, debe identificar qué quedó sin verificar.
+
+[Licencia Apache-2.0](https://github.com/pablomadriaga/modern-dev-guidance/blob/skill-v1.0.1/LICENSE) · [Atribuciones](https://github.com/pablomadriaga/modern-dev-guidance/blob/skill-v1.0.1/THIRD_PARTY_NOTICES.md) · [Informar un problema](https://github.com/pablomadriaga/modern-dev-guidance/issues)
