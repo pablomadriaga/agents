@@ -1,4 +1,4 @@
-# Recorridos desde Una apuesta que solo este sujeto puede sostener
+# Recorridos desde Una apuesta que nace de la relación entre movimientos
 
 [Volver a la decisión](../biblioteca/arte/direccion/concepto/intencion/apuesta.md)
 

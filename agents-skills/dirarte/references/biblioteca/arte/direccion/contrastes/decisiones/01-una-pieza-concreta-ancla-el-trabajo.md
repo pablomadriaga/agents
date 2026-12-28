@@ -2,7 +2,7 @@
 
 El material identifica una pantalla, objeto, lugar, artefacto, gráfico o tarea específica que se puede señalar. Un caso puede ser ficticio.
 
-Elegí un objeto específico. Intercambialo por otro sector y localizá qué parte de la composición pierde sentido. [Profundizar la operación](../../concepto/intencion/apuesta.md).
+Elegí un instante específico. Probá qué cambia al interrumpir la relación entre los movimientos y qué se conserva al cambiar la figura que los vuelve visibles. [Profundizar la operación](../../concepto/intencion/apuesta.md).
 
 En el corpus seleccionado, las marcas para relatos (22), pestañas (46) y capturas (27) fueron 22, 46, 27. El guion indica dimensión sin valoración. Una marca describe el material examinado y deja abierta la eficacia ante usuarios.
 

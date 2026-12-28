@@ -17,11 +17,21 @@
 
 **[Medios y control](../../../../../motion/escenas/momentos-del-recorrido.md) · A–E.** Acordá qué herramienta produce el movimiento autónomo y dónde el gesto tomará el control. Distinguí video, simulación y respuesta operable. Anotá cómo conservar el avance, la pausa y una alternativa accesible con los medios disponibles.
 
-**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#dos-movimientos-antes-del-primer-clic).** Recomendá una herramienta especializada del catálogo por cada necesidad real de creación, montaje o prueba. Verificá el acceso y una muestra de capacidad para producir, combinar y aislar los dos movimientos en el medio elegido. Entregá el registro con salida reproducible y alternativa viable. Una herramienta mencionada queda pendiente hasta comprobar su uso cuando sea imprescindible.
+**[Narrativa de movimiento](../../../../../motion/escenas/narrativa-de-movimiento.md#composición-de-movimientos) · A–E.** Comprobá si se puede variar el vínculo sin volver a producir todas las figuras. Usá una muestra abstracta para comparar medios cuando haya dudas.
 
-**[Calidad visual en A–E](../../../../../produccion/modos-y-calidad.md).** Incluí el material del protagonista entre las necesidades de A–E, incluso si se trabaja en local. Elegí una vía que produzca el detalle protegido y fijá qué recortar primero si falta tiempo.
+**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#al-menos-dos-movimientos-por-escena-antes-del-primer-clic).** Recomendá una herramienta especializada del catálogo por cada necesidad real de creación, montaje o prueba. Verificá el acceso y una muestra de capacidad para producir, combinar y aislar al menos dos movimientos distintos por escena en el medio elegido. Entregá el registro con salida reproducible y alternativa viable. Una herramienta mencionada queda pendiente hasta comprobar su uso cuando sea imprescindible.
+
+**[Calidad visual en A–E](../../../../../produccion/modos-y-calidad.md).** Incluí los soportes de la composición entre las necesidades de A–E, incluso si se trabaja en local. Elegí una vía que produzca el detalle protegido y fijá qué recortar primero si falta tiempo.
 
 **[Diversidad creativa](../../diversidad.md).** Comprobá la propiedad decisiva de la materia con una muestra. Si una limitación del medio dicta el resultado, probá otra técnica antes de decidir.
+
+**[Pertinencia, precisión y oportunidad](../../../../../motion/escenas/pertinencia.md#coreografiar-la-experiencia-con-pertinencia).** Comprobá que se puedan aislar el pulso autónomo, el gesto y una respuesta adelantada o tardía. Asegurá una forma de ensayar la invitación y de ir directo al dato sin esperar el efecto.
+
+Para cada acción definí dónde continúa la tarea y cómo volver sin perder el punto de partida. [Continuidad sin ventanas emergentes](../../../../../motion/escenas/ejemplos/escena/continuidad.md).
+
+[Comprobación por escena](../../../../../motion/escenas/ejemplos/escena/por-escena.md). Revisá [los límites de cada escena](../../../../../motion/escenas/escenas-posibles.md) y registrá su relación de movimientos y su evidencia por separado. Si alguna queda sin demostrar, indicá cuál y por qué.
+
+**Revisión adversarial.** Pedí una muestra del fenómeno más difícil y una forma de distinguirlo de su imitación. Si el medio solo acredita el accesorio o una captura, contrastá otra herramienta o declaralo pendiente. [Evidencia y decisión del paso](../../../../../motion/escenas/ejemplos/escena/contraste.md). [Prueba de escena](../../../../../motion/escenas/ejemplos/escena/escenografia.md). Registrá R02, cada decisión y cada escena. Verificá la etapa 02 antes del cierre. Si falla una prueba o falta evidencia, frená acá.
 
 **Cierre.** Entregá el registro de herramientas acordadas con la base elegida y una fila por trabajo. Indicá en qué etapa entra cada herramienta, quién puede operarla, qué insumo recibe, qué archivo o vista tiene que devolver y cómo se comprobará. Diferenciá el acceso comprobado, el acceso declarado por la persona y el acceso pendiente. Mostrá enlaces a las comprobaciones efectivamente hechas en esta etapa. Usá el estado de acceso y el presupuesto para proponer una alternativa si hace falta. [Registro de herramientas y resultados](../../../../../produccion/direccion/herramientas/registro-de-herramientas-y-resultados.md)
 

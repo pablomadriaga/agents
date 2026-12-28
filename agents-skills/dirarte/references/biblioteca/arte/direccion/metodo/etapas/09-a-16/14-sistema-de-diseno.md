@@ -17,11 +17,19 @@
 
 **[Lenguaje compartido](../../../../../motion/escenas/momentos-del-recorrido.md) · A–E.** Vinculá cada patrón a una intención de uso. Definí qué anuncia, qué lo activa, qué se puede interrumpir y qué estado deja. Diferenciá el acento de contacto del de confirmación y especificá cuándo cada uno debe omitirse.
 
-**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#dos-movimientos-antes-del-primer-clic).** Documentá los dos movimientos como una regla reproducible con inicio, amplitud, duración, curva, relevo, interrupción, reposo y alternativa reducida. Mostrá su aplicación a dos vistas o estados distintos, con el mismo carácter y una variación adecuada a cada uso.
+**[Narrativa de movimiento](../../../../../motion/escenas/narrativa-de-movimiento.md#composición-de-movimientos) · A–E.** Documentá cómo cambia un ritmo ante el otro y qué debe persistir al trasladar la relación a materiales diferentes.
+
+**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#al-menos-dos-movimientos-por-escena-antes-del-primer-clic).** Documentá cómo se relacionan al menos dos movimientos distintos en cada escena. Expresalo como una regla reproducible con inicio, amplitud, duración, curva, relevo, interrupción, reposo y alternativa reducida. Mostrá su aplicación a dos vistas o estados distintos, con el mismo carácter y una variación adecuada a cada uso.
 
 **[Calidad visual en A–E](../../../../../produccion/modos-y-calidad.md).** Trasladá el criterio de material, luz o encuadre a una segunda pieza. Comprobá su carácter propio y registrá qué conserva el sistema y qué necesita dirección particular en cada caso.
 
 **[Diversidad creativa](../../diversidad.md).** Separá los rasgos de marca que deben repetirse de los que pueden variar entre productos. Verificalos en dos contextos.
+
+**[Pertinencia, precisión y oportunidad](../../../../../motion/escenas/pertinencia.md#coreografiar-la-experiencia-con-pertinencia).** Verificá una segunda intención de uso sin cambiar la coreografía y anotá qué acento compite con la tarea. Documentá cuándo el mismo componente invita a explorar y cuándo debe ceder la atención.
+
+[Comprobación por escena](../../../../../motion/escenas/ejemplos/escena/por-escena.md). Revisá [los límites de cada escena](../../../../../motion/escenas/escenas-posibles.md) y registrá su relación de movimientos y su evidencia por separado. Si alguna queda sin demostrar, indicá cuál y por qué.
+
+**Revisión adversarial.** Montá el mismo componente en dos contenedores de distinto ancho en la misma ventana. Si responde solo a la pantalla, revisá su distribución interna. [Evidencia y decisión del paso](../../../../../motion/escenas/ejemplos/escena/contraste.md). [Prueba de encuadre](../../../../../motion/escenas/ejemplos/escena/adaptacion.md). Registrá R14, cada decisión y cada escena. Verificá la etapa 14 antes del cierre. Si falla una prueba o falta evidencia, frená acá.
 
 **Cierre.** Cerrá con las reglas, valores o piezas reutilizables y una aplicación en contexto. [Biblioteca visual](../../../../../lecturas/direccion-de-arte.md)
 

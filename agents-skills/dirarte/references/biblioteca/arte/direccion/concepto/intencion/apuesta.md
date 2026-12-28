@@ -1,10 +1,10 @@
-# Una apuesta que solo este sujeto puede sostener
+# Una apuesta que nace de la relación entre movimientos
 
-Escribí qué querés que la persona anticipe, qué debe poder hacer y qué rasgo concreto del sujeto permite unirlos. Separá intención, sensación buscada, recurso formal y evidencia que permitiría comprobar el efecto. «Cinematográfico» todavía deja abiertas cámara, distancia, luz, tiempo y relación con la tarea.
+Escribí qué querés que la persona anticipe y qué debe poder hacer. [Narrá la relación entre movimientos](../../../../motion/escenas/narrativa-de-movimiento.md) antes de asignarle una figura. Separá intención, sensación, recurso y evidencia. «Cinematográfico» deja abiertos el ritmo, la distancia y el punto de vista.
 
-Extraé del sujeto una geometría, una transformación, una tensión y una escala característica. Generá cinco caminos que cambien la operación del visitante. Podría inspeccionar una materia de cerca, recorrer un lugar, ensamblar partes, comparar dos épocas o seguir un acontecimiento. Adaptá cada uno al material real y a la etapa. Si solo cambia la paleta, rehacé las alternativas.
+Generá cinco caminos que cambien la relación y la operación del visitante. Probá presión y liberación, un eco que interrumpe la marcha o un equilibrio que permite pasar. Recién después elegí cuerpos, objetos, luz o una composición abstracta. Respetá las referencias exigidas. Si solo cambia la paleta, reabrí las alternativas.
 
-Hacé la prueba de sustitución. Retirá logotipo y nombre, intercambiá el activo con otro sector y señalá qué relación espacial o narrativa pierde sentido. Una portada puede estar perfectamente ordenada y seguir siendo intercambiable. Conservá al menos una decisión arriesgada visible también en móvil. Descartá la que oculte la acción crucial.
+Hacé una prueba doble. Rompé la relación en el mismo montaje y observá si la lectura cambia. Reconstruí la relación con otros soportes en el ensayo. Puede sobrevivir incluso sin figuras. Verificá por separado que la pieza final conserve lo que exige el encargo. Conservá una decisión arriesgada perceptible en móvil y protegé la acción crucial.
 
 [Compará las diez parejas y descartá repeticiones](../../metodo/diversidad.md). Si tenés libertad, variá las disciplinas de origen en cada encargo. Las operaciones de esta ficha son ilustrativas.
 

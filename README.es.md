@@ -14,12 +14,12 @@ El [catálogo de las ocho skills](agents-skills/README.md) reúne los árboles c
 | [observatory-evolution](agents-skills/observatory-evolution/SKILL.md) | Comparar instrumentos del observatorio, detectar regresiones y evaluar reemplazos. |
 | [geo-cono](agents-skills/geo-cono/SKILL.md) | Investigar fuentes territoriales, geometrías y grafos geoespaciales. |
 | [evaluar-arquitectura](agents-skills/evaluar-arquitectura/SKILL.md) | Reconstruir una arquitectura de software y comparar alternativas. |
-| [dirarte](agents-skills/dirarte/SKILL.md) | Dirigir la identidad visual y el movimiento de una web o app, desde la llegada hasta el regreso. |
+| [dirarte](agents-skills/dirarte/SKILL.md) | Dirigir la identidad visual y el movimiento de cada escena, desde la llegada hasta el regreso. |
 | [modern-dev-guidance](agents-skills/modern-dev-guidance/README.md) | Consultar novedades tecnológicas, compatibilidad por versión y evidencia para código existente o nuevo. |
 | [apren-do](agents-skills/apren-do/SKILL.md) | Aprender mientras construís un proyecto y desarrollar tu propio criterio para comprobar el trabajo del agente. |
 | [terri-mation](agents-skills/terri-mation/SKILL.md) | Encontrar las palabras para explicar lo que pasa en un barrio o pueblo y estudiar cómo una decisión cambia la vida de sus habitantes. |
 
-Dirarte 3.7.0, Terri-mation, apren-do y las cuatro bibliotecas de la edición 3.2.1 se distribuyen en este repositorio. Para Modern Dev Guidance, descargá el [ZIP de la skill 1.0.1](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/skill-v1.0.1/modern-dev-guidance.zip) del [proyecto original](https://github.com/pablomadriaga/modern-dev-guidance). Las [guías en línea](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md) se actualizan por separado.
+Dirarte 3.9.4, Terri-mation, apren-do y las cuatro bibliotecas de la edición 3.2.1 se distribuyen en este repositorio. Para Modern Dev Guidance, descargá el [ZIP de la skill 1.0.1](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/skill-v1.0.1/modern-dev-guidance.zip) del [proyecto original](https://github.com/pablomadriaga/modern-dev-guidance). Las [guías en línea](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md) se actualizan por separado.
 
 [Instalación](agents-skills/README.md#instalación-y-navegación) · [Pruebas y limitaciones](agents-skills/REVISION.md) · [Fuentes y créditos](agents-skills/FUENTES.md)
 

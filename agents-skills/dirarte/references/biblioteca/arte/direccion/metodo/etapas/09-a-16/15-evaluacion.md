@@ -17,11 +17,19 @@
 
 **[Atribución del cambio](../../../../../motion/escenas/momentos-del-recorrido.md) · A–E.** Separá lo que se nota al esperar de lo que se consigue al explorar. En el mismo tramo registrá si se entiende qué dirigir, si se puede retroceder y si se identifica el resultado. Evaluá por separado el impacto del golpe y la claridad posterior.
 
-**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#dos-movimientos-antes-del-primer-clic).** Repetí el mismo guion con la base, la variante más expresiva y el apagado. Aislá los dos movimientos antes del primer clic. Separá intensidad, carácter, comprensión y desempeño. Con participantes, equilibrá el orden y registrá observaciones. Sin participantes, identificá el juicio de diseño y las hipótesis pendientes.
+**[Narrativa de movimiento](../../../../../motion/escenas/narrativa-de-movimiento.md#prueba-decisiva-de-la-relación) · A–E.** Conservá todo salvo la relación estudiada. Pedí describir qué cambió sin sugerir nombres de efectos. Registrá aparte lo observado y tu interpretación.
+
+**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#al-menos-dos-movimientos-por-escena-antes-del-primer-clic).** Repetí el mismo guion con la base, la variante más expresiva y el apagado. Aislá en cada escena al menos dos movimientos distintos antes del primer clic. Separá intensidad, carácter, comprensión y desempeño. Con participantes, equilibrá el orden y registrá observaciones. Sin participantes, identificá el juicio de diseño y las hipótesis pendientes.
 
 **[Calidad visual en A–E](../../../../../produccion/modos-y-calidad.md).** Separá el juicio sobre el recurso aislado del juicio sobre la composición en movimiento. Mantené fija la tarea para compararlos y distinguí tu inspección de una respuesta observada en personas.
 
 **[Diversidad creativa](../../diversidad.md).** Separá distancia entre propuestas, calidad de uso y preferencia observada. Evitá presentar el umbral de contraste como voto del público.
+
+**[Pertinencia, precisión y oportunidad](../../../../../motion/escenas/pertinencia.md#coreografiar-la-experiencia-con-pertinencia).** Contrastá la oportunidad de la sorpresa y la continuidad del regreso. Conservá la variante más intensa si ayuda. Contrastá agrado, interés y comprensión por separado. Si importa entender, pedí resolver una variación del caso.
+
+[Comprobación por escena](../../../../../motion/escenas/ejemplos/escena/por-escena.md). Revisá [los límites de cada escena](../../../../../motion/escenas/escenas-posibles.md) y registrá su relación de movimientos y su evidencia por separado. Si alguna queda sin demostrar, indicá cuál y por qué.
+
+**Revisión adversarial.** Buscá un caso malo que apruebe el indicador y uno bueno que rechace. Si la prueba no los distingue, corregí el indicador antes de interpretar un promedio. [Evidencia y decisión del paso](../../../../../motion/escenas/ejemplos/escena/contraste.md). Registrá R15, cada decisión y cada escena. Verificá la etapa 15 antes del cierre. Si falla una prueba o falta evidencia, frená acá.
 
 **Cierre.** Cerrá con la evidencia, el cambio que justifica y su comprobación dentro del alcance. Si no hubo personas, registrá la inspección o el protocolo como tal. [Percepción](../../../../../../vigente/references/metodo/percepcion-y-publico.md) · [Acabado](../../../../../../vigente/references/metodo/acabado.md)
 

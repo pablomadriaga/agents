@@ -14,7 +14,7 @@ Usá esta ficha al cerrar la etapa 03. La vista tiene que dejar ver qué reconoc
 
 ## Decisiones relacionadas
 
-- [Una apuesta que solo este sujeto puede sostener](apuesta.md)
+- [Una apuesta que nace de la relación entre movimientos](apuesta.md)
 - [Hacer que material, forma y tipografía pertenezcan al objeto](../materia.md)
 
 ---

@@ -374,16 +374,38 @@
       - [ui-ux.md](../dirarte/references/biblioteca/lecturas/ui-ux.md)
     - **motion/**
       - **escenas/**
+        - **ejemplos/**
+          - **escena/**
+            - [adaptacion.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/escena/adaptacion.md)
+            - [bandada.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/escena/bandada.md)
+            - [continuidad.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/escena/continuidad.md)
+            - [contraste.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/escena/contraste.md)
+            - [destino.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/escena/destino.md)
+            - [encuadre.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/escena/encuadre.md)
+            - [escenografia.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/escena/escenografia.md)
+            - [materia.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/escena/materia.md)
+            - [ola.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/escena/ola.md)
+            - [por-escena.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/escena/por-escena.md)
+          - **interaccion/**
+            - [descubrimiento.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/interaccion/descubrimiento.md)
+            - [lectura.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/interaccion/lectura.md)
+            - [relevo.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/interaccion/relevo.md)
+          - [INDICE.md](../dirarte/references/biblioteca/motion/escenas/ejemplos/INDICE.md)
         - **scroll/**
           - [fundamentos.md](../dirarte/references/biblioteca/motion/escenas/scroll/fundamentos.md)
           - [matriz-de-hitos.md](../dirarte/references/biblioteca/motion/escenas/scroll/matriz-de-hitos.md)
         - [datos-fundamentos.md](../dirarte/references/biblioteca/motion/escenas/datos-fundamentos.md)
+        - [disciplinas-del-movimiento.md](../dirarte/references/biblioteca/motion/escenas/disciplinas-del-movimiento.md)
         - [encuadre-fundamentos.md](../dirarte/references/biblioteca/motion/escenas/encuadre-fundamentos.md)
+        - [escenas-posibles.md](../dirarte/references/biblioteca/motion/escenas/escenas-posibles.md)
         - [estados-fundamentos.md](../dirarte/references/biblioteca/motion/escenas/estados-fundamentos.md)
-        - [narracion-fundamentos.md](../dirarte/references/biblioteca/motion/escenas/narracion-fundamentos.md)
-        - [objetos-fundamentos.md](../dirarte/references/biblioteca/motion/escenas/objetos-fundamentos.md)
         - [momentos-del-recorrido.md](../dirarte/references/biblioteca/motion/escenas/momentos-del-recorrido.md)
         - [movimiento-protagonista.md](../dirarte/references/biblioteca/motion/escenas/movimiento-protagonista.md)
+        - [narracion-fundamentos.md](../dirarte/references/biblioteca/motion/escenas/narracion-fundamentos.md)
+        - [narrativa-de-movimiento.md](../dirarte/references/biblioteca/motion/escenas/narrativa-de-movimiento.md)
+        - [objetos-fundamentos.md](../dirarte/references/biblioteca/motion/escenas/objetos-fundamentos.md)
+        - [pertinencia.md](../dirarte/references/biblioteca/motion/escenas/pertinencia.md)
+        - [relaciones-entre-movimientos.md](../dirarte/references/biblioteca/motion/escenas/relaciones-entre-movimientos.md)
     - **produccion/**
       - **direccion/**
         - **acabado/**
@@ -482,5 +504,6 @@
   - [pasajes.py](../dirarte/scripts/pasajes.py)
   - [preferencia.py](../dirarte/scripts/preferencia.py)
   - [recuperar.py](../dirarte/scripts/recuperar.py)
+  - [verificar_avance.py](../dirarte/scripts/verificar_avance.py)
 - [SKILL.md](../dirarte/SKILL.md)
 - [manifiesto.json](../dirarte/manifiesto.json)

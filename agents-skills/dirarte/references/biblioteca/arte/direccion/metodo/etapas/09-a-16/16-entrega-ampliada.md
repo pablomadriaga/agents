@@ -17,11 +17,23 @@
 
 **[Traspaso](../../../../../motion/escenas/momentos-del-recorrido.md) · A–E.** Entregá una ruta de entrada, gesto, consecuencia y regreso con sus desvíos relevantes. Indicá dónde retomar tras una interrupción. Señalá qué se puede operar en destino, qué se representa y dónde están los originales editables.
 
-**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#dos-movimientos-antes-del-primer-clic).** En destino verificá al menos dos movimientos distintos antes del primer clic. Mostrá el aporte de cada uno por separado y repetí las dos reglas de intensidad con la versión final. Entregá el recorrido reproducible, la base, la variante más expresiva, el apagado y la alternativa de movimiento reducido. Indicá dónde se aprecia el cambio y qué justificó los ajustes. Verificá apertura, pausa y retorno antes de cerrar sin otra pregunta.
+**[Narrativa de movimiento](../../../../../motion/escenas/narrativa-de-movimiento.md#prueba-decisiva-de-la-relación) · A–E.** Entregá los contrastes de relación y soporte del tramo decisivo con el resultado. Reproducí de nuevo los que hayan cambiado. Anotá la consecuencia, el momento y la evidencia.
+
+**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#al-menos-dos-movimientos-por-escena-antes-del-primer-clic).** En destino verificá en cada escena al menos dos movimientos distintos antes del primer clic. Mostrá el aporte de cada uno por separado y repetí las dos reglas de intensidad con la versión final. Entregá el recorrido reproducible, la base, la variante más expresiva, el apagado y la alternativa de movimiento reducido. Indicá dónde se aprecia el cambio y qué justificó los ajustes. Verificá apertura, pausa y retorno antes de cerrar sin otra pregunta.
 
 **[Calidad visual en A–E](../../../../../produccion/modos-y-calidad.md).** Repetí la comparación aislada y en destino sobre el entregable final. Identificá los originales y las transformaciones aprobadas. Comprobá que no quedan sustituciones provisionales en los recursos comprometidos.
 
 **[Diversidad creativa](../../diversidad.md).** Si hubo una decisión creativa nueva, repetí el cotejo de ocho ejes sobre la entrega ampliada. Respetá los invariantes y el acuerdo de memoria local.
+
+**[Pertinencia, precisión y oportunidad](../../../../../motion/escenas/pertinencia.md#coreografiar-la-experiencia-con-pertinencia).** Cotejá las nueve preguntas con el tramo final, sus pausas y el regreso. Separá observación, medición y preferencia. Confirmá qué experiencia se buscó en cada escena y qué evidencia la sostiene. Dejá como hipótesis cualquier efecto humano sin probar.
+
+En la entrega ampliada, repetí el cotejo entre el cuadro y la secuencia después de cambiar de medio, resolución o encuadre. [Cómo comprobar las dos decisiones](../../../../../motion/escenas/ejemplos/escena/materia.md).
+
+Repetí en el destino real los cambios de proporción, visibilidad parcial, ocultación y regreso con el estado guardado. [Encuadre y visibilidad](../../../../../motion/escenas/ejemplos/escena/encuadre.md).
+
+[Comprobación por escena](../../../../../motion/escenas/ejemplos/escena/por-escena.md). Revisá [los límites de cada escena](../../../../../motion/escenas/escenas-posibles.md) y registrá su relación de movimientos y su evidencia por separado. Si alguna queda sin demostrar, indicá cuál y por qué.
+
+**Revisión adversarial.** Repetí los fallos de las etapas anteriores en la entrega final. Cotejá evidencia, versión y vista real. Si un defecto decisivo reaparece, reabrí el paso de origen y sus dependencias. [Evidencia y decisión del paso](../../../../../motion/escenas/ejemplos/escena/contraste.md). Registrá R16, cada decisión y cada escena. Verificá la etapa 16 antes del cierre. Si falla una prueba o falta evidencia, frená acá.
 
 **Cierre.** Entregá lo acordado con accesos y una descripción breve de qué quedó verificado. Cerrá el recorrido al final de esta etapa. [Navegación para la entrega](../../../../../../vigente/references/metodo/navegacion.md)
 

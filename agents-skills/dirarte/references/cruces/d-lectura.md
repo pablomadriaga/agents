@@ -2,7 +2,7 @@
 
 [Volver a la decisión](../biblioteca/arte/direccion/concepto/intencion/lectura.md)
 
-- [Una apuesta que solo este sujeto puede sostener](../biblioteca/arte/direccion/concepto/intencion/apuesta.md)
+- [Una apuesta que nace de la relación entre movimientos](../biblioteca/arte/direccion/concepto/intencion/apuesta.md)
 - [Evaluar preferencia sin importar un umbral ajeno](../biblioteca/produccion/direccion/validacion/preferencia.md)
 - [Una representación familiar ayuda a entender](../biblioteca/arte/direccion/contrastes/decisiones/09-una-representacion-familiar-ayuda-a-entender.md)
 - [Color como identidad, orientación o contradicción](../biblioteca/arte/escena/cine/dramaturgia.md)

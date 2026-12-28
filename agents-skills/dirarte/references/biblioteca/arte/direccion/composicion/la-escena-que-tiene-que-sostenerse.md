@@ -5,7 +5,7 @@
 
 | Decisión | Evidencia que debería verse |
 | --- | --- |
-| Protagonista | Al reducir la captura se reconoce qué domina y de qué trata. |
+| Movimiento de conjunto | En una reproducción pequeña se distingue qué relación cambia y cómo se lee el resultado. |
 | Tensión visual | Se ve una diferencia deliberada de escala, densidad, forma, ritmo o material entre lo principal y lo que lo rodea. |
 | Acción | Una persona encuentra qué puede hacer y a qué objeto o dato se aplica. |
 | Identidad | Un detalle hecho para este producto reaparece con intención. Puede ser la relación entre el texto y una imagen, una regla cromática o un gesto propio. |

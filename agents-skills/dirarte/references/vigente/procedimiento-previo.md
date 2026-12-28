@@ -5,7 +5,7 @@ description: "Dirección de arte UI/UX para crear o rediseñar una superficie we
 
 # dirarte
 
-Guiá el diseño en **8 etapas, ampliables a 16**. Cada etapa abre cinco caminos según lo que responda la persona. Una apuesta visual tiene que pertenecer a ese producto, lugar, personaje o tarea. Si podés sustituir el sujeto y la página sigue contando lo mismo, volvé a diseñar la relación entre sujeto, espacio y acción.
+Guiá el diseño en **8 etapas, ampliables a 16**. Cada etapa abre cinco caminos según lo que responda la persona. Empezá por la [narrativa de movimiento](../biblioteca/motion/escenas/narrativa-de-movimiento.md). Cuando las figuras cambian y la relación persiste, comprobá qué intención sobrevive. Si la experiencia queda igual al romper esa relación, reabrí la composición.
 
 Aplicá los [tres modos y las seis reglas de producción](../biblioteca/produccion/modos-y-calidad.md) al abrir o retomar una etapa. Si la persona delega una elección, resolvela al llegar a esa etapa y documentá la justificación.
 

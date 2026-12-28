@@ -3,7 +3,7 @@
 [Etapas 01 a 08](../../../../../../vigente/references/metodo/etapas/01-a-08.md)
 
 
-**Pregunta.** ¿Qué material querés que protagonice la transformación?
+**Pregunta.** ¿Qué material querés usar para que se perciba la transformación?
 
 | Opción | Trabajo de la rama | Movimiento que dirige la escena |
 | --- | --- | --- |
@@ -17,11 +17,21 @@
 
 **[Contacto y peso](../../../../../motion/escenas/momentos-del-recorrido.md) · A–E.** Prepará el material en reposo, al acercarse y después de soltar. Elegí qué transmite el peso del sujeto, desde una deformación breve hasta un corte seco. Conservá una imagen estable del resultado para la pausa y el modo reducido.
 
-**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#dos-movimientos-antes-del-primer-clic).** Mostrá en la composición qué aporta el material a los dos movimientos, al reposo y al instante de mayor riesgo. Compará el tramo más expresivo con la base y el apagado. Corregí bordes, saltos, pérdida de detalle o texto tapado antes de cerrar.
+**[Narrativa de movimiento](../../../../../motion/escenas/narrativa-de-movimiento.md#prueba-decisiva-de-la-relación) · A–E.** Conservá la relación y cambiá el soporte en un ensayo. Registrá qué sobrevive y qué propiedad necesita la materia elegida. Devolvé a la entrega los rasgos obligatorios.
+
+**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#al-menos-dos-movimientos-por-escena-antes-del-primer-clic).** Mostrá en la composición qué aporta el material a la relación entre al menos dos movimientos distintos por escena, al reposo y al instante de mayor riesgo. Compará el tramo más expresivo con la base y el apagado. Corregí bordes, saltos, pérdida de detalle o texto tapado antes de cerrar.
 
 **[Calidad visual en A–E](../../../../../produccion/modos-y-calidad.md).** Iniciá la pieza decisiva en cuanto se habilite su producción. Abrila aislada, revisá el detalle ampliado y luego confrontala con la referencia en escena. Si el medio cambió, probá qué conserva. Corregí una pérdida antes de cerrar.
 
-**[Diversidad creativa](../../diversidad.md).** Intercambiá el activo entre las pruebas breves de las dos finalistas. Si nada pierde sentido, cambiá su respuesta al gesto. Conservá el ensayo y el motivo de la elección.
+**[Diversidad creativa](../../diversidad.md).** Compará las dos finalistas usando el mismo material. Si al cambiar la relación y la respuesta al gesto se percibe lo mismo, reabrí la composición. Conservá el ensayo y el motivo de la elección.
+
+**[Pertinencia, precisión y oportunidad](../../../../../motion/escenas/pertinencia.md#coreografiar-la-experiencia-con-pertinencia).** Contrastá lo que se percibe al explorar y al buscar un dato. Conservá el acento fuera de la zona que deba permanecer legible. Probá si el detalle del material permite entender el cambio aun sin el efecto que más atrae.
+
+Inspeccioná la pieza quieta y en movimiento. Conservá el carácter de la materia al abrir, cruzar, apoyar o separar. Si el acabado cae en una viñeta de época sin encargo, volvé a la forma antes de sumar detalle. [Cómo comprobar las dos decisiones](../../../../../motion/escenas/ejemplos/escena/materia.md).
+
+[Comprobación por escena](../../../../../motion/escenas/ejemplos/escena/por-escena.md). Revisá [los límites de cada escena](../../../../../motion/escenas/escenas-posibles.md) y registrá su relación de movimientos y su evidencia por separado. Si alguna queda sin demostrar, indicá cuál y por qué.
+
+**Revisión adversarial.** Congelá el recurso que disimula la falta de volumen o de movimiento. Si el fenómeno prometido desaparece, rehacé la pieza decisiva. Identificá cualquier simulación. [Evidencia y decisión del paso](../../../../../motion/escenas/ejemplos/escena/contraste.md). [Prueba de escena](../../../../../motion/escenas/ejemplos/escena/escenografia.md). Registrá R05, cada decisión y cada escena. Verificá la etapa 05 antes del cierre. Si falla una prueba o falta evidencia, frená acá.
 
 **Cierre.** Probá la toma o el encuadre decisivo. En una escena, dirigí la escenografía, los materiales, el contraste y la dirección de la luz según lo que deba reconocerse. Si aparecen personas o personajes, definí qué aporta el vestuario o el maquillaje. Contrastá ángulo, recorte o luz cuando la elección sea difícil. Mostrá el **fotograma o activo en reposo, con titular y acción reales**, en escritorio y celular cuando correspondan.
 

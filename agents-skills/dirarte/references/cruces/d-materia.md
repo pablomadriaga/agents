@@ -2,7 +2,7 @@
 
 [Volver a la decisión](../biblioteca/arte/direccion/concepto/materia.md)
 
-- [Una apuesta que solo este sujeto puede sostener](../biblioteca/arte/direccion/concepto/intencion/apuesta.md)
+- [Una apuesta que nace de la relación entre movimientos](../biblioteca/arte/direccion/concepto/intencion/apuesta.md)
 - [Elegir punto de vista y distancia para que algo importe](../biblioteca/arte/escena/cine/espacio/encuadre.md)
 - [Cuando la luz revela espacio, codifica estado o mide distancia](../biblioteca/arte/escena/cine/iluminacion.md)
 - [El contraste significa algo](../biblioteca/arte/direccion/contrastes/decisiones/03-el-contraste-significa-algo.md)

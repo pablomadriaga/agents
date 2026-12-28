@@ -17,13 +17,25 @@
 
 **[Orientación](../../../../../motion/escenas/momentos-del-recorrido.md) · A–E.** Encuadrá el paso de conjunto a detalle y la vuelta. Reservá espacio para el dato o la acción que aparece. En móvil ubicá la mano fuera del detalle revelado y conservá una referencia legible al cambiar el encuadre.
 
-**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#dos-movimientos-antes-del-primer-clic).** Mostrá el recorrido a escala real en los tamaños pertinentes. Señalá el ancla en entrada, cruce y llegada. Comprobá que los dos movimientos se distinguen también en el encuadre más estrecho. Comprobá que el sujeto y la acción siguen visibles durante todo el movimiento y que la variante más intensa sobrevive al cambio de formato.
+**[Narrativa de movimiento](../../../../../motion/escenas/narrativa-de-movimiento.md#composición-de-movimientos) · A–E.** Probá dos papeles para el entorno, por ejemplo iniciar el cambio o resistirlo. Si queda quieto, mostrá qué orientación o tensión preserva. Verificá cuándo y dónde se percibe el encuentro.
+
+**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#al-menos-dos-movimientos-por-escena-antes-del-primer-clic).** Mostrá el recorrido a escala real en los tamaños pertinentes. Señalá el ancla en entrada, cruce y llegada. Comprobá que en cada escena se distinguen al menos dos movimientos distintos también en el encuadre más estrecho. Comprobá que el foco se puede seguir, que la acción permanece accesible y que la variante más intensa sobrevive al cambio de formato.
 
 **[Calidad visual en A–E](../../../../../produccion/modos-y-calidad.md).** Probá la escala y el espacio del recurso con su recorte real o marcá los supuestos del boceto. Reservá el detalle protegido en los dos extremos del encuadre.
 
 **[Diversidad creativa](../../diversidad.md).** Probá los dos encuadres sin sonido con la misma tarea y un gesto reversible. Si la mirada sigue el mismo recorrido, redistribuí masas o mové la cámara.
 
-**Cierre.** Mostrá la composición en los tamaños de pantalla relevantes. En una web general compará móvil, tablet, escritorio y monitor ancho. Señalá **la primera mirada, el ancla que orienta y dónde se encuentra la acción**. Medí la presencia del protagonista y dale al recorte y a los márgenes una función en ese recorrido. Si queda una duda decisiva, compará alternativas con el mismo contenido y cambiá solo la relación que querés juzgar. Probá que sustituir el sujeto cambia el sentido de la escena. Marcá el plano que se mueve, lo que revela y qué permanece quieto. [Composición](../../../../../../vigente/references/metodo/composicion.md) · [Criterios de lectura visual](../../../../../motion/escenas/encuadre-fundamentos.md#criterios-de-lectura-visual) · [Medir y probar pantallas](../../../../../produccion/verificacion/navegador-fundamentos.md#medí-y-probá-tamaños-de-pantalla)
+**[Pertinencia, precisión y oportunidad](../../../../../motion/escenas/pertinencia.md#coreografiar-la-experiencia-con-pertinencia).** Prepará el destino y el vacío que lo anuncia también en el recorte angosto. Protegé el espacio de lectura. Seguí el acento hasta su destino. Si señala otra acción, corregí la trayectoria.
+
+Dibujá el espacio barrido por la acción completa en los encuadres ancho, bajo y angosto. Reservá sitio para la llegada y la reacción, también al mover los controles. [Encuadre y visibilidad](../../../../../motion/escenas/ejemplos/escena/encuadre.md).
+
+Reservá espacio para detalles, ayudas, estados y confirmaciones dentro del recorrido. [Continuidad sin ventanas emergentes](../../../../../motion/escenas/ejemplos/escena/continuidad.md).
+
+[Comprobación por escena](../../../../../motion/escenas/ejemplos/escena/por-escena.md). Revisá [los límites de cada escena](../../../../../motion/escenas/escenas-posibles.md) y registrá su relación de movimientos y su evidencia por separado. Si alguna queda sin demostrar, indicá cuál y por qué.
+
+**Revisión adversarial.** Separá el ancho de lectura del espacio de la escena. Probá con textos largos, una ventana baja y los anchos intermedios. Si hay bandas accidentales o el contacto queda oculto, recomponé. [Evidencia y decisión del paso](../../../../../motion/escenas/ejemplos/escena/contraste.md). [Prueba de encuadre](../../../../../motion/escenas/ejemplos/escena/adaptacion.md). Registrá R04, cada decisión y cada escena. Verificá la etapa 04 antes del cierre. Si falla una prueba o falta evidencia, frená acá.
+
+**Cierre.** Mostrá la composición en los tamaños de pantalla relevantes. En una web general compará móvil, tablet, escritorio y monitor ancho. Señalá **la primera mirada, el ancla que orienta y dónde se encuentra la acción**. Medí la extensión visible del cambio y dale al recorte y a los márgenes una función en ese recorrido. Si queda una duda decisiva, compará alternativas con el mismo contenido y cambiá solo la relación que querés juzgar. Alterá la relación manteniendo las figuras. Después cambiá el soporte en el ensayo y verificá qué persiste. Marcá el plano que se mueve, lo que revela y qué permanece quieto. [Composición](../../../../../../vigente/references/metodo/composicion.md) · [Criterios de lectura visual](../../../../../motion/escenas/encuadre-fundamentos.md#criterios-de-lectura-visual) · [Medir y probar pantallas](../../../../../produccion/verificacion/navegador-fundamentos.md#medí-y-probá-tamaños-de-pantalla)
 
 ## Decisiones relacionadas
 

@@ -2,24 +2,30 @@
 
 [Inicio](../../../../SKILL.md) · [Regla de movimiento](movimiento-protagonista.md) · [Mapa de las 16 etapas](../../arte/direccion/metodo/recorridos-de-diseno/mapa-de-las-etapas.md)
 
+Seguí la [narrativa de movimiento](narrativa-de-movimiento.md) en todo el recorrido. En cada relevo indicá qué relación se conserva, cuál cambia y qué huella guía el paso siguiente. Un cambio de objeto, pantalla o escala puede mantener la misma tensión.
+
 **La escena toma la iniciativa, le entrega el control a la persona y hace visible la consecuencia.** Diseñá también el instante en que conviene quedarse quieto.
 
+[Nombrá las escenas](escenas-posibles.md) por lo que ocurre y cuándo. Ubicá cada acción en su escenario. Los cinco momentos de uso pueden repetirse en una sola escena. Comprobá las escenas que recorre cada persona y las alternativas disponibles por separado.
+
 Las etapas organizan el trabajo del equipo. Los momentos describen lo que vive quien usa la página o la app. Pueden repetirse, solaparse y empezar por el medio. Una notificación puede abrir un resultado. Una visita habitual puede ir directo a actuar. Respetá esos atajos.
+
+Abrí el resultado directamente y tapá la portada. Anotá qué sección recibe cada relación y cómo se llega desde allí a otra sin perderse. Revisá también los estados condicionales. [Escenografía y continuidad entre secciones](ejemplos/escena/escenografia.md).
 
 ## Trazá el recorrido real
 
 En la 01 seguí una intención concreta desde su punto de entrada. En cada rama A–E elegí qué se descubre, qué se puede dirigir antes de decidir y qué queda después. Identificá el desvío que más podría costarle a la persona. En las etapas siguientes actualizá solo el tramo afectado y conservá la decisión anterior al retomar.
 
-Usá una línea por cambio importante en el registro de la etapa. **Momento e intención → disparador → cambio perceptible → ancla estable → salida, cancelación o recuperación.** Señalá qué muestra la evidencia. Si todavía es una hipótesis, indicá cuándo se vuelve operable. Aprovechá la muestra que ya pide la etapa. Evitá agregar preguntas, pantallas o efectos para completar el mapa.
+Usá una línea por cambio importante en el registro de la etapa. **Momento e intención → disparador → cambio perceptible → efecto buscado → ancla estable → salida, cancelación o recuperación.** [Elegí qué merece atención ahora](pertinencia.md#coreografiar-la-experiencia-con-pertinencia) y cuándo se la devuelve a la siguiente acción. Señalá qué muestra la evidencia. Si todavía es una hipótesis, indicá cuándo se vuelve operable. Aprovechá la muestra que ya pide la etapa. Evitá agregar preguntas, pantallas o efectos para completar el mapa.
 
-**Ejemplo de registro.** Exploración de una carta → desplazo la lista → el plato gira y revela su interior → el precio queda fijo → al volver recupero el mismo plato y su posición. La evidencia distingue el giro dirigido de la luz que recorre el glaseado por sí sola.
+**Ejemplo de registro.** Exploración de una carta → desplazo la lista → el plato gira y revela su interior → el precio queda fijo → al volver recupero el mismo plato y su posición. El giro dirige el encuentro con una luz que recorre el glaseado por sí sola. En la prueba, invertí el giro y verificá si cambia cuándo se descubre el relieve.
 
 ## Llegada · reconocer dónde estoy
 
-- **Primera visita o enlace directo.** Mostrá el sujeto, su contexto y una acción disponible desde el primer cuadro útil. Dejá entrar por un detalle sin obligar a repetir la portada.
+- **Primera visita o enlace directo.** Hacé perceptibles la situación, su contexto y una acción disponible desde el primer cuadro útil. Dejá entrar por un detalle sin obligar a repetir la portada.
 - **Carga y orientación.** Reservá la geometría del contenido. Hacé que la imagen disponible ceda su lugar a la definitiva manteniendo escala y punto de interés. Evitá demoras teatrales.
-- **Primer uso o permiso.** Insinuá la posibilidad con un gesto del propio objeto. Pedí acceso al necesitarlo, explicá para qué y dejá seguir o salir si se rechaza.
-- **Espera libre.** Con la persona quieta, algo propio del sujeto o su entorno sigue vivo, se asienta y vuelve a dar una pista. Mantené estables la lectura y los objetivos táctiles.
+- **Primer uso o permiso.** Insinuá la posibilidad con un cambio en la relación que se podrá dirigir. Pedí acceso al necesitarlo, explicá para qué y dejá seguir o salir si se rechaza.
+- **Espera libre.** Con la persona quieta, la relación sigue viva, se asienta y vuelve a dar una pista. Si hay un ciclo, compará el cierre y el reinicio en posición, contacto y ritmo. Una figura puede volver a su lugar mientras el fondo pierde el compás. Mantené estables la lectura y los objetivos táctiles.
 
 ## Exploración · descubrir sin comprometerme
 
@@ -31,7 +37,7 @@ Usá una línea por cambio importante en el registro de la etapa. **Momento e in
 ## Acción · decidir y poder corregir
 
 - **Preparación.** Explicá el alcance y el destino antes del compromiso. Diferenciá una simulación de una selección persistente. Una aproximación nunca compra, envía ni borra.
-- **Contacto, ajuste y cancelación.** Mostrá qué se tomó, dónde encaja y cómo soltarlo. Dejá retirar el gesto y ofrecé una operación sencilla equivalente al arrastre.
+- **Contacto, ajuste y cancelación.** Mostrá qué se tomó, dónde encaja y cómo soltarlo. Dejá retirar el gesto y ofrecé una operación sencilla equivalente al arrastre. Probá también una entrada durante la transición. Al cancelar, descartá el gesto pendiente y comprobá que no se ejecute por sorpresa al volver.
 - **Confirmación.** Reservá el acento para el instante que importa. Una presión responde al contacto. La confirmación del resultado depende de lo que efectivamente ocurrió.
 
 ## Consecuencia · entender qué pasó
@@ -62,7 +68,7 @@ Usá una línea por cambio importante en el registro de la etapa. **Momento e in
 | Pausa o silencio | Retirá el entorno al leer, comparar o revisar un importe. | Qué necesita atención sin competir con la escena. |
 | Respuesta sonora o háptica | Si el dispositivo y las preferencias lo permiten, sincronizá un sonido breve o un pulso táctil con un encaje. | La misma información sigue visible y accesible en silencio y sin vibración. |
 
-Combiná recursos con intención. Un acento puede ser contundente sin producir destellos, sacudir la pantalla ni mover un control bajo la mano. Reservá el máximo para el instante de mayor significado. Las pausas, los sonidos y los cambios instantáneos enriquecen el ritmo y quedan fuera del mínimo de [dos movimientos](movimiento-protagonista.md#dos-movimientos-antes-del-primer-clic).
+Combiná recursos con intención. Un acento puede ser contundente sin producir destellos, sacudir la pantalla ni mover un control bajo la mano. Reservá el máximo para el instante de mayor significado. Las pausas, los sonidos y los cambios instantáneos enriquecen el ritmo y quedan fuera del requisito de [al menos dos movimientos por escena](movimiento-protagonista.md#al-menos-dos-movimientos-por-escena-antes-del-primer-clic).
 
 ## Dos recorridos posibles
 
@@ -71,6 +77,8 @@ Combiná recursos con intención. Un acento puede ser contundente sin producir d
 **Editor compartido.** En la vista general, las marcas de cambios pendientes se agrupan por sección en pulsos sucesivos. Al recorrer el historial, el documento revela las diferencias en su contexto. Al escribir, el área de edición queda quieta. Si se pierde la red, el borrador conserva su estado local. Al volver, un corte muestra el cambio ajeno junto al propio antes de resolverlo. El acento final llega cuando la sincronización se confirma.
 
 [Volver a la etapa activa](../../arte/direccion/metodo/recorridos-de-diseno/mapa-de-las-etapas.md) · [Interrupción y reposo](../../interfaz/experiencia/recorridos/continuidad/reposo.md) · [Recuperación](../../interfaz/experiencia/recorridos/continuidad/recuperar.md)
+
+Separá el tiempo del entorno, del gesto, de la respuesta y de la lectura. Conservá lo que ya se leyó al volver. [Pertinencia y precisión](pertinencia.md) · [Ejemplos por problema](ejemplos/INDICE.md)
 
 ---
 

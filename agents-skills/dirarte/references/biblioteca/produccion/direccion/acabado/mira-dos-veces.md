@@ -10,10 +10,10 @@
 | Mirá | Condición de rechazo | Qué corregir |
 | --- | --- | --- |
 | Producción visual | La captura presenta un diagrama decorativo o un panel de relleno donde la dirección prometía un sujeto, una escena o un producto con presencia. | Reabrí la producción del activo. Revisá el mismo encuadre con imagen original, recorte, luz y espacio para el texto. |
-| Tipografía protagonista | La única decisión visible es un sans grueso a gran escala. El título parece texto colocado encima de la pieza. | Definí voz, anchura, peso, interletrado y cortes deliberados. Compará las opciones con el sujeto y al ancho del celular. |
-| Carácter | Las variantes se podrían intercambiar moviendo un color o un radio. | Cambiá el protagonista, la relación entre imagen y texto, la organización o la transición. |
+| Tipografía en primer plano | La única decisión visible es un sans grueso a gran escala. El título parece texto colocado encima de la pieza. | Definí voz, anchura, peso, interletrado y cortes deliberados. Compará las opciones con el sujeto y al ancho del celular. |
+| Carácter | Las variantes se podrían intercambiar moviendo un color o un radio. | Cambiá la relación entre movimientos, el contraste entre imagen y texto, la organización o la transición. |
 | Rigidez | La silueta de una portada expresiva se reduce a cajas apiladas. El menú y el control principal repiten el mismo marco. | Reorganizá la escena con una curva, recorte o relación espacial que cambie cómo se percibe. Conservá contornos útiles para comparar datos. |
-| Composición a tamaño real | El protagonista se tapa, aparece un corte accidental o todas las áreas compiten por atención. | Ajustá los ejes, el recorte, la escala y el espacio que necesita el contenido real. |
+| Composición a tamaño real | El foco se tapa, aparece un corte accidental o todas las áreas compiten por atención. | Ajustá los ejes, el recorte, la escala y el espacio que necesita el contenido real. |
 | Celular | Para llegar al siguiente paso desde la selección hay que redescubrir el objeto o atravesar arte decorativo. | Cambiá el orden, acercá la acción al estado y conservá el punto de atención. Una acción bajo el pliegue puede funcionar si la continuidad es clara. |
 | Estado y control | La pantalla da una confirmación falsa, pierde datos o deja a una persona sin salida mediante teclado o tacto. | Corregí la ruta real y la forma de comunicar el estado. Repetí el recorrido que falló. |
 | Movimiento | Al detenerse, retroceder o reducir movimiento, cambia o desaparece información necesaria. | Conservá el estado comprensible en reposo y recuperá foco, selección y texto. |

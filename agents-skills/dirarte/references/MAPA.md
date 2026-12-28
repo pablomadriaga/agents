@@ -2,11 +2,15 @@
 
 [Entrada](../SKILL.md) · [Decisiones originales](INDICE.md) · [Búsqueda y herramientas](INSTRUMENTOS.md)
 
+[Narrativa de movimiento](biblioteca/motion/escenas/narrativa-de-movimiento.md) · [Relaciones entre movimientos](biblioteca/motion/escenas/relaciones-entre-movimientos.md) · [Coreografía, danza, arte cinético y otras disciplinas](biblioteca/motion/escenas/disciplinas-del-movimiento.md)
+
+[Cuándo invitar y cuándo dejar espacio](biblioteca/motion/escenas/pertinencia.md#coreografiar-la-experiencia-con-pertinencia) · [Descubrir o ir directo](biblioteca/motion/escenas/ejemplos/interaccion/descubrimiento.md) · [Se mueve todo pero me distrae](biblioteca/motion/escenas/pertinencia.md) · [Ejemplos de escena e interacción](biblioteca/motion/escenas/ejemplos/INDICE.md) · [Diez escenas en un mismo escenario](biblioteca/motion/escenas/escenas-posibles.md) · [El mínimo por escena](biblioteca/motion/escenas/ejemplos/escena/por-escena.md) · [Adaptación al contenido](biblioteca/motion/escenas/ejemplos/escena/adaptacion.md) · [Escenografía semiprotagonista](biblioteca/motion/escenas/ejemplos/escena/escenografia.md) · [Revisión adversarial](biblioteca/motion/escenas/ejemplos/escena/contraste.md) · [Parece antiguo o se mueve como un recorte](biblioteca/motion/escenas/ejemplos/escena/materia.md) · [Se corta la animación o sigue fuera de pantalla](biblioteca/motion/escenas/ejemplos/escena/encuadre.md) · [Detalle sin ventanas emergentes](biblioteca/motion/escenas/ejemplos/escena/continuidad.md)
+
 Elegí la pregunta más próxima. Cada familia da acceso directo a sus documentos. En una búsqueda por término podés saltar directamente al pasaje. Los estudios conservan el alcance y la fecha de la investigación original. Para operar rigen las instrucciones de la entrada y la guía especializada.
 
 [Diversidad creativa, cinco caminos y memoria opcional](biblioteca/arte/direccion/metodo/diversidad.md)
 
-[Modos de ejecución y prueba del protagonista](biblioteca/produccion/modos-y-calidad.md)
+[Modos de ejecución y prueba de los recursos](biblioteca/produccion/modos-y-calidad.md)
 
 [Movimiento protagonista](biblioteca/motion/escenas/movimiento-protagonista.md) · [16 etapas y sus cinco caminos](biblioteca/arte/direccion/metodo/recorridos-de-diseno/mapa-de-las-etapas.md) · [Momentos del recorrido y recursos expresivos](biblioteca/motion/escenas/momentos-del-recorrido.md)
 

@@ -1,5 +1,7 @@
 # Mapa de las etapas
 
+[Narrativa de movimiento](../../../../motion/escenas/narrativa-de-movimiento.md) · En cada etapa, retomá el vínculo entre movimientos y la huella que tiene que producir. Las figuras son soportes de esa decisión.
+
 [Recorridos de diseño](../../../../../vigente/references/metodo/recorridos-de-diseno.md)
 
 
@@ -13,9 +15,9 @@ Esta tabla sirve para consultar el recorrido. Al trabajar con una persona, prese
 
 | Etapa | Decisión | Cinco caminos en orden A–E | Evidencia del movimiento |
 | --- | --- | --- | --- |
-| [01](../etapas/01-a-08/01-punto-de-partida.md) | Punto de partida | Idea propia · Sujeto protagonista · Tarea del visitante · Web existente · Idea abierta | Una secuencia con intensidad, rasgos protegidos y criterio de rechazo. Entrada, exploración y resultado esperable. |
+| [01](../etapas/01-a-08/01-punto-de-partida.md) | Punto de partida | Idea propia · Composición sin objetos · Tarea del visitante · Web existente · Idea abierta | Una relación narrada sin figuras, su intensidad y su criterio de rechazo. Entrada, exploración y resultado esperable. |
 | [02](../etapas/01-a-08/02-herramientas-y-cuentas.md) | Herramientas y cuentas | Repo y navegador · Figma y sistema existente · Imagen o video generativo · 3D y motion interactivo · Producción local con recursos existentes | Registro de herramientas y prueba de reproducción y comparación. Capacidad de ceder el control y soporte de destino. |
-| [03](../etapas/01-a-08/03-referencias-y-apuesta-visual.md) | Referencias, apuesta visual y vista de marca | Editorial expresiva · Material sensorial · Pop gráfico · Mundo cinematográfico · Interfaz con carácter | Vista de marca y comparación de dos ritmos con el apagado. Pista, respuesta y acento de marca. |
+| [03](../etapas/01-a-08/03-referencias-y-apuesta-visual.md) | Referencias, apuesta visual y vista de marca | Editorial expresiva · Material sensorial · Forma en transformación · Mundo cinematográfico · Interfaz con carácter | Vista de marca y comparación de dos ritmos con el apagado. Pista, respuesta y acento de marca. |
 | [04](../etapas/01-a-08/04-composicion.md) | Composición | Sujeto que cruza el titular · Plano secuencia · Objeto aislado · Mapa espacial o recorrido curvo · Composición modular con ruptura | Encuadres en movimiento y ancla visible en cada tamaño. Detalle visible y regreso reconocible. |
 | [05](../etapas/01-a-08/05-activos-y-material.md) | Activos y material | Fotografía propia o autorizada · Imagen o toma dirigida · Ilustración, collage o vector · Objeto o escena 3D · Tipo, datos o material existente | Activo en acción, instante crítico y reposo. Respuesta material al contacto y al soltar. |
 | [06](../etapas/01-a-08/06-interaccion-y-movimiento.md) | Interacción y movimiento | Seleccionar e inspeccionar · Revelar con el scroll · Configurar o girar · Comprar, guardar o confirmar · Leer o recorrer con calma | Gesto probado en ambos sentidos, con interrupción y alternativa accesible. Iniciativa propia y relevo antes del clic. |

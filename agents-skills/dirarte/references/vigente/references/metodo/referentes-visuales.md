@@ -2,7 +2,7 @@
 
 [Mapa de la biblioteca](../../../MAPA.md) · [Composición](composicion.md) · [Acabado](acabado.md)
 
-En una portada de alta ambición, resolvé primero una imagen que merezca el encuadre. Un personaje, objeto o lugar reconocible tiene silueta, escala y material propios. Dejá que el título participe del encuadre. Puede quedar parcialmente detrás del sujeto, seguir la dirección de un gesto o compartir un borde con él. Conservá un lugar estable para leer y actuar.
+En una portada de alta ambición, ensayá primero una relación en movimiento y decidí qué encuadre la vuelve perceptible. Un personaje, objeto o lugar reconocible tiene silueta, escala y material propios. Dejá que el título participe del encuadre. Puede quedar parcialmente detrás del sujeto, seguir la dirección de un gesto o compartir un borde con él. Conservá un lugar estable para leer y actuar.
 
 | Si querés que se sienta | Probá |
 | --- | --- |
@@ -12,7 +12,7 @@ En una portada de alta ambición, resolvé primero una imagen que merezca el enc
 | Material | Un ángulo donde la luz haga visibles el grosor, la veta, el brillo o el contacto con la superficie. |
 | Explorable | Una colección visible y una posición, borde o cambio de escala que indique qué se eligió. |
 
-Tapá la marca y mirá la escena quieta. Si una imagen genérica puede reemplazar al sujeto sin cambiar su significado, revisá la decisión principal. Un título enorme junto a un gráfico intercambiable pide rehacer el encuadre o vincular la gráfica a una característica del producto.
+Tapá la marca y probá qué se reconoce de la relación en el tiempo. Conservá las figuras y alterá la relación. Después sostené el vínculo cambiando los soportes en una prueba. Que sobreviva el sentido puede demostrar la solidez de la composición. Revisá aparte si el montaje final preserva la identidad comprometida.
 
 [Resolver la relación entre sujeto, texto y acción](../../../biblioteca/arte/identidad/composicion-fundamentos.md)
 

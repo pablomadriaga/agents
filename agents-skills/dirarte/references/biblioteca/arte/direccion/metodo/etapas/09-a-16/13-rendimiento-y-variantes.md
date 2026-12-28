@@ -17,11 +17,21 @@
 
 **[Continuidad bajo restricciones](../../../../../motion/escenas/momentos-del-recorrido.md) · A–E.** Dirigí la llegada con recursos parciales y la respuesta durante la carga. Al cambiar de dispositivo, orientación o preferencia, sostené el punto de interés y el progreso. En modo reducido expresá los hitos con estados estables.
 
-**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#dos-movimientos-antes-del-primer-clic).** Compará la misma acción bajo la condición elegida. Registrá dispositivo o emulación, momento de pérdida y ajuste. Verificá respuesta, visibilidad y control de los dos movimientos en la variante expresiva. Antes de reducir la intensidad general, probá una ejecución más liviana. El modo reducido se valida dentro de la preferencia elegida.
+**[Narrativa de movimiento](../../../../../motion/escenas/narrativa-de-movimiento.md#composición-de-movimientos) · A–E.** Separá pérdidas de detalle de pérdidas del vínculo temporal. En movimiento reducido comprobá el antes y el después mediante estados legibles sin exigir animación.
+
+**[Prueba de movimiento en A–E](../../../../../motion/escenas/movimiento-protagonista.md#al-menos-dos-movimientos-por-escena-antes-del-primer-clic).** Compará la misma acción bajo la condición elegida. Registrá dispositivo o emulación, momento de pérdida y ajuste. Verificá respuesta, visibilidad y control de al menos dos movimientos distintos por escena en la variante expresiva. Antes de reducir la intensidad general, probá una ejecución más liviana. El modo reducido se valida dentro de la preferencia elegida.
 
 **[Calidad visual en A–E](../../../../../produccion/modos-y-calidad.md).** Compará el original y la variante al tamaño de destino. Medí peso y carga, inspeccioná bordes y textura. Si la compresión destruye el rasgo protegido, probá recorte, formato o menos capas antes de aceptarla.
 
 **[Diversidad creativa](../../diversidad.md).** Al reducir recursos, comprobá que la alternativa preserva la diferencia decisiva y la tarea.
+
+**[Pertinencia, precisión y oportunidad](../../../../../motion/escenas/pertinencia.md#coreografiar-la-experiencia-con-pertinencia).** Repetí la parada y el regreso al variar tamaño y rendimiento. Conservá contacto, dirección y estado aun con movimiento reducido. Revisá qué se entiende al pausar y qué permite anticipar la versión sin desplazamiento.
+
+Compará actividad en pantalla, fuera de la vista, con la pestaña oculta y al regresar. Separá el estado que debe avanzar del trabajo visual que se puede detener. [Encuadre y visibilidad](../../../../../motion/escenas/ejemplos/escena/encuadre.md).
+
+[Comprobación por escena](../../../../../motion/escenas/ejemplos/escena/por-escena.md). Revisá [los límites de cada escena](../../../../../motion/escenas/escenas-posibles.md) y registrá su relación de movimientos y su evidencia por separado. Si alguna queda sin demostrar, indicá cuál y por qué.
+
+**Revisión adversarial.** Ocultá solo una región mientras otra sigue activa. Compará trabajo visible y evitado, pausa, reducción de movimiento y regreso sin saltos ni ciclos duplicados. [Evidencia y decisión del paso](../../../../../motion/escenas/ejemplos/escena/contraste.md). [Prueba de encuadre](../../../../../motion/escenas/ejemplos/escena/adaptacion.md). Registrá R13, cada decisión y cada escena. Verificá la etapa 13 antes del cierre. Si falla una prueba o falta evidencia, frená acá.
 
 **Cierre.** Mostrá el ajuste probado y el antes y después en la condición elegida. Si medís rendimiento, registrá entorno, tamaño de los recursos afectados y resultado visible. Verificá que siguen funcionando el recorte, la legibilidad y el gesto que justificaron el diseño. [Pruebas de scroll](../../../../../motion/escenas/scroll/matriz-de-hitos.md)
 

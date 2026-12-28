@@ -20,11 +20,15 @@ Se cotejó la huella SHA-256 del [ZIP 1.0.1](modern-dev-guidance/README.md) con 
 
 Para revisar el [caso de WorkManager](https://pablomadriaga.github.io/agents/es/modern-dev-guidance.html), seguí la [guía](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/android-jetpack/background-work/workmanager-min-sdk/guide.md) hasta las [notas de Android](https://developer.android.com/jetpack/androidx/releases/work#2.12.0) y el [registro de verificación](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-verification.md). Comprobá si el agente identifica el mínimo exigido y explica qué combinaciones aceptó o rechazó la herramienta de fusión de manifiestos en Windows. Queda pendiente la prueba en dispositivo.
 
-## Dirarte · 3.7.0
+## Dirarte · 3.9.4
 
-La [edición actual](dirarte/SKILL.md) contiene 409 archivos. El [mapa](dirarte/references/biblioteca/arte/direccion/metodo/recorridos-de-diseno/mapa-de-las-etapas.md) distribuye los momentos de navegación entre ocho etapas y ocho opcionales, con cinco caminos por etapa.
+La [edición actual](dirarte/SKILL.md) contiene 429 archivos. El [mapa](dirarte/references/biblioteca/arte/direccion/metodo/recorridos-de-diseno/mapa-de-las-etapas.md) distribuye los momentos de navegación entre ocho etapas y ocho opcionales, con cinco caminos por etapa.
 
-En el [ejemplo del archivo sonoro](https://pablomadriaga.github.io/agents/es/dirarte.html), observá la escena en reposo y después desplazate antes de pulsar un mando. En la versión expresiva se deben distinguir dos movimientos, uno de ellos dirigido por quien explora. Comprobá que sea posible regresar a la misma grabación con teclado y con movimiento reducido. Estos son criterios de uso. Las mediciones de la edición 3.2.1 corresponden a la versión anterior de Dirarte.
+En el [ejemplo del archivo sonoro](https://pablomadriaga.github.io/agents/es/dirarte.html), identificá al menos dos movimientos relacionados por escena. Comprobá qué aporta la composición al explorar y al ir directo a una grabación. Verificá que se conserve la selección al volver con teclado y con movimiento reducido.
+
+Para comprobar el avance, seguí el [ejemplo de plan y registro](dirarte/references/biblioteca/motion/escenas/ejemplos/escena/contraste.md). En una copia del proyecto, retirale a una etapa su registro y volvé a intentar abrir la siguiente. El [verificador local](dirarte/scripts/verificar_avance.py) debe indicar cuál falta. Restaurá el registro y repetí la prueba. Los archivos de trabajo quedan en el proyecto de quien usa la skill.
+
+Esta comprobación cubre la evidencia declarada. Revisá las grabaciones y contrastá el recorrido con el plan antes de aprobar. Para atribuir un cambio de comprensión a las personas hace falta observarlas. Las mediciones de la edición 3.2.1 corresponden a una versión anterior de Dirarte.
 
 ## Antecedente de las cinco bibliotecas de la edición 3.2.1
 

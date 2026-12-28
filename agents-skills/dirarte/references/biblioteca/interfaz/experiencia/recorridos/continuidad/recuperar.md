@@ -2,13 +2,13 @@
 
 Modelá borrador, envío pendiente, resultado confirmado, fallo confirmado y resultado desconocido. Asigná identidad al intento. Ante corte después de enviar, preservá entrada y consultá estado por esa identidad cuando el sistema lo permita. Reenviar a ciegas puede duplicar un efecto. Mostrá qué se sabe, qué se conserva y cómo continuar.
 
-Al cerrar un diálogo devolvé foco al disparador si sigue existiendo o al siguiente destino lógico. Dentro de un modal real contené el foco, permití salida comprensible y nombrá la tarea. Al volver a una lista restaurá filtros, posición por ID y selección. Si el objeto desapareció anuncialo y elegí un vecino justificable.
+Integrá cada respuesta en la página o en una vista con regreso. Evitá interrumpir la tarea. Al volver devolvé el foco al control de origen o al siguiente destino lógico. Al volver a una lista restaurá filtros, posición por ID y selección. Si el objeto desapareció anuncialo y elegí un vecino justificable.
 
 Probá con teclado, lector, sesión vencida, dos pestañas y retorno después de reordenar. Conservá únicamente datos cuya persistencia sea apropiada. Una animación de éxito requiere confirmación real.
 
 ## Para profundizar
 
-[DIALOG](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/)
+[Continuidad sin ventanas emergentes](../../../../motion/escenas/ejemplos/escena/continuidad.md)
 
 ## Decisiones relacionadas
 

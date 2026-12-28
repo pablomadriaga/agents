@@ -28,7 +28,7 @@ Elegí los criterios que cambian la escena o la facilidad de uso. Usalos para co
 | **3-A · Ángulos** | Probá altura de ojos, picado o contrapicado. Elegí por la relación que crean entre la persona y el sujeto. |
 | **3-B · Tipos de plano** | Usá el plano general para situar, el medio para ver la relación y el primer plano o detalle para leer material, expresión o acción. |
 | **3-C · Movimiento** | Compará cámara fija, cámara en mano o travelling según el efecto buscado. Identificá qué se descubre al desplazarse y qué se entiende en reposo. |
-| **4-A · Escenografía y utilería** | Seleccioná soportes, objetos y superficies que sitúen al protagonista, indiquen su escala o preparen la siguiente acción. |
+| **4-A · Escenografía y utilería** | Seleccioná soportes, objetos y superficies que revelen los ritmos del entorno y su efecto en la acción siguiente. |
 | **4-B · Vestuario y maquillaje** | Cuando haya personas o personajes, usá silueta, textura, desgaste y color para expresar pertenencia, contexto o cambio. |
 | **5-A · Duración de los planos** | Decidí dónde acelerar y dónde dejar tiempo para reconocer un detalle. Probá la pausa con contenido y uso reales. |
 | **5-B · Continuidad o ruptura** | Conservá un ancla al cambiar de plano o estado. Si se rompe el encuadre, marcá qué aparece y cómo se recupera la orientación. |

@@ -102,8 +102,8 @@
   {
     "id": "dirarte",
     "name": "Dirarte",
-    "version": "3.7.0",
-    "files": 409,
+    "version": "3.9.4",
+    "files": 429,
     "query": "recorridos diseño etapas",
     "ref": "doc.d618041cf0f38a",
     "rank": 1,
@@ -113,7 +113,7 @@
       "title": "Can a listener find their place?",
       "about": "Direct the visual identity and motion of a website or app, from the first impression to the return visit.",
       "prompt": "Redesign a mobile sound archive. Listeners should open a recording, return and resume their selection. Help me choose the visual direction.",
-      "check": "Compare five directions and choose one. Before tapping, look for two distinct movements. Observe what happens on its own and what you can reveal by scrolling. Open a recording and check that the return path preserves your selection, including with a keyboard or reduced motion.",
+      "check": "Choose one of the five directions. Identify at least two related movements in each scene. Compare exploring with opening the recording directly. Check that the selection survives the return trip with a keyboard and with reduced motion. In a project copy, remove a stage record and verify that the next stage is blocked.",
       "help": "Share a design decision and its effect on navigation, using only assets you can publish."
     },
     "es": {
@@ -121,7 +121,7 @@
       "title": "¿Puede volver quien escucha?",
       "about": "Dirigí la identidad visual y el movimiento de una web o app desde la llegada hasta el regreso.",
       "prompt": "Rediseñá un archivo sonoro móvil. Quiero poder abrir una grabación, volver y retomar la selección. Ayudame a elegir la dirección visual.",
-      "check": "Compará cinco direcciones y elegí una. Antes de tocar un botón, identificá dos movimientos distintos. Observá qué ocurre por sí solo y qué podés descubrir al desplazarte. Abrí una grabación y comprobá que al volver se conserva la selección, también con teclado o movimiento reducido.",
+      "check": "Elegí una de las cinco direcciones. En cada escena identificá al menos dos movimientos relacionados. Compará explorar con abrir la grabación directamente y comprobá qué selección se conserva al volver, también con teclado y movimiento reducido. En una copia del proyecto, quitá el registro de una etapa y verificá que se bloquee la siguiente.",
       "help": "Compartí una decisión visual y su efecto en la navegación con recursos que puedas publicar."
     }
   },
