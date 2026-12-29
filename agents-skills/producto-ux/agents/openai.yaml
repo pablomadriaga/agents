@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diseño de producto y experiencia de usuario"
+  short_description: "Creá con las personas y probá qué entienden y disfrutan"
+  default_prompt: "Usá $producto-ux para descubrir qué quieren resolver o explorar, proponer una alternativa y comprobar con evidencia qué les sirve y qué cambiarían."

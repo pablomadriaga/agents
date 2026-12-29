@@ -17,5 +17,6 @@ Cada aportante otorga los derechos que le corresponden. Las obras externas, cita
 | Modern Dev Guidance | The skill ships separately under its own [license](https://github.com/pablomadriaga/modern-dev-guidance/blob/skill-v1.0.1/LICENSE) and [notices](https://github.com/pablomadriaga/modern-dev-guidance/blob/skill-v1.0.1/THIRD_PARTY_NOTICES.md). / La skill se distribuye por separado con su propia licencia y sus avisos. |
 | apren-do | The teaching guides and fictional examples are original. / Las guías pedagógicas y los ejemplos ficticios son originales. [Background and credits / Antecedentes y créditos](agents-skills/FUENTES.md) |
 | Terri-mation | The procedures and fictional example are original. External works retain their own terms. / Los procedimientos y el ejemplo ficticio son originales. Las obras citadas conservan sus propias condiciones. [Credits / Créditos](agents-skills/FUENTES.md) |
+| Producto UX | The guides cite research, standards and product methods. Those works retain their own terms. / Las guías citan estudios, estándares y métodos de producto. Esas obras conservan sus propias condiciones. [Sources and credits / Fuentes y créditos](agents-skills/producto-ux/references/fundamentos.md) |
 
 [Detailed sources / Procedencia detallada](agents-skills/FUENTES.md) · [Corrections / Correcciones](CONTRIBUTING.md)

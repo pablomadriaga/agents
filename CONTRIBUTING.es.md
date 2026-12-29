@@ -16,14 +16,16 @@ Usá datos sintéticos o anonimizados. Mantené fuera de issues, forks y commits
 
 1. Creá un fork y una rama desde la última versión de `main`. Hacé un cambio que pueda revisarse por separado. Para ediciones pequeñas podés usar el editor de GitHub.
 2. Explicá el problema y mostrá el antes y el después o la fuente corregida. Para un ejemplo público incluí entradas y resultado esperado. Mantené alineadas las portadas en ambos idiomas. Para el sitio editá [el generador](tools/site.py) y ejecutá `python tools/site.py`.
-3. Ejecutá `python tools/check.py` desde la raíz con Python 3.11 o posterior. Informá pruebas, fallos y pendientes. Este control verifica la distribución. Si cambia el comportamiento, probá también el problema original y otro cercano que deba resolverse de forma distinta. Conservá modelo, herramientas y datos. Separá selección automática, recuperación y resolución. Informá repeticiones, costo y tiempo si los mediste. Agregá los archivos nuevos al índice de Git para que el control los vea. Si confiás en el código, sumá `--search` para ejecutar las cinco búsquedas locales.
+3. Ejecutá `python tools/check.py` desde la raíz con Python 3.11 o posterior. Informá pruebas, fallos y pendientes. Este control verifica la distribución. Si cambia el comportamiento, probá también el problema original y otro cercano que deba resolverse de forma distinta. Conservá modelo, herramientas y datos. Separá selección automática, recuperación y resolución. Informá repeticiones, costo y tiempo si los mediste. Agregá los archivos nuevos al índice de Git para que el control los vea. Si confiás en el código, sumá `--search` para ejecutar las seis búsquedas locales.
 4. Abrí un pull request hacia `main`, vinculá el issue si existe y explicá la evidencia. Podés enviar un borrador. Quien mantiene la colección revisa el cambio, resuelve el empaquetado y verifica los casos afectados antes de integrarlo. Consultá los [reconocimientos](CONTRIBUTORS.md).
 
-### Las siete bibliotecas distribuidas acá
+### Las ocho bibliotecas distribuidas acá
 
 Para **apren-do**, empezá por el [mapa](agents-skills/apren-do/pedagogia/README.md). Probá un pedido de una pista y otro de una solución completa. Usá proyectos ficticios y mantené en privado las consultas de quienes aprenden.
 
 Para **Terri-mation**, contá una situación de un lugar ficticio sin usar el término especializado. Cambiá un solo dato y comprobá si la [interpretación](agents-skills/terri-mation/SKILL.md) sigue siendo válida. Protegé la identidad de los habitantes.
+
+Para **Producto UX**, probá el [ejemplo de la beca](agents-skills/producto-ux/references/ejemplos/nombrar.md) con y sin horario y canal de publicación confirmados. Incluí el texto propuesto y el hecho que respalda cada promesa. Diferenciá los ensayos simulados de lo observado con participantes.
 
 Cada carpeta se instala por separado. Enlazá la referencia más precisa, conservá los identificadores y citá fuentes, versiones y límites. Preservá los procedimientos en español y proponé traducciones junto a ellos. Sincronizá los documentos comunes de Observatory y justificá cualquier diferencia deliberada.
 

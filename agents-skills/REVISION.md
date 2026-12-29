@@ -1,6 +1,12 @@
-# Verificación de las ocho bibliotecas
+# Verificación de las nueve bibliotecas
 
 Los resultados se presentan por distribución. Podés consultar los [árboles y casos de prueba](README.md) y las [fuentes y atribuciones](FUENTES.md).
+
+## Producto UX · 0.1.0
+
+El [manifiesto](producto-ux/manifiesto.json) identifica 51 archivos por su huella SHA-256. El [árbol](arboles/producto-ux.md) incluye también el manifiesto. El control de distribución revisa los destinos de las diez etapas, sus ejemplos y las diez metodologías. Con `--search` comprueba que la consulta del [caso de la beca](https://pablomadriaga.github.io/agents/es/producto-ux.html) devuelve la guía 06 y su ejemplo.
+
+Para evaluar la respuesta, compará dos variantes. En ambas se recibió la solicitud y el comité decide el jueves. Sólo en la segunda se conoce el horario de publicación y la ruta para ver el resultado. Revisá las promesas del mensaje. Para saber qué entendió una persona, pedile que explique qué pasó y qué haría después sin adelantar la respuesta. El caso es ficticio.
 
 ## Terri-mation · 0.1.0
 

@@ -1,0 +1,73 @@
+# Producto UX
+
+[Catálogo](../README.md) · [English catalog](../CATALOG.md) · [Entrada / Entry](../producto-ux/SKILL.md) · [Mapa / Map](../producto-ux/references/INDICE.md)
+
+0.1.0 · 52 archivos / files
+
+- [SKILL.md](../producto-ux/SKILL.md)
+- **agents/**
+  - [openai.yaml](../producto-ux/agents/openai.yaml)
+- **references/**
+  - [INDICE.md](../producto-ux/references/INDICE.md)
+  - **aprendizaje/**
+    - [INDICE.md](../producto-ux/references/aprendizaje/INDICE.md)
+    - **feedback/**
+      - [escuchar.md](../producto-ux/references/aprendizaje/feedback/escuchar.md)
+    - [evolucionar.md](../producto-ux/references/aprendizaje/evolucionar.md)
+  - **controles/**
+    - [INDICE.md](../producto-ux/references/controles/INDICE.md)
+    - [inicio.md](../producto-ux/references/controles/inicio.md)
+    - [registro.md](../producto-ux/references/controles/registro.md)
+  - **ejemplos/**
+    - [INDICE.md](../producto-ux/references/ejemplos/INDICE.md)
+    - [decidir.md](../producto-ux/references/ejemplos/decidir.md)
+    - [descubrir.md](../producto-ux/references/ejemplos/descubrir.md)
+    - [escuchar.md](../producto-ux/references/ejemplos/escuchar.md)
+    - [evolucionar.md](../producto-ux/references/ejemplos/evolucionar.md)
+    - [explorar.md](../producto-ux/references/ejemplos/explorar.md)
+    - [inventar.md](../producto-ux/references/ejemplos/inventar.md)
+    - [nombrar.md](../producto-ux/references/ejemplos/nombrar.md)
+    - [observar.md](../producto-ux/references/ejemplos/observar.md)
+    - [priorizar.md](../producto-ux/references/ejemplos/priorizar.md)
+    - [recorrer.md](../producto-ux/references/ejemplos/recorrer.md)
+    - [referentes.md](../producto-ux/references/ejemplos/referentes.md)
+  - **experiencia/**
+    - [INDICE.md](../producto-ux/references/experiencia/INDICE.md)
+    - **decisiones/**
+      - **prueba/**
+        - [observar.md](../producto-ux/references/experiencia/decisiones/prueba/observar.md)
+      - [explorar.md](../producto-ux/references/experiencia/decisiones/explorar.md)
+      - [nombrar.md](../producto-ux/references/experiencia/decisiones/nombrar.md)
+    - **psicologia/**
+      - [inclusion.md](../producto-ux/references/experiencia/psicologia/inclusion.md)
+      - [pertinencia.md](../producto-ux/references/experiencia/psicologia/pertinencia.md)
+    - [recorrer.md](../producto-ux/references/experiencia/recorrer.md)
+  - **producto/**
+    - [INDICE.md](../producto-ux/references/producto/INDICE.md)
+    - **creacion/**
+      - [decidir.md](../producto-ux/references/producto/creacion/decidir.md)
+      - [inventar.md](../producto-ux/references/producto/creacion/inventar.md)
+    - **metodologias/**
+      - [INDICE.md](../producto-ux/references/producto/metodologias/INDICE.md)
+      - [assumption-mapping.md](../producto-ux/references/producto/metodologias/assumption-mapping.md)
+      - [continuous-discovery.md](../producto-ux/references/producto/metodologias/continuous-discovery.md)
+      - [cost-of-delay.md](../producto-ux/references/producto/metodologias/cost-of-delay.md)
+      - [criterios-de-abandono.md](../producto-ux/references/producto/metodologias/criterios-de-abandono.md)
+      - [jobs-to-be-done.md](../producto-ux/references/producto/metodologias/jobs-to-be-done.md)
+      - [modelo-kano.md](../producto-ux/references/producto/metodologias/modelo-kano.md)
+      - [opportunity-solution-tree.md](../producto-ux/references/producto/metodologias/opportunity-solution-tree.md)
+      - [planificacion-de-decisiones.md](../producto-ux/references/producto/metodologias/planificacion-de-decisiones.md)
+      - [prototipado-de-comportamientos.md](../producto-ux/references/producto/metodologias/prototipado-de-comportamientos.md)
+      - [rice.md](../producto-ux/references/producto/metodologias/rice.md)
+    - **referentes/**
+      - [comparar.md](../producto-ux/references/producto/referentes/comparar.md)
+    - [descubrir.md](../producto-ux/references/producto/descubrir.md)
+    - [restricciones.md](../producto-ux/references/producto/restricciones.md)
+  - [coordinacion.md](../producto-ux/references/coordinacion.md)
+  - [fundamentos.md](../producto-ux/references/fundamentos.md)
+- **scripts/**
+  - [buscar.py](../producto-ux/scripts/buscar.py)
+  - [etapas.json](../producto-ux/scripts/etapas.json)
+  - [verificar_apertura.py](../producto-ux/scripts/verificar_apertura.py)
+  - [verificar_avance.py](../producto-ux/scripts/verificar_avance.py)
+- [manifiesto.json](../producto-ux/manifiesto.json)

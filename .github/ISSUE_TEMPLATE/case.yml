@@ -17,6 +17,7 @@ body:
         - dirarte
         - apren-do
         - terri-mation
+        - producto-ux
         - Catalog, site or installation / Catálogo, sitio o instalación
     validations:
       required: true

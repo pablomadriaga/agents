@@ -130,6 +130,28 @@ for case in site["CASES"]:
         require(sha(folder + path) == digest, folder + path + " hash mismatch")
     packages[name] = manifest
     print(name, len(actual), "files")
+    if name == "producto-ux":
+        require(package["version"] == case["version"], "Producto UX version differs from catalog")
+        entry = read(folder + "SKILL.md")
+        require(entry.startswith("---\nname: producto-ux\n") and
+                "$producto-ux" in read(folder + "agents/openai.yaml"), "Review Producto UX metadata")
+        stages = json.loads(read(folder + "scripts/etapas.json"))
+        require([s["id"] for s in stages] == [f"{i:02}" for i in range(1, 11)],
+                "Review Producto UX stage IDs")
+        methods = {m["guia"] for s in stages for m in s.get("metodos", [])}
+        topics = methods | {s["guia"] for s in stages}
+        examples = {s["ejemplo"] for s in stages}
+        require(len(methods) == 10 and len(topics) == 20 and topics <= set(links(entry)),
+                "Review Producto UX stage and method links")
+        require((topics | examples) <= set(manifest), "Review Producto UX search index paths")
+        require([s["ejemplo"] for s in stages if s["id"] == case["ref"]] == [case["path"]],
+                "Producto UX example differs from search index")
+        if "--search" in sys.argv:
+            cmd = [sys.executable, "-X", "utf8", "-B", "scripts/buscar.py", case["query"]]
+            result = subprocess.check_output(cmd, cwd=root / folder).decode("utf8")
+            require(result.startswith(case["ref"] + " ") and case["path"] in result,
+                    "Producto UX example search changed")
+        continue
     if name == "terri-mation":
         require(json.loads(read(folder + "manifiesto.json"))["version"] == case["version"],
                 "Terri-mation version differs from catalog")

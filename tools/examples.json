@@ -194,5 +194,30 @@
       "check": "La revisión propuesta se llama análisis de impacto rural o rural proofing. Compará qué hace falta para inscribirse en cada lugar, desde conseguir un teléfono con conexión hasta pedir ayuda si falla el trámite. Todavía falta averiguar si alguien quedaría afuera.",
       "help": "Ahora supongamos que la aplicación es opcional y sigue abierta la inscripción presencial. ¿Qué barreras quedan?"
     }
+  },
+  {
+    "id": "producto-ux",
+    "name": "Producto UX",
+    "version": "0.1.0",
+    "files": 52,
+    "path": "references/ejemplos/nombrar.md",
+    "ref": "06",
+    "query": "El portal dice confirmado. ¿Qué significa?",
+    "en": {
+      "area": "Product design and user experience",
+      "title": "Did I get the scholarship?",
+      "about": "Find out what people need, compare ways to meet that need and test what they understand at each step.",
+      "prompt": "Our scholarship portal says “Confirmed” as soon as we receive an application. Students think they won. The committee decides on Thursday. We still don’t know how students will get the result. What should the portal say?",
+      "check": "“We received your application. The committee decides on Thursday.” Ask someone to explain what happened and what they would do next. Check whether they think they already have a scholarship. A suggested message still needs a test with readers.",
+      "help": "The portal will now publish the result on Thursday at 6 pm under Scholarships → My applications. Which details should the message add? Check the navigation order."
+    },
+    "es": {
+      "area": "Diseño de producto y experiencia de usuario",
+      "title": "¿Me dieron la beca?",
+      "about": "Descubrí qué necesitan las personas, compará alternativas y probá qué entienden en cada paso.",
+      "prompt": "El portal de becas dice «Confirmado» apenas recibimos una solicitud. Los estudiantes creen que ya les dieron la beca. El comité decide el jueves y todavía no sabemos cómo se comunicará el resultado. ¿Qué mensaje pondrías?",
+      "check": "«Recibimos tu solicitud. El comité decide el jueves». Pedile a alguien que explique qué pasó y qué haría después. Comprobá si cree que ya tiene la beca. La comprensión del mensaje queda pendiente hasta probarlo con las personas que van a leerlo.",
+      "help": "Ahora sabemos que el resultado se publicará el jueves a las 18 en Becas → Mis trámites. ¿Qué información agregarías al mensaje? Revisá el orden de la ruta."
+    }
   }
 ]
